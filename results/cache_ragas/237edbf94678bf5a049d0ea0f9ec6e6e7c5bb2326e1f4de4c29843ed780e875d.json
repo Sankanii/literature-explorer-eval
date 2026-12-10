@@ -1,0 +1,16 @@
+{
+  "id": "MH-012",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context provided does not contain specific information about the AgentDojo framework or its focus regarding AI agent security testing. Therefore, I don't know how the AgentDojo framework differs in its focus regarding AI agent security testing.",
+    "reference": "Question: While the research on AI-driven computer worms explores the threat of autonomous, self-replicating malware, how does the AgentDojo framework differ in its focus regarding AI agent security testing?\nAnswer: While the research on AI-driven computer worms focuses on the threat of autonomous, self-replicating malware capable of propagating across heterogeneous networks, AgentDojo is a standardized evaluation framework specifically designed for testing prompt injection attacks and defenses in LLM agents."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

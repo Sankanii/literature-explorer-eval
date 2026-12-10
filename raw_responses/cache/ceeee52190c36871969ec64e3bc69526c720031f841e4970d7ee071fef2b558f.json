@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the context of human–AI systems where humans make the final decisions, what is a potential explanation for why performance gains occur when the human outperforms the AI alone?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.542,
+    "timestamp": "2026-12-09T13:51:49.232387+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-557ee585-211e-414b-ba1f-131118785632",
+    "object": "chat.completion",
+    "created": 1796824311,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "When humans outperform AI alone, performance gains in the combination occur because humans are better at deciding when to trust their own opinions and when to rely more on the algorithm’s opinions. This is due to their general intelligence allowing them to reason about diverse problems better than the AI algorithms, which are limited to specific tasks."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1535,
+      "completion_tokens": 64,
+      "total_tokens": 1599
+    },
+    "contexts": [
+      {
+        "text": "Most (>95%) of the human–AI systems in our dataset involved humans making the final decisions after receiving input from AI algo- rithms. In these cases, one potential explanation of our result is that, when the humans are better than the algorithms overall, they are also better at deciding in which cases to trust their own opinions and in which to rely more on the algorithm’s opinions.   For example, Cabrera et al.34 used an experimental design in which participants in the human–AI condition saw a problem instance, an AI prediction for that instance and, in some cases, additional descriptions of the accuracy of the AI in this type of instance. The same experimental design, with the same task interface, participant pool and accuracy of the AI system, was used for three separate tasks: fake hotel review detection, satellite image classification and bird image classification. For fake hotel review detection, the researchers found that the AI alone achieved an accuracy of 73%, the human alone achieved an accuracy of 55% and the human–AI system achieved an accuracy of 69%. In this case, we hypothesize that, since the people were less accurate, in general, than the AI algorithms, they were also not good at deciding when to trust the algorithms and when to trust their own judgement, so their participation resulted in lower overall performance than for the AI algorithm alone.",
+        "score": 0.566595911477359,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 5
+      },
+      {
+        "text": "Each study was required to include an original human-participants experiment that evaluated the performance of humans alone, AI alone and human–AI combinations. First, we found that, on average, human–AI combinations performed significantly worse than the best of humans or AI alone (Hedges’ g = −0.23; 95% confidence interval, −0.39 to −0.07). Second, we found performance losses in tasks that involved making decisions and significantly greater gains in tasks that involved creating content. Finally, when humans outperformed AI alone, we found performance gains in the combination, but when AI outperformed humans alone, we found losses. Limitations of the evidence assessed here include possible publication bias and variations in the study designs analysed. Overall, these findings highlight the heterogeneity of the effects of human–AI collaboration and point to promising avenues for improving human–AI systems.   People increasingly work with artificial intelligence (AI) tools in fields including medicine, finance and law, as well as in daily activi- ties such as travelling, shopping and communicating. These human– AI systems have tremendous potential given the complementary nature of humans and AI—the general intelligence of humans allows us to reason about diverse problems, and the computational power of AI systems allows them to accomplish specific tasks that people find difficult.",
+        "score": 0.5614424732840552,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 1
+      },
+      {
+        "text": "But when the AI alone outperformed the human alone, performance losses occurred in the combined system relative   to the AI alone, with a negative effect size for human–AI synergy of g = −0.54 (t104 = −6.20; two-tailed P = 0.000; 95% CI, −0.71 to −0.37), a medium-sized effect21. Given the importance of this moderator, we fit separate meta-analytic models on the subsets of results where (1) the AI performed better alone and (2) the human performed better alone, and we report the results for human–AI synergy and human augmentation in Supplementary Table 4.   The performance of the human and AI relative to each other also affected the degree of human augmentation in the human–AI sys- tems (F1,104 = 24.35, two-tailed P = 0.000).",
+        "score": 0.5495620315274932,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 3
+      },
+      {
+        "text": "Discussion Systems that combine human intelligence and AI tools can address multiple issues of societal importance, from how we diagnose disease to how we design complex systems22–24. But some studies show that augmenting humans with AI can lead to better outcomes than humans or AI working alone24–26, while others show the opposite4,7,9. These seem- ingly disparate results raise two important questions: How effective is human–AI collaboration in general? And under what circumstances does this collaboration lead to performance gains versus losses? Our study analyses over three years of recent research to provide insights into both of these questions.   Performance losses from human–AI collaboration Regarding the first question, we found that, on average among recent experiments, human–AI systems did not exhibit synergy: the human–AI groups performed worse than either the human alone or the AI alone. This result complements the qualitative literature reviews on human–AI collaboration27–29, which highlight some of the surprising challenges that arise when integrating human intelligence and AI. For example, people often rely too much on AI systems (overreliance), using its sug- gestions as strong guidelines without seeking and processing more information6,30,31. Other times, however, humans rely too little on AI (underreliance), ignoring its suggestions because of adverse attitudes towards automation7,31,32.",
+        "score": 0.5481053886883572,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 3
+      },
+      {
+        "text": "Given the substantial improvement in AI ca- pabilities in recent years, this article goes beyond this simple vision and advances the notion of human-machine collaboration by focusing on the comparative advantages held by humans and ma- chines in relation to the three characteristics that affect almost all organizational decision making. Although AI capabilities help humans overcome complexity through a superior analytical approach, the role of human decision makers and their intui- tion in dealing with the uncertainty and equivocali- ty of decision making remains unquestionable. Machines depend upon humans when subconscious decision heuristics are necessary to evaluate and facilitate the outcomes of decisions.   AI solutions have already overtaken humans in accomplishing some quantitative targets with com- putable criteria (Parry et al., 2016), thus alleviating the complexity of decision making. Humans will likely outperform AI in evaluating subjective, quali- tative matters (e.g., norms, intangible political interests, and other complicated social, contextual factors). Past experience, insight, and holistic vision are, and will remain, human capitals; these are internalized as subconscious, automatic, and intui- tive thinking processes that still offer humans unique positions in handling ambiguous and equivo- cal situations. Due to their intuitive capabilities, humans continue to perform better at big-picture thinking. Davenport (2016) attested that broader strategic questions require a holistic approach, which cannot be captured by data alone.",
+        "score": 0.5334617584831554,
+        "source": "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+        "page": 8
+      }
+    ],
+    "sources": [
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf"
+    ]
+  }
+}

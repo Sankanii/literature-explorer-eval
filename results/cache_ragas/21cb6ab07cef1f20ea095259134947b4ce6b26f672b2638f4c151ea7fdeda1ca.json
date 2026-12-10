@@ -1,0 +1,14 @@
+{
+  "id": "SHF-009",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "Which two models were used to assess the cost-efficiency of EduAgentQG in comparison to COT, COT_N, ReAct, and EQPR?",
+    "response": "I don't know."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

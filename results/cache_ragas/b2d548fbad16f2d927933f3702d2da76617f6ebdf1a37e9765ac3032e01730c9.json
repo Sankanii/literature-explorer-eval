@@ -1,0 +1,14 @@
+{
+  "id": "SHC-007",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What reason did Dittrich et al. provide for proposing common evaluation criteria for qualitative research quality?",
+    "response": "Dittrich et al. proposed common evaluation criteria for qualitative research quality due to inconsistent review standards. They highlighted the need for detailed procedures in qualitative data analysis to improve the understanding and interpretation of results."
+  },
+  "score": 0.9594746049641877,
+  "tries": [
+    0.9594746049641877
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "MH-006",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context provided does not contain specific information comparing the approaches to providing examples for user or model guidance between the ReAct framework and the Requirement-Oriented Prompt Engineering (ROPE) training setup. Therefore, based on the given context, I don't know how these approaches differ.",
+    "reference": "Question: How do the approaches to providing examples for user or model guidance differ between the ReAct framework and the Requirement-Oriented Prompt Engineering (ROPE) training setup?\nAnswer: In ReAct, the model learns from one to six in-context examples to improve performance, whereas in the ROPE setup, users are provided with interaction examples to help them deduce gold requirements for developing an LLM app."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

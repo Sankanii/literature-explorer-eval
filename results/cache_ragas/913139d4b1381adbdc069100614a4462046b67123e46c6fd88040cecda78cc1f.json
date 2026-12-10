@@ -1,0 +1,16 @@
+{
+  "id": "SHC-014",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context does not provide specific information on why generic AI agent platforms like Smolagent and Xagent achieved low accuracy on heterogeneous data. However, it does mention that agent evaluation differs from language model evaluation in fundamental ways, and that agents can be used on tasks that are harder, more realistic, have more real-world utility, and usually don't have a single correct answer. This suggests that the challenges faced by generic AI agent platforms in handling heterogeneous data may be related to the complexity and diversity of the tasks they are designed to perform.",
+    "reference": "Question: Why did generic AI agent platforms like Smolagent and Xagent achieve low accuracy on heterogeneous data?\nAnswer: They achieved low accuracy because they focused on either unstructured or structured data but could not effectively generate the data profile for heterogeneous data."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

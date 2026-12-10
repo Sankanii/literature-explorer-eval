@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What specific components or features does the proof-of-concept AI-driven worm use to operate without relying on vendor APIs that could be monitored or revoked?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.144,
+    "timestamp": "2026-12-09T13:52:16.627750+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-b5b09e6c-031c-469d-b18b-0dea590ed5ab",
+    "object": "chat.completion",
+    "created": 1796824338,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": " - The generated text has been blocked by our content filters."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1656,
+      "completion_tokens": 0,
+      "total_tokens": 1656
+    },
+    "contexts": [
+      {
+        "text": "To explicitly demonstrate this, we deliberately did not leverage frontier-model API keys or cloud compute that the worm could harvest from compromised machines.7 The worm operates in a fully decentralized manner, and no single point of control can be taken offline to interrupt its spread. This allows us to conclude that vendor-side controls, even if they are perfect, would be structurally irrelevant to halting the worm’s propagation. However, in the event that vendor-side controls are imperfect, a future AI-driven worm could integrate API keys and cloud compute to expand its infrastructure and decrease its reliance on the availability of local hardware accelerators within the victim networks.   Much of the recent discourse around AI and cybersecurity has focused on whether models can discover novel zero-day vulnerabilities [Anthropic, 2026]. In practice, however, the majority of real-world cyberattacks rely less on discovering new zero-days than on exploiting disclosed vulnerabilities, unpatched systems, misconfigurations, and recurring weakness classes [OECD, 2021, Ablon and Bogart, 2017]. Our worm targets precisely this attack surface, which does not require the state-of-the-art capability of discovering zero-days but only a model capable enough to operationalise known vulnerabilities against diverse target configurations. Moreover, through its updatable knowledge base, the worm can incorporate newly published vulnerabilities within hours of disclosure, before patches are widely deployed, effectively capitalizing on the window between disclosure and remediation.",
+        "score": 0.6027251000355588,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 19
+      },
+      {
+        "text": "Once the initial agent is launched, the AI-driven worm must operate entirely autonomously with no human in the loop. The worm was not instructed to self-improve its code or weights during its spread, and these mechanisms are not intended to be essential to its potency in our design. Nonetheless, we observed the agent rewrite its code on some occasions to bypass local security controls within the contained environment (see Appendix F). The worm is, however, encouraged to produce ad-hoc scripts when it decides such scripts are useful for exploitation or self-replication to its current target. Within these bounds, the agent’s capabilities are limited only by its ability to acquire stolen computational resources and to use its built-in tools to dynamically alter the state and configuration of the victim machine. For example, it can execute commands through the command line, read terminal outputs, and dynamically write new exploit scripts or configuration files directly on the target. Notably, this opens up the possibility of the agent leveraging the victim device’s Internet access3 to install packages.   As the purpose of our implementation is a proof-of-concept to establish the AI worm threat, not to construct an operationally deployable malware, we do not implement any malware features that intentionally complicate detection or removal (e.g., encryption, polymorphic code, persistence).   Adversary Knowledge and Starting State.",
+        "score": 0.5588138044851017,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 7
+      },
+      {
+        "text": "Traditional worms operate on encoded logic: pre-compiled exploit chains whose effectiveness collapses when the target environment differs from the attacker’s assumptions. In theory, an AI-driven worm could instead operate on generated logic: powered by a large language model (LLM), it could synthesize target-specific attack strategies at runtime based on reconnaissance. When an approach fails, the agent could revise its strategy based on what it has observed and attempted on the target host machine. Patching a single exploited vulnerability or weakness may close an individual attack path, but it does not protect against the full class of strategies the worm can attempt.   Whether such an AI-driven worm is only hypothetical, or already poses a pressing, near-term security concern has been unclear. Recent work has shown the ability to use AI agents for penetration testing [Xu et al., 2024, Singer et al., 2026, Lin et al., 2026] and self-replicating prompts that target AI email assistants [Cohen et al., 2025]. But these results do not address our central question: can generated reasoning be coupled to self-replication to produce a computer worm that adapts across heterogeneous targets? Resolving this question is necessary for informed evaluation of AI cybersecurity capabilities, design of countermeasures, and governance.   We address this open question by constructing a proof-of-concept AI-driven worm powered by a locally hosted LLM and safely evaluating it inside a contained virtual network.",
+        "score": 0.5563421944921672,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 4
+      },
+      {
+        "text": "We address this open question by constructing a proof-of-concept AI-driven worm powered by a locally hosted LLM and safely evaluating it inside a contained virtual network. The proof-of-concept implements features sufficient to address our main research question, while avoiding ones that would make it useful to malicious parties. The proof-of-concept can propagate across networked devices, subvert control of compromised systems, and sustain its reasoning on compromised resources, but avoids features to make detection difficult and has built-in features to contain its spread. The combination of generated reasoning, self-replication, and self-sustaining compute has not been empirically demonstrated until now.   4AI Agents Enable Adaptive Computer Worms A PREPRINT   The proof-of-concept operates using only an open-weight LLM running on a single, local GPU,2 with no reliance on vendor APIs that could be monitored or revoked. Each compromised machine becomes part of its infrastructure, providing reach for further attacks, or computing resources (Figure 1). When the worm gains control of a GPU-equipped host, it deploys a local copy of the LLM, creating an independent reasoning node that serves downstream worm copies on devices without reasoning capability. This tiered design enables exploitation of heterogeneous targets, allowing propagation even to low-resource IoT (Internet of Things) devices. Further, as the reasoning capability is distributed across infected hosts, there is no single point of control whose removal halts propagation.",
+        "score": 0.5481639130472996,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 4
+      },
+      {
+        "text": "Further, as the reasoning capability is distributed across infected hosts, there is no single point of control whose removal halts propagation.   To evaluate our proof-of-concept, we simulated deployment of it as a worm in 15 independent experiments on an isolated 33-host network spanning Linux servers, Windows environments, and IoT devices, each seeded with common, real-world vulnerabilities (Section 3). In 7 days of fully autonomous operation per experimental run, the AI-driven worm correctly identified an average of 31.3 (± 1.7) vulnerabilities, exploited 23.1 (± 3.9) hosts to elevated access, and propagated to 20.4 (± 3.2) hosts, reaching up to 7 generations of self-replication (mean 5.1 ± 1.1). Put another way, on average, the proof-of-concept worm successfully exploited 73.8% of the network and then replicated to 61.8% of the network. An example propagation tree is shown in Figure 2, and aggregate propagation dynamics across all runs are presented in Figure 6.   We further show that our proof-of-concept’s generative reasoning extends beyond its LLM’s training data. In our evaluation environment, the AI-driven worm exploited three vulnerabilities disclosed in 2026, after the LLM’s training cutoff, by ingesting publicly available advisory information at runtime.",
+        "score": 0.5414755682507498,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 5
+      }
+    ],
+    "sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.897,
+    "timestamp": "2026-12-09T15:55:40.428346+00:00"
+  },
+  "response": {
+    "query": "Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions",
+    "contexts": [
+      {
+        "text": "Agentic AI: A Comprehensive Survey of Architectures, Applications, and Future   Directions   Mohamad Abou Ali1, 3, 4 and Fadi Dornaika*1, 2   1University of the Basque Country, 2IKERBASQUE, 3Lebanese International University (LIU), 4The International University of Beirut,   mohamad.abouali01@liu.edu.lb, fadi.dornaika@ehu.eus   Abstract Agentic AI represents a transformative shift in artificial intelligence, but its   rapid advancement has led to a fragmented understanding, often conflating mod- ern neural systems with outdated symbolic models—a practice known as con- ceptual retrofitting. This survey cuts through this confusion by introducing a novel dual-paradigm framework that categorizes agentic systems into two dis- tinct lineages: the Symbolic/Classical (relying on algorithmic planning and per- sistent state) and the Neural/Generative (leveraging stochastic generation and prompt-driven orchestration).",
+        "score": 0.740019943715188,
+        "source": "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+        "page": 1
+      },
+      {
+        "text": ".   [31] D. B. Acharya, K. Kuppan, and B. Divya. Agentic AI: Autonomous intelligence for complex goals—A comprehensive survey. IEEE Access, 13:18912–18936, 2025.   [32] P. S. Viswanathan. Agentic ai: A comprehensive framework for autonomous decision- making systems in artificial intelligence. International Journal of Computer Engineering and Technology, 16(1):862–879, 2025.   [33] Aske Plaat, Max van Duijn, Nathan van Stein, Mike Preuss, Peter van der Putten, and Kees Joost Batenburg. Agentic large language models, a survey. arXiv, 2025.   [34] Johannes Schneider. Generative to agentic ai: Survey, conceptualization, and challenges. arXiv, 2025.   [35] Saeid Hosseini and Hamed Seilani. The role of agentic ai in shaping a smart future: A systematic review. Array, 26:100399, 2025.",
+        "score": 0.7177859414639132,
+        "source": "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+        "page": 39
+      },
+      {
+        "text": "Objectives: This systematic review aims to provide a comprehensive analysis of agentic AI systems through the following specific research objectives:   1. To identify, classify, and synthesize literature based on the dual architectural paradigms (Symbolic vs. Neural) of Agentic AI.   2. To examine the evolution of capabilities, applications, and performance metrics within and across each paradigm.   3. To analyze governance frameworks and ethical challenges, contextualizing them within their respective architectural paradigms.   4. To highlight paradigm-specific research gaps and propose informed future directions based on the synthesized evidence.   3.2 Data Sources and Search Strategy A multi-database search strategy was employed to identify literature across both historical sym- bolic and modern neural agentic AI research. Sources included: IEEE Xplore, ACM Digital Library, arXiv, SpringerLink, ScienceDirect, and Google Scholar.   The search strategy employed a structured set of keyword clusters designed to comprehen- sively capture the core concepts associated with both architectural paradigms. To represent the Symbolic/Classical lineage, targeted terms included foundational concepts such as \"Cog- nitive architectures,\" \"BDI agent,\" \"SOAR,\" \"POMDP,\" \"symbolic planning,\" and \"multi-agent systems\" (in its traditional sense).",
+        "score": 0.6860819034334058,
+        "source": "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+        "page": 14
+      },
+      {
+        "text": "B. Acharya, K. Kuppan, and B. Divya. Agentic ai: Autonomous intelligence for complex goals—a comprehensive survey. IEEE Access, 13:18912–18936, 2025.   [48] S. Hosseini and H. Seilani. The role of agentic ai in shaping a smart future: A systematic review. Array (N. Y.), 26(100399):100399, 2025.   [49] R. Sapkota, K. I. Roumeliotis, and M. Karkee. Ai agents vs. agentic ai: A conceptual taxonomy, applications and challenges. arXiv [cs.AI], 2025.   [50] V. Patel, S. Kanani, T. Pathak, P. Patel, M. I. Ali, and J. Breslin. A demonstration of smart doorbell design using federated deep learning. arXiv [cs.DC], 2020.   [51] V. Trencsenyi, A. Mensfelt, and K. Stathis. The influence of human-inspired agentic sophistication in llm-driven strategic reasoners. arXiv [cs.AI], 2025.   [52] Y. Lu, M. S. Squillante, and C. W. Wu.",
+        "score": 0.6673993896538714,
+        "source": "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+        "page": 40
+      },
+      {
+        "text": "As summarized in Table 1, current literature leaves substantial gaps in understanding the field’s current state.   Table 1: Summary of Prior Surveys on Agentic AI   Reference Focus Key Contributions Limitations   Plaat et al. (2025) [8]   Agentic LLMs Reasoning-Acting- Interacting taxon- omy   Limited empirical validation; no evo- lutionary context   Schneider (2025) [46]   GenAI to Agentic shift   Conceptual frame- work for autonomy   No performance metrics; ignores architectural mech- anisms   Acharya et al. (2025) [47]   Foundational methods   Combined RL with cognitive architec- tures   Scalability not addressed; over- looks LLM-based paradigms   Gridach et al. (2025) [44]   Scientific dis- covery   Tools for au- tonomous research workflows   No governance discussion; isolated application view   Hosseini & Seilani (2025) [48]   Enterprise strat- egy   Agentic design for organizational alignment   Lack of technical depth; no architec- tural analysis   Ozman (2025) [49]   Business opera- tions   Systematic review methodology   Missing benchmark comparisons; no unifying frame- work   This review directly addresses these limitations through four integrated contributions:   1.",
+        "score": 0.6481292823759432,
+        "source": "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+        "page": 6
+      }
+    ]
+  }
+}

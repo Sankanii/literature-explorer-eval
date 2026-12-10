@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Why Do Multi-Agent LLM Systems Fail"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.386,
+    "timestamp": "2026-12-09T15:56:09.297371+00:00"
+  },
+  "response": {
+    "query": "Why Do Multi-Agent LLM Systems Fail",
+    "contexts": [
+      {
+        "text": "Why Do Multi-Agent LLM Systems Fail?   Mert Cemri1∗ Melissa Z. Pan1∗ Shuyi Yang2∗ Lakshya A Agrawal1 Bhavya Chopra1 Rishabh Tiwari1 Kurt Keutzer1 Aditya Parameswaran1 Dan Klein1   Kannan Ramchandran1 Matei Zaharia1 Joseph E. Gonzalez1 Ion Stoica1   1UC Berkeley 2Intesa Sanpaolo *Equal Contribution   Abstract   Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (κ = 0.88).",
+        "score": 0.7274365597051251,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 1
+      },
+      {
+        "text": "(Tolstoy [1]) “Successful systems all work alike; each failing system has its own problems.” (Berkeley’25)   1 Introduction   Recently, Large Language Model (LLM) based agentic systems have gained significant attention in the AI community [2–4]. Building on this characteristic, multi-agent systems are increasingly explored in various domains, such as software engineering, drug discoveries, scientific simulations, and general-purpose agents [5–11]. In this study, we define an LLM-based agent as an artificial entity with prompt specifications (initial state), conversation trace (state), and ability to interact with the environments such as tool usage (action). A multi-agent system (MAS) is then defined as a collection of agents designed to interact through orchestration, enabling collective intelligence. MAS are structured to coordinate efforts, enabling task decomposition, performance parallelization, context isolation, specialized model ensembling, and diverse reasoning discussions [12–17].   Despite the increasing adoption of MAS, their performance gains often remain minimal compared to single-agent frameworks [18] or simple baselines like best-of-N sampling [19]. Our empirical   1https://github.com/multi-agent-systems-failure-taxonomy/MAST 2https://huggingface.co/datasets/mcemri/MAST-Data   39th Conference on Neural Information Processing Systems (NeurIPS 2025) Track on Datasets and Benchmarks.   ar X   iv :2",
+        "score": 0.6682296728032849,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 1
+      },
+      {
+        "text": "LLM agents exhibit advanced reasoning and planning capabilities, approaching human-like levels of decision-making and interaction. These agents are adept at perceiving their environments, making informed decisions, and executing actions based on complex contexts [106]. Inspired by the impressive abilities of a single LLM agent, LLM Multi-Agent systems have been proposed   (see Figure 19). Such systems work based on several agents having collective intelligence and specialized skills, in which case each one is specialized to outperform in a specific domain. This specialization allows for a distributed approach to problem-solving, where each agent contributes its unique expertise, enhancing the overall effectiveness and efficiency of the system. In this scenario, multiple autonomous agents work together in planning, discussion, and decision-making, closely resembling human group collaboration in solving tasks. This approach leverages the communication abilities of LLMs, using their text generation for interaction and response to text inputs [28].   Fig. 19. The Architecture of LLM-MA Systems   The application of LLM-MA systems spans across various fields, broadly categorized into two main types: problem solving and world simulation [28]. For problem-solving applications, such as multi-robot systems [58] and software development [20], these systems enable interactions among diverse agents. This collaborative   Proc. ACM Meas. Anal. Comput. Syst., Vol. 37, No. 4, Article 111.",
+        "score": 0.617189596017694,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 28
+      },
+      {
+        "text": "Why do multi-agent llm systems fail? arXiv preprint arXiv:2503.13657, 2025.   [16] Mingyan Gao, Yanzi Li, Banruo Liu, Yifan Yu, Phillip Wang, Ching-Yu Lin, and Fan Lai. Single- agent or multi-agent systems? why not both? arXiv preprint arXiv:2505.18286, 2025.   [17] Graham Neubig. Don?t sleep on single-agent systems. https://openhands.dev/blog/dont-s leep-on-single-agent-systems, 2024. Accessed: 2026-04-06.   [18] Cognition AI. Don?t build multi-agents. https://cognition.ai/blog/dont-build-multi-a gents, 2025. Accessed: 2026-04-06.",
+        "score": 0.6022181746222132,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 30
+      },
+      {
+        "text": "One of the issues is hallucination, where agents generate outputs based on incorrect or fabricated information, representing a significant challenge for both LLMs and LLM agents. This problem becomes even more complex in a multi-agent context due to the interconnected nature of these agents and their frequent communication. Misinformation originating from a single agent can propagate across interconnected agents, creating a cascade of erroneous outputs throughout the system [41]. Another critical issue is the presence of malicious agents within the system. In one case, these agents may   operate in a passive listening mode, where they receive information shared by other agents to perform tasks, but at the same time, they leak confidential information to attackers deliberately [9]. In another case, malicious LLM agents may engage in an active communication mode, spreading virus-infected files, phishing messages, or other malicious code, attempting to attack or disrupt other agents within the system [22]. Efforts to address these challenges have focused on two key areas:   • HallucinationMitigation: It is crucial to correct errors at the individual agent level and also to manage the flow of information between agents, thereby preventing the spread of inaccurate information throughout the entire system [28].   • Malicious Agent Detection and Mitigation: Incorporating human feedback and user authorization for each step can help reduce these threats. This necessitates designing the system with robust security measures to prevent unauthorized access or misuse.",
+        "score": 0.5881514099659128,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 29
+      }
+    ]
+  }
+}

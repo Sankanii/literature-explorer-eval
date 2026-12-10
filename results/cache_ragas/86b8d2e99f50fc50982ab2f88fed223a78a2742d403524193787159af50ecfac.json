@@ -1,0 +1,14 @@
+{
+  "id": "SHC-036",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the ALFWorld environment, why are 'sparse thoughts' included in the ReAct prompts?",
+    "response": "In the ALFWorld environment, 'sparse thoughts' are included in the ReAct prompts to decompose the goal, track subgoal completion, determine the next subgoal, and reason via commonsense where to find an object and what to do with it. These thoughts help guide the language model agent in completing tasks by providing structured reasoning and action traces."
+  },
+  "score": 0.9825334704732395,
+  "tries": [
+    0.9825334704732395
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "SHF-002",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What software tools were used to compute averages and standard deviations when the researchers downloaded datasets from publicly accessible sources?",
+    "response": "The software tools used to compute averages and standard deviations when the researchers downloaded datasets from publicly accessible sources were Python (v.3.11.9) and R (v.2023.06.0+421)."
+  },
+  "score": 0.9543892141409933,
+  "tries": [
+    0.9543892141409933
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"good morning\" into Spanish."
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 2.151,
+    "timestamp": "2026-12-09T13:52:43.685100+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-c42687c7-084b-4986-8eb3-0e7a45b65566",
+    "object": "chat.completion",
+    "created": 1796824366,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide a direct translation for \"good morning\" into Spanish. However, based on the context of the translation agents, the Spanish translation for \"good morning\" is \"buenos días.\""
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 42,
+      "total_tokens": 1729
+    },
+    "contexts": [
+      {
+        "text": "...   Manager   Task Spanish agent   Task French agent   Task Italian agent   18 A practical guide to building agentsFor example, here’s how you could implement this pattern in the Agents SDK:   Python   1   2   3   4   5   6   7   8   9   10   11   12   13   14   15   16   17   18   19   20   21   22   23   from import   \"manager_agent\"   \"You are a translation agent. You use the tools given to you to   translate.\"   \"translate_to_spanish\"   \"Translate the user's message to Spanish\"   \"translate_to_french\"   \"Translate the user's message to French\"   \"translate_to_italian\"   \"Translate the user's message to Italian\"   agents Agent, Runner   manager_agent = Agent(       name= ,       instructions=(                      \"If asked for multiple translations, you call the relevant tools.\"       ),       tools=[           spanish_agent.as_tool(               tool_name= ,               tool_description= ,           ),           french_agent.as_tool(               tool_name= ,               tool_description= ,           ),",
+        "score": 0.3788701869291672,
+        "source": "033 - A practical guide to building agents.pdf",
+        "page": 18
+      },
+      {
+        "text": "That’s great news! Why are you run- ning? Sam: I’ve been involved in local politics for years now, and I really feel like I can make a difference in our community. Plus, I want to bring new ideas and perspectives to the table.Generative Agents UIST ’23, October 29-November 1, 2023, San Francisco, CA, USA   Figure 3: A morning in the life of a generative agent, John Lin. John wakes up around 6 am and completes his morning routine, which includes brushing his teeth, taking a shower, and eating breakfast. He briefly catches up with his wife, Mei, and son, Eddy, before heading out to begin his workday.   Figure 4: At the beginning of the simulation, one agent is initialized with an intent to organize a Valentine’s Day party. Despite many possible points of failure in the ensuing chain of events—agents might not act on that intent, might forget to tell others, might not remember to show up—the Valen- tine’s Day party does, in fact, occur, with a number of agents gathering and interacting.   Later that day, after Sam left, Tom and John, who heard the news from another source, discuss Sam’s chances of winning the election:   John: I heard that Sam Moore is running for mayor in the local election. Do you think he has a good chance of winning?",
+        "score": 0.3779629167214481,
+        "source": "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+        "page": 6
+      },
+      {
+        "text": "• Integrate modal particles like \"Õ× @\" (hmm), \" èñK   @\" (yes), \"I. J £\"(okay), and \" é<Ë @ Z A �� à@ \" (God willing)   to mimic natural conversational flow.   • Show empathy and understanding using phrases like \"½�®Ê�̄ Ñê ®�JÓ A K @\" (I understand your concern),   \"¼Y«A� � àA ��« A Jë A Jk@\" (We are here to help you), and \"ø ñ �̄ �I K   @\" (You’re strong).   • If the clinical note mentions Labor Day, change it to Saudi National Day to reflect the local culture.   22• Include culturally relevant greetings and expressions like \"ÕºJ Ê« ÐC�Ë@\" (Peace be upon you),   \" é<Ë YÒmÌ'@\" (Praise be to God), and \" é<Ë @ Z A �� AÓ\" (God has willed it).   • Incorporate references to Islamic beliefs and practices where appropriate, such as mentioning prayer or seeking guidance from Allah.   • Use Saudi Najdi dialect expressions and vocabulary to enhance the authenticity of the conversation.",
+        "score": 0.37682654190305714,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 12
+      },
+      {
+        "text": "We demonstrate the behavior of generative agents by tracing the output of our system over the course of one day for the agent John Lin (Figure 3). In the Lin family, John is the first to wake up at 7 a.m. He brushes his teeth, takes a shower, gets dressed, eats breakfast, and checks the news at the dining table in the living room. At 8 a.m., Eddy follows suit, rushing out of bed to prepare for his classes. He catches up with John just as he is about to head out:   John: Good morning Eddy. Did you sleep well? Eddy: Good morning dad. Yeah, I slept great. John: That’s good. What are you working on today? Eddy: I’m working on a new music composition for my class. It’s due this week, so I’m trying to get it finished. But I’m having so much fun with it! John: That sounds great!   Soon after Eddy heads out, Mei wakes up and joins John. Mei asks about her son, and John recalls the conversation they just had:   Mei: Did Eddy already leave for school? John: Yes, he just left. He’s working on a music composition for his class. Mei: Oh, that’s wonderful! Tell me about it. John: I think he’s really enjoying it! He said he’s having a lot of fun with it. Mei: That’s great!",
+        "score": 0.37595643344670815,
+        "source": "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+        "page": 6
+      },
+      {
+        "text": "Lamda: Language models for dialog applications. CoRR, abs/2201.08239.   H. Holden Thorp. 2023. Chatgpt is fun, but not an author. Science, 379(6630):313–313.   Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurélien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. 2023a. Llama: Open and efficient foundation language models. CoRR, abs/2302.13971.   Hugo Touvron, Louis Martin, Kevin Stone, Peter Al- bert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton- Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, An- thony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan,",
+        "score": 0.37198527740383386,
+        "source": "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+        "page": 13
+      }
+    ],
+    "sources": [
+      "033 - A practical guide to building agents.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf"
+    ]
+  }
+}

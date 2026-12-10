@@ -1,0 +1,16 @@
+{
+  "id": "SHF-012",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The model used to calculate the BERTScore for evaluating the generated Arabic dialogues is the xlm-roberta-large model by Conneau et al. (2020).",
+    "reference": "Question: Which specific model was used to calculate the BERTScore for evaluating the generated Arabic dialogues?\nAnswer: The xlm-roberta-large model by Conneau et al. (2020) was used because it is multilingual and supports both Arabic and English."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.67,
+    0.8
+  ]
+}

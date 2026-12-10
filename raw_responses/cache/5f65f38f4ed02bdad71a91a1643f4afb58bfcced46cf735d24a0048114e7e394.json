@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.98,
+    "timestamp": "2026-12-09T15:56:31.645483+00:00"
+  },
+  "response": {
+    "query": "What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity",
+    "contexts": [
+      {
+        "text": "What Does It Take to Be a Good AI Research Agent?   Studying the Role of Ideation Diversity Alexis Audran-Reiss1, Jordi Armengol-Estapé1, Karen Hambardzumyan1,2, Amar Budhiraja1, Martin Josifoski1, Edan Toledo1,2, Rishi Hazra1, DespoinaMagka1, Michael Shvartsman1, Parth Pathak1, Justine T Kao1, Lucia Cipolina-Kun1, Bhavul Gauri1, Jean-Christophe Gagnon-Audet1, Emanuel Tewolde1, Jenny Zhang3,4, Taco Cohen1, Yossi Adi1, Tatiana Shavrina1, YoramBachrach1   1FAIR at Meta, 2University College London, 3Meta SuperIntelligence Labs, 4University of British Columbia   AI research agents offer the promise to accelerate scientific progress by automating the design, implementation, and training of machine learning models. However, the field is still in its infancy, and the key factors driving the success or failure of agent trajectories are not fully understood. We examine the role that ideation diversity plays in agent performance. First, we analyse agent trajectories on MLE-bench, a well-known benchmark to evaluate AI research agents, across different models and agent scaffolds.",
+        "score": 0.8574050566571507,
+        "source": "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+        "page": 1
+      },
+      {
+        "text": "Upon examining agent trajectories, we find that Low Diversity agents repeatedly attempt to implement the same model, T5 (Raffel et al., 2020), but consistently fail, resulting in timeouts. In contrast, baseline agents implement a wider range of solutions and are more often able to make correct submissions. Notably, baseline agents also occasionally attempt to implement T5 and encounter similar failures, but their greater ideation diversity allows them to succeed elsewhere. These two competitions also account for a significant portion (estimated at around half) of the observed decline in medal rates.   9Our findings suggest that one reason for the drop in performance is that Low Diversity agents tend to focus on similar ideas that they sometimes cannot successfully implement. In other words, ideation diversity is crucial for performance, as it increases the likelihood that an AI research agent will attempt solutions it is actually capable of executing.   5 Discussion   What does it take to be a good AI research agent? We can imagine a hypothetical future scenario where excellent AI research agents ideate brilliant experiments and have outstanding coding skills to implement them. Until we get to this ideal situation, in practice, even state-of-the-art AI research agents will exhibit limited ideation and implementation capabilities, particularly when evaluated in challenging, real-world settings. In this imperfect, yet realistic, scenario, given the same level of capabilities, we prefer agents with greater ideation diversity. First, because it de-risks implementation pitfalls.",
+        "score": 0.7718756375615512,
+        "source": "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+        "page": 9
+      },
+      {
+        "text": "We study a total of 11,000 AI research agents’ trajectories across multiple agentic frameworks, LLM backbones, and machine learning tasks.   • We show that the choice of agentic scaffold significantly influences ideation diversity. Our results further reveal a significant correlation between ideation diversity and agent performance on MLE-bench tasks.   • Through a controlled experimental design, we establish a causal relationship, showing that increasing ideation diversity leads to improved performance on MLE-bench tasks.   • We confirm that these findings are robust when evaluatedwith alternative performancemetrics. 1Our main results in Section 4.2 are based on decreasing ideation diversity through the prompt shown to the agent. In the   Appendix A, we provide additional results where we control diversity via the sampling temperature parameter.   22 Research Agents andMLE-bench   Agents Broadly, Wooldridge and Jennings (1995) define an agent as a computer system that is situated in some environment and that is capable of autonomous action in this environment in order to meet its design objectives.",
+        "score": 0.678160388020617,
+        "source": "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+        "page": 2
+      },
+      {
+        "text": "We study whether the design of the agent has a significant impact on the diversity of ideas generated by comparing the distribution of models used by AI research agents.   To quantify diversity, we leverage the model architectures that the agent intends to train. From the distribution of model architectures, we compute the Shannon entropy (in base 2), quantifying the average uncertainty (and therefore diversity) of the model architecture used by the AI research agent.   3.3 Controlling Ideation Diversity   As part of our experimentation, we control the level of diversity using the system prompt in the LLM behind the agent. We compare two levels of diversity, the baseline agents and the agents with ablated diversity.   3.3.1 Baseline agents   We run baseline (or control) agents (with 2 scaffolds, AIRAGreedy, and AIRAMCTS), which, by default, are equipped with three mechanisms to enhance diversity. 1. Sibling memory, which provides to a new draft node the memory of its siblings, by including in the context descriptions of the solutions devised by the sibling nodes. 2. Prompt-adaptive complexity, which is a dynamic complexity cue within the system prompt aiming to guide the complexity of artifacts generated by the agents. For the first initial idea, we ask the agent to come up with an idea of minimal complexity.",
+        "score": 0.635809310747923,
+        "source": "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+        "page": 5
+      },
+      {
+        "text": "First, we analyse agent trajectories on MLE-bench, a well-known benchmark to evaluate AI research agents, across different models and agent scaffolds. Our analysis reveals that different models and agent scaffolds yield varying degrees of ideation diversity, and that higher-performing agents tend to have increased ideation diversity. Further, we run a controlled experiment where we modify the degree of ideation diversity, demonstrating that higher ideation diversity results in stronger performance. Finally, we strengthen our results by examining additional evaluation metrics beyond the standard medal-based scoring of MLE-bench, showing that our findings still hold across other agent performance metrics.",
+        "score": 0.6245467655058667,
+        "source": "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

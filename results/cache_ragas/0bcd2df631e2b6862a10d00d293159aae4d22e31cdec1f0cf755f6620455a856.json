@@ -1,0 +1,14 @@
+{
+  "id": "SHC-040",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the CliffSearch framework, how are nodes that fail to meet the 'winner' criteria routed for further processing?",
+    "response": "The context does not provide specific details on how nodes that fail to meet the 'winner' criteria are routed for further processing. It only mentions that winners are defined by passing both reviewer gates (correct and original) and having a score above the median of the generation."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

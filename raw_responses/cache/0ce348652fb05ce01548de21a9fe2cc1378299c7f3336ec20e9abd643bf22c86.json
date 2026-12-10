@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Modeling Earth-Scale Human-Like Societies with One Billion Agents"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.282,
+    "timestamp": "2026-12-09T15:56:25.310633+00:00"
+  },
+  "response": {
+    "query": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+    "contexts": [
+      {
+        "text": "Modeling Earth-Scale Human-Like Societies with   One Billion Agents   Haoxiang Guan1,2†, Jiyan He2,3*†, Liyang Fan3†, Zhenzhen Ren7,2, Shaobin He2, Xin Yu4, Yuan Chen5,   Xueyin Xu2,3, Shuxin Zheng2,3, Yan Gao2,3, Enhong Chen1, Tie-Yan Liu2,3, Zhen Liu2,3,6*   1University of Science and Technology of China, Hefei, China. 2Zhongguancun Academy, Beijing, China.   3Zhongguancun Institute of Artificial Intelligence, Beijing, China. 4Shenzhen University, Shenzhen, China.   5Shanghai University of Finance and Economics, Shanghai, China. 6Tsinghua University, Beijing, China. 7Fudan University, Shanghai, China.   *Corresponding author(s). E-mail(s): hejiyan@zgci.ac.cn; pt-lz@bza.edu.cn;   †These authors contributed equally to this work.   Abstract   Understanding the dynamic evolution of complex social phenomena requires both high-fidelity modeling of human behavior and large-scale simulations. Traditional agent-based models (ABMs) have been employed to study these dynamics, but are constrained by simplified agent behaviors.",
+        "score": 0.8544451315601673,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Traditional agent-based models (ABMs) have been employed to study these dynamics, but are constrained by simplified agent behaviors. Recent advances in large lan- guage models (LLMs) enable agents to exhibit sophisticated social behaviors, yet face significant scaling challenges. We present Light Society, an agent-based simulation framework that advances both fronts. Light Society formalizes social processes as structured transitions of agent and environment states, governed by a set of LLM-powered simulation operations. Joint algorithmic and system opti- mizations, particularly a mixture-of-models engine that combines full LLMs with distilled surrogates, enable Light Society to efficiently simulate societies with over one billion agents. Grounded in real-world demographic profiles from the World Values Survey, simulations of Trust Games and opinion diffusion at up to one bil- lion agents demonstrate Light Society’s high fidelity and efficiency in modeling diverse social phenomena, providing researchers with a practical foundation for   1   ar X   iv :2   50 6.   12 07   8v 2   [ cs   .M A   ] 2   8 Ju   n 20   26         https://arxiv.org/abs/2506.12078v2hypothesis testing and the study of emergent collective behaviors at planetary scale.",
+        "score": 0.5439339950090476,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Grounded in real-world demographic profiles from the World Values Survey, simulations of Trust Games and opinion diffusion at up to one bil- lion agents demonstrate Light Society’s high fidelity and efficiency in modeling diverse social phenomena, providing researchers with a practical foundation for   1   ar X   iv :2   50 6.   12 07   8v 2   [ cs   .M A   ] 2   8 Ju   n 20   26         https://arxiv.org/abs/2506.12078v2hypothesis testing and the study of emergent collective behaviors at planetary scale.   Keywords: Large Language Models, Agent-Based Modeling, Social Simulation, Emergent Behavior, Scalable Architectures   21 Main   The past decade has witnessed remarkable advancements in artificial intelligence, culminating in large language models (LLMs) that not only demonstrate unprece- dented capabilities in language understanding and generation [1–3], but also achieve near-human performance on complex tasks requiring advanced reasoning including mathematics and coding [4, 5]. These capabilities have catalyzed the emergence of LLM-powered autonomous agents that are capable of perceiving their environment, making decisions, and taking actions in complex, dynamic settings [6–8].",
+        "score": 0.5146332865567136,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Convergence at the population level does not, however, imply homogenization of individual reasoning. The mean within-cluster spread, measured as distance from each cluster’s centroid, increases from Day 0 to Day 7 by 3.1× in one cluster and 2.1× in the other (Supplementary Fig. A10b). Agents become more similar in their high-level conclusions while developing more varied rationales within each stance, which shows that Light Society captures heterogeneous reasoning structures alongside macro-level convergence under enriched memory and unrestricted social interaction.   3 Discussion   By scaling LLM-powered social simulation to a billion agents while preserving cogni- tively rich, demographically grounded behavior, Light Society narrows the gap between in-silico social experiments and the population-scale phenomena they are meant to model. The Trust Game and one-billion-agent opinion-diffusion case studies, together with the analyses of variance, language, surrogate choice, network topology, bounded rationality, and free discussion, demonstrate that this scale is reachable in practice and produces interpretable, reproducible social dynamics.   Beyond engineering convenience, planet-scale simulation has scientific payoff. The Trust Game scaling experiments show that systematic demographic effects, such as   12the gap in trust behavior between younger and older trustors, sharpen as the popu- lation grows, while stochastic fluctuations in individual decisions diminish (Fig. 2f,g).",
+        "score": 0.5138434100974734,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 12
+      },
+      {
+        "text": "Each of the 10,000   16demographic profiles is pre-embedded once using OpenAI text-embedding-3-large (d = 3072); the surrogate takes the concatenation of the influencer embedding, target embedding, and one-hot encodings of the two stances (yielding a 6,150- dimensional input) and outputs a 3-class softmax over {disagree, neutral, agree}. To eliminate inference overhead during the billion-agent simulation, we precompute a four-dimensional lookup table T [iprof, tprof, istance, tstance] → final stance of shape [10,000× 10,000× 3× 3], covering all 900 million possible input combinations; during simulation, each interaction reduces to a single array lookup.   Driven by Light Society’s asynchronous event queue, the simulation proceeds for 100 rounds. In each round, 1% of all influencers (approximately 2 million nodes) are randomly sampled and each emits an influence event targeting every one of its influ- encee neighbors, all sharing the same timestamp. Light Society’s event-aggregation mechanism merges these concurrent events into a single batch, which the policy opera- tion resolves through one vectorized lookup on the prediction table using both agents’ profile indices and current stances.",
+        "score": 0.505908685276139,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 16
+      }
+    ]
+  }
+}

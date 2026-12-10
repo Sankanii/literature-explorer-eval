@@ -1,0 +1,14 @@
+{
+  "id": "SHF-029",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What specific general text corpus can be used to analyze the emergence of task-specific abilities as a function of a language model's perplexity?",
+    "response": "The specific general text corpus that can be used to analyze the emergence of task-specific abilities as a function of a language model's perplexity is WikiText103."
+  },
+  "score": 0.9988037683765277,
+  "tries": [
+    0.9988037683765277
+  ]
+}

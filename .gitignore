@@ -1,0 +1,18 @@
+# Secrets - never commit real API keys
+.env
+
+# Virtual environment (recreate it with: python -m venv venv)
+venv/
+
+# Python bytecode cache
+__pycache__/
+
+# macOS folder metadata
+.DS_Store
+
+# Office lock files (created while a file is open in Excel/Word)
+~$*
+
+# Extracted papers and zip archives (large binary files)
+data/papers/
+*.zip

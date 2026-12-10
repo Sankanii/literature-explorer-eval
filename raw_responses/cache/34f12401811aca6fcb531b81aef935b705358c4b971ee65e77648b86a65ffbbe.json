@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tell me about agents."
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 2.171,
+    "timestamp": "2026-12-09T13:52:53.393425+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-f9ff22e3-0ea7-4d77-8ff6-3a6096fc9f6c",
+    "object": "chat.completion",
+    "created": 1796824375,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Agents are systems that independently accomplish tasks on your behalf. They leverage large language models (LLMs) to manage workflow execution, make decisions, and recognize when a workflow is complete. Agents have access to various tools to interact with external systems and dynamically select the appropriate tools depending on the workflow's current state. They operate within clearly defined guardrails and can proactively correct their actions if needed. Unlike conventional automation, agents are uniquely suited to workflows where traditional deterministic and rule-based approaches fall short. They are designed to handle complex, multi-step tasks and can perform actions such as booking a restaurant reservation, committing a code change, or generating a report."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1619,
+      "completion_tokens": 132,
+      "total_tokens": 1751
+    },
+    "contexts": [
+      {
+        "text": "A practical   guide to   building agentsContents   What is an agent? 4 When should you build an agent? 5 Agent design foundations 7 Guardrails 24 Conclusion 32   2 Practical guide to building agentsIntroduction   Large language models are becoming increasingly capable of handling complex, multi-step tasks. Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as agents.   This guide is designed for product and engineering teams exploring how to build their first agents, distilling insights from numerous customer deployments into practical and actionable best practices. It includes frameworks for identifying promising use cases, clear patterns for designing agent logic and orchestration, and best practices to ensure your agents run safely, predictably,   and effectively.    After reading this guide, you’ll have the foundational knowledge you need to confidently start building your first agent.   3 A practical guide to building agentsWhat is an agent? While conventional software enables users to streamline and automate workflows, agents are able to perform the same workflows on the users’ behalf with a high degree of independence.   Agents are systems that independently accomplish tasks on your behalf.   A workflow is a sequence of steps that must be executed to meet the user’s goal, whether that's resolving a customer service issue, booking a restaurant reservation, committing a code change,   or generating a report.",
+        "score": 0.5184111935082912,
+        "source": "033 - A practical guide to building agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Agents are systems that independently accomplish tasks on your behalf.   A workflow is a sequence of steps that must be executed to meet the user’s goal, whether that's resolving a customer service issue, booking a restaurant reservation, committing a code change,   or generating a report.   Applications that integrate LLMs but don’t use them to control workflow execution—think simple chatbots, single-turn LLMs, or sentiment classifiers—are not agents.   More concretely, an agent possesses core characteristics that allow it to act reliably and consistently on behalf of a user:   01 It leverages an LLM to manage workflow execution and make decisions. It recognizes when a workflow is complete and can proactively correct its actions if needed. In case   of failure, it can halt execution and transfer control back to the user.   02 It has access to various tools to interact with external systems—both to gather context and to take actions—and dynamically selects the appropriate tools depending on the workflow’s current state, always operating within clearly defined guardrails.   4 A practical guide to building agentsWhen should you build an agent?   Building agents requires rethinking how your systems make decisions and handle complexity. Unlike conventional automation, agents are uniquely suited to workflows where traditional deterministic and rule-based approaches fall short.   Consider the example of payment fraud analysis. A traditional rules engine works like a checklist, flagging transactions based on preset criteria.",
+        "score": 0.5175344663275626,
+        "source": "033 - A practical guide to building agents.pdf",
+        "page": 4
+      },
+      {
+        "text": "Artificial intelligence (AI) developers are shifting their focus to building agents that can operate independently, with little human intervention. To be an agent is to have the ability to perceive   and act on an environment in a goal-directed and autonomous way1. For example, a digital agent could be programmed to browse the web and make online purchases on behalf of a user — comparing prices, selecting items and completing checkouts. A robot with arms could be an agent if it could pick up objects, open doors or assemble parts without being told how to do each step.   Companies such as the digital-marketing firm Salesforce, based in San Francisco, California, and computer graphics and hardware firm Nvidia, based in Santa Clara, California, are already offering customer-services solutions for businesses, using agents. In the near future, AI assistants might be able to fulfil complex multistep requests, such as ‘get me a better mobile- phone contract’, by retrieving a list of contracts from a price-comparison website, selecting the best option, authorizing the switch, cancelling the old contract, and arranging the transfer of cancellation fees from the user’s bank account.   The rise of more-capable AI agents is likely to have far-reaching political, economic and social consequences.",
+        "score": 0.5076552315850261,
+        "source": "183 - We need a new ethics for a world of AI agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "In this paper, we follow the definition of agent that consists of “brain, perception, and action” [31]. These components satisfy the minimum requirements for agents to understand, reason, and act on the environment around them.   Agent Persona. An agent persona describes the role or personality that the agent should take on, including any other instructions specific to that agent. Personas also contain descriptions of any tools the agent has access to. They make the agent aware of their role, the purpose of their tools, and how to leverage them effectively. Researchers have found that “shaped personality verifiably influences Large Language Model (LLM) behavior in common downstream (i.e. subsequent) tasks, such as writing social media posts” [21]. Solutions that use multiple agent personas to solve problems also show significant improvements compared to Chain-of-Thought (CoT) prompting where the model is asked to break down its plans step by step [28, 29].   Tools. In the context of AI agents, tools represent any functions that the model can call. They allow the agent to interact with external data sources by pulling or pushing information to that source. An example of an agent persona and associated tools is a professional contract writer. The writer is given a persona explaining their role and the types of tasks it must accomplish. It is also given tools related to adding notes to a document, reading an existing document, or sending an email with a final draft.   Single Agent Architectures.",
+        "score": 0.4937982423516561,
+        "source": "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+        "page": 2
+      },
+      {
+        "text": "Each of the key terms in the definition are unpacked below.   Artificial agents   What it means to be an agent, for our purposes, is to have the ability to act upon and perceive an environment in a goal-directed and autonomous way (Russell and Norvig, 1995, 31–35, 42–45; see also Okasha, 2018, 14; Burr et al., 2018, 738–42). An artificial agent acting on a user’s behalf therefore requires the ability to autonomously plan and execute sequences of actions, including actions that are information-seeking in nature, in a way that is conducive to achieving a high-level, user-specified goal (Shavit et al., 2023). For example, a user may ask an AI assistant to book them a table at a restaurant in the evening. In the first instance, the AI assistant may register that it lacks the necessary information to execute the user’s request, so it asks the user for their preferences with respect to cuisine, location and timing, and it may also retrieve events from the user’s calendar to avoid conflicts with pre-existing events. With that information, the AI assistant may then conduct a web search to discern appropriate options, check in with the user about their preferences with respect to the options provided, and finally book a suitable restaurant by auto-populating and submitting a web form on the restaurant’s website.",
+        "score": 0.48852697081420154,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 21
+      }
+    ],
+    "sources": [
+      "033 - A practical guide to building agents.pdf",
+      "033 - A practical guide to building agents.pdf",
+      "183 - We need a new ethics for a world of AI agents.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  }
+}

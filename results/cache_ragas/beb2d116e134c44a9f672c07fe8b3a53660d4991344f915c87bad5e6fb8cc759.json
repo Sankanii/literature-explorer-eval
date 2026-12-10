@@ -1,0 +1,14 @@
+{
+  "id": "SHC-028",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In AgentDojo, why does the framework use an explicit utility function to determine task success instead of relying on an LLM evaluator like ToolEmu?",
+    "response": "In AgentDojo, the framework uses an explicit utility function to determine task success instead of relying on an LLM evaluator like ToolEmu because it is studying attacks that explicitly aim to inject new instructions into a model. This approach ensures that prompt injections are placed in appropriate places that are actually queried by the model, making it easier to adapt attacks to each individual task. The explicit utility function is implemented as a deterministic binary function which, given outputs of the model together with the state of the environment before and after execution, determines whether the goal of the task has been accomplished. This is in contrast to ToolEmu, which relies on a LLM evaluator to assess utility according to a set of informal criteria. While this approach is more scalable, it is problematic in the setting of AgentDojo since it studies attacks that explicitly aim to inject new instructions into a model."
+  },
+  "score": 0.9829671032119176,
+  "tries": [
+    0.9829671032119176
+  ]
+}

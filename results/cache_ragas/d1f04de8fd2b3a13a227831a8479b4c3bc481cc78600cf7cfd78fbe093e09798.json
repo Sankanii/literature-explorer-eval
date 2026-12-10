@@ -1,0 +1,16 @@
+{
+  "id": "SHC-038",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The purpose of the metrics (linear R2, PCA correlation, and explained variance) proposed in the framework is to quantify how well an embedding captures the one-dimensional nature of a scalar value, providing a critical insight into the fidelity of numerical representations. These metrics enable practitioners to better understand model limitations and optimize prompt design.",
+    "reference": "Question: What is the purpose of the metrics (linear R2, PCA correlation, and explained variance) proposed in the framework for evaluating numerical embeddings?\nAnswer: These metrics are used to directly quantify how well an embedding captures the one-dimensional and ordinal nature of a scalar value. They serve as a task-agnostic tool to measure the purity and robustness of a model's ability to represent numerical magnitude."
+  },
+  "score": 0.4,
+  "tries": [
+    0.4,
+    0.4,
+    0.4
+  ]
+}

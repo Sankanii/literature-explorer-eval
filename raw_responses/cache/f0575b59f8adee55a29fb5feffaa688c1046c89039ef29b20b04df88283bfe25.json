@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is DSPy?"
+      }
+    ]
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.006,
+    "timestamp": "2026-12-09T15:51:29.319349+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-fe994349-cae9-4755-8876-2ed72e70e7dd",
+    "object": "chat.completion",
+    "created": 1796831491,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "DSPy is a programming model that aims to optimize arbitrary pipelines from high-level declarative signatures by bootstrapping high-quality multi-stage demonstrations with constraints. It translates string-based prompting techniques into declarative modules that carry natural-language typed signatures, allowing for the composition of modular operators to build text transformation graphs. The DSPy compiler automatically generates optimized language model invocation strategies and prompts from a program, improving quality or cost. DSPy modules are parameterized and can learn how to apply compositions of prompting, finetuning, augmentation, and reasoning techniques."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1524,
+      "completion_tokens": 111,
+      "total_tokens": 1635
+    },
+    "contexts": [
+      {
+        "text": "DSPy seeks to generalize this space: it offers a rich framework for optimizing arbitrary pipelines from high-level declarative signatures, by bootstrapping high-quality multi-stage demon- strations with constraints. In this framework, DSPy teleprompters may apply optimization using model selection techniques like cross-validation or, in principle, with sophisticated techniques in- volving RL and LM feedback (Hu et al., 2023; Zhao et al., 2023a; Shinn et al., 2023) or learned or Bayesian hyperparameter optimization methods (Bergstra et al., 2013; Akiba et al., 2019).   The present paper seeks to motivate DSPy as a programming model and to report new empirical findings from applying the DSPy compiler. This is inspired by formative work by Bergstra et al. (2010; 2013), Paszke et al. (2019), and Wolf et al. (2020), who support their respective programming models with a mix of benchmark numbers and some qualitative measures.",
+        "score": 0.5589199554775366,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 3
+      },
+      {
+        "text": "We argue that this approach, while pervasive, can be brittle and unscalable—conceptually akin to hand-tuning the weights for a classifier. A given string prompt might not generalize to different pipelines or across different LMs, data domains, or even inputs.   Toward a more systematic approach to designing AI pipelines, we introduce the DSPy programming model.1 DSPy pushes building new LM pipelines away from manipulating free-form strings and closer to programming (composing modular operators to build text transformation graphs) where a compiler automatically generates optimized LM invocation strategies and prompts from a program. We draw inspiration from the consensus that emerged around neural network abstractions (Bergstra et al., 2013), where (1) many general-purpose layers can be modularly composed in any complex architecture and (2) the model weights can be trained using optimizers instead of being hand-tuned.   To this end, we propose the DSPy programming model (Sec 3). We first translate string-based prompting techniques, including complex and task-dependent ones like Chain of Thought (Wei et al., 2022) and ReAct (Yao et al., 2022), into declarative modules that carry natural-language typed sig- natures. DSPy modules are task-adaptive components—akin to neural network layers—that abstract any particular text transformation, like answering a question or summarizing a paper.",
+        "score": 0.5488177345041948,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 2
+      },
+      {
+        "text": "DSPy is available at https://github.com/stanfordnlp/dspy.   1 INTRODUCTION   Language models (LMs) are enabling researchers to build NLP systems at higher levels of abstrac- tion and with lower data requirements than ever before (Bommasani et al., 2021). This is fueling an exploding space of “prompting” techniques—and lightweight finetuning techniques—for adapting LMs to new tasks (Kojima et al., 2022), eliciting systematic reasoning from them (Wei et al., 2022; Wang et al., 2022b), and augmenting them with retrieved sources (Guu et al., 2020; Lazaridou et al., 2022; Khattab et al., 2022) or with tools (Yao et al., 2022; Schick et al., 2023).",
+        "score": 0.5430110726937692,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 1
+      },
+      {
+        "text": "DSPy modules are task-adaptive components—akin to neural network layers—that abstract any particular text transformation, like answering a question or summarizing a paper. We then pa- rameterize each module so that it can learn its desired behavior by iteratively bootstrapping useful demonstrations within the pipeline. Inspired directly by PyTorch abstractions (Paszke et al., 2019), DSPy modules are used via expressive define-by-run computational graphs. Pipelines are expressed by (1) declaring the modules needed and (2) using these modules in any logical control flow (e.g., if statements, for loops, exceptions, etc.) to logically connect the modules.   We then develop the DSPy compiler (Sec 4), which optimizes any DSPy program to improve quality or cost. The compiler inputs are the program, a few training inputs with optional labels, and a valida- tion metric. The compiler simulates versions of the program on the inputs and bootstraps example traces of each module for self-improvement, using them to construct effective few-shot prompts or finetuning small LMs for steps of the pipeline. Optimization in DSPy is highly modular: it is conducted by teleprompters,2 which are general-purpose optimization strategies that determine how the modules should learn from data. In this way, the compiler automatically maps the declarative modules to high-quality compositions of prompting, finetuning, reasoning, and augmentation.",
+        "score": 0.5365152152886288,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 2
+      },
+      {
+        "text": "DSPy modules are parameterized, meaning they can learn (by creating and collecting demonstrations) how to apply compositions of prompt- ing, finetuning, augmentation, and reasoning techniques. We design a compiler that will optimize any DSPy pipeline to maximize a given metric. We conduct two case studies, showing that succinct DSPy programs can express and optimize sophisticated LM pipelines that reason about math word problems, tackle multi- hop retrieval, answer complex questions, and control agent loops. Within minutes of compiling, a few lines of DSPy allow GPT-3.5 and llama2-13b-chat to self- bootstrap pipelines that outperform standard few-shot prompting (generally by over 25% and 65%, respectively) and pipelines with expert-created demonstra- tions (by up to 5–46% and 16–40%, respectively). On top of that, DSPy pro- grams compiled to open and relatively small LMs like 770M-parameter T5 and llama2-13b-chat are competitive with approaches that rely on expert-written prompt chains for proprietary GPT-3.5. DSPy is available at https://github.com/stanfordnlp/dspy.   1 INTRODUCTION   Language models (LMs) are enabling researchers to build NLP systems at higher levels of abstrac- tion and with lower data requirements than ever before (Bommasani et al., 2021).",
+        "score": 0.5218920425599861,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf"
+    ]
+  }
+}

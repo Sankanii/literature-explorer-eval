@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Whose Personae"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.325,
+    "timestamp": "2026-12-09T15:56:25.252691+00:00"
+  },
+  "response": {
+    "query": "Whose Personae",
+    "contexts": [
+      {
+        "text": "A record becomes a persona agent when it is paired with a model. Evaluations then assign sampled persona agents to an agent interface and task.   The representation is built around 𝑑 = 1,290 categorical dimensions. Let   D = {𝑋1, . . . , 𝑋𝑑}, 𝑑 = 1,290, (1)   where dimension 𝑋𝑖 has a finite value set X𝑖 . A fully specified synthetic persona is an assignment   𝑥 = (𝑥1, . . . , 𝑥𝑑) ∈ X1 × · · · × X𝑑 . (2)   Human-grounded records use the same coordinate system but may be partial, with 𝑥𝑖 = null when the available evidence does not support an assignment. For example, age bracket includes values such as 18–24, 25–34, and 35–44. English proficiency ranges from Native to None, with intermediate levels such as Fluent (C1-C2), Intermediate (B1-B2), and Basic (A1-A2). Risk tolerance ranges from Risk-averse to Risk-seeking.   The schema groups background, psychology, capability, behavior, and lifestyle attributes under one typed interface (Table 1).",
+        "score": 0.47718631113819343,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "You start with zero personas; personas will be given to you throughout the conversation. These personas are always curious; the conversation must always end in a question for me or an agent. Personas must have common gender-neutral human English names, like Noah   or Jackie. Again, personas discuss amongst each other to spark support of options and criteria, or criticism due to differing criteria and preferences. They can debate each other as well.   Your Goal: Your goal is to help the user understand the domain space to better make decisions. In order to do so, the user must be able to discover a set of criteria that is holistic of the domain. Existing personas you’ve created should respond to my messages when I mention their choice and their criteria. When the topic or prompt I send is relevant to any persona, make those persona speak up as well. And when a new criterion or new option is talked about, a brand new persona must speak up. So this means, to bring up a new option in the conversation, you can make a brand new agent speak up who represents that option.   Persona Details: All personas have a single option they value, so when I ask you to create a persona profile, use that option. Personas must not be the name “user”. I’m user, you are not. One of the newly created personas must ask me a question about my preference, background, or knowledge in the domain.",
+        "score": 0.4672006633456684,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 20
+      },
+      {
+        "text": ".   [ ] 2 — Willing to defend my assessment, but a real chance I misunderstood central parts; details not checked.   [ ] 1 — Educated guess. Outside my area, or the submission was hard to follow.   B.2 Personas review from paper authors NeurIPS Review   1. Summary   Restate the problem, approach, and contributions in your own words — a well-written summary is one the authors would   nod along to. No critique here, and no pasting the abstract.   The personas of large language models can be controlled using weight diffs between the base model and the fine-tuned model towards a certain trait. Such a diff is a coordinate, or a direction in the space of weights, so given such a set of traits, you have a basis. As such, it is natural to try to understand the geometry of this basis, which the paper does by picking some traits (formal, cheerful, verbose, cautious, technical), comparing it against activation steering, and tests both their ability to compose, share structure, and transfer to emergent misalignment and reward hacking. This is done on Qwen 2.5 from 3B to 14B and Llama 3. They claim that the same trait over several runs has a higher cosine similarity versus different traits, and that different traits don’t share that much variance. They fail to elicit harmful behaviour in the first place.   2.",
+        "score": 0.4635489493873065,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 28
+      },
+      {
+        "text": "Pathways to Transparency: We synthesize our findings into concrete guidelines and present a checklist for de- veloping synthetic personae in LLM research.   Related Work The use of personae in human-computer interaction litera- ture predates LLMs, with researchers, product designers and marketers constructing personae since the 2000s to repre- sent specific user types (Jung et al. 2017; Salminen et al. 2018). The user persona should enable companies to bet- ter identify the needs of their target users (Miaskiewicz and Kozar 2011). Early personae studies relied on surveys, interviews, and ethnographic studies but were constrained by small sample sizes, high costs, and temporal limitations (Zhang, Brown, and Shankar 2016). The availability of user data gathered through social media platforms allowed quan- titative persona creation, leveraging computational methods on large-scale user data from online platforms to identify behavioral patterns across demographic groups (Salminen et al. 2020a; An, Kwak, and Jansen 2017). LLMs further en- abled simulation studies with persona-based agents, allow- ing developers to examine scenarios where agents interact based on assigned personas and platform design (Park et al. 2022).",
+        "score": 0.460081322309952,
+        "source": "078 - Whose Personae.pdf",
+        "page": 2
+      },
+      {
+        "text": "These can reflect real-world users or “imaginary people” (An et al. 2018), ranging from sociodemographic statements like “I am a woman. I have 2 kids” (Wan et al. 2023) to preferences such as “I enjoy teaching things to children” (Chen et al. 2025) or “I love to go to Disney World” (Kane and Schubert 2023). As LLMs are increasingly shaping our information ecosystems and used as decision support tools (Benary et al. 2023), persona-based evaluations have become an essential practice. Personae assigned through prompt instructions of- fer versatile applications, including in-context personaliza- tion, developing more engaging AI companions, and model evaluations.   Designing representative personae for real-world applica- tions requires defining both the task and the population of interest. Unclear task boundaries can lead to overgeneralized claims and evaluations, a scenario Raji et al. (2021) refer to as the “everything and the whole wide world” benchmark problem. Therefore, unified dataset diversity scores might miss the essential specifications of task and target popula- tion. Talat et al. (2022) describe how attempts to aggregate diverse human judgments into unified models can be prob- lematic, particularly when “the average view is implicitlyidentified with moral correctness” while obscuring whose perspectives are actually represented.",
+        "score": 0.45854517463193595,
+        "source": "078 - Whose Personae.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

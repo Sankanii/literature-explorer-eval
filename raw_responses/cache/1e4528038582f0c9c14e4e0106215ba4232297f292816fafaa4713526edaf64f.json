@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many GitHub stars does the DSPy repository have today?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.118,
+    "timestamp": "2026-12-09T13:52:49.632629+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-4b4a7d1d-65db-4cc2-9fec-b74261c81fb4",
+    "object": "chat.completion",
+    "created": 1796824371,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have access to real-time data, including the number of GitHub stars for the DSPy repository. You can check the current number of stars on the DSPy GitHub page at https://github.com/stanfordnlp/dspy."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1567,
+      "completion_tokens": 55,
+      "total_tokens": 1622
+    },
+    "contexts": [
+      {
+        "text": "DSPy is available at https://github.com/stanfordnlp/dspy.   1 INTRODUCTION   Language models (LMs) are enabling researchers to build NLP systems at higher levels of abstrac- tion and with lower data requirements than ever before (Bommasani et al., 2021). This is fueling an exploding space of “prompting” techniques—and lightweight finetuning techniques—for adapting LMs to new tasks (Kojima et al., 2022), eliciting systematic reasoning from them (Wei et al., 2022; Wang et al., 2022b), and augmenting them with retrieved sources (Guu et al., 2020; Lazaridou et al., 2022; Khattab et al., 2022) or with tools (Yao et al., 2022; Schick et al., 2023).",
+        "score": 0.46848719315419374,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 1
+      },
+      {
+        "text": "Yao et al. (2022) achieve 27.4% EM using ReAct with PaLM-540B and 30.8 with text-davinci-002, with a tool giving it the ability for search using a Wikipedia API. They push their PaLM results to 35.1% EM by applying an additional CoT step with self- consistency, which may resemble our ensemble approach in the sense of aggregating multiple an- swers. Trivedi et al. (2022) reports 49% using a pipeline with code-davinci-002 LM on a sample of 500 HotPotQA questions.   8 CONCLUSION   This paper introduced DSPy, a new programming model for designing AI systems using pipelines of pretrained LMs and other tools. We presented three new concepts introduced in this abstraction (DSPy signatures, modules, and teleprompters), and showed in two very different case studies that it supports rapid development of highly effective systems that use relatively small LMs. We have maintained open-source versions of this framework for close to a year. In this period, we have seen and created a large number of programs that were compiled to high-quality systems by DSPy, span- ning tasks from information extraction to low-resource synthetic data generation. In the interest of space and to maintain reasonable scope in this paper, we leave reporting on such tasks under con- trolled experimental conditions to future work.",
+        "score": 0.45777972950060275,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 11
+      },
+      {
+        "text": "In the next step, we selected   repositories with an OSI-compliant open-source license [25] and   then manually filtered out licenses not intended for software and   licenses with low adoption, i.e., used in fewer than 261 repositories   (median). We focused on the ten most popular languages (Python,   TypeScript, JavaScript, Go, Java, C++, Rust, PHP, C#, and C) and   excluded repositories with fewer than 271 commits (median) or   fewer than 7 watchers (median). This resulted in a final sample   of 48,795 repositories. The purpose of this filtering process was   to select repositories that represent actively maintained software   projects with a sufficiently long development history, written in one   of the major programming languages. For this paper, our goal was   to start with mature popular repositories. Thus, we selected 10,000   repositories based on a ranking approach that balances popularity   (#stars, #watchers, #contributors) andmaturity (#commits to default   branch, project age, LOC).   Figure 1 outlines our data collection process for these 10,000   repositories. We cloned them and scanned their default branch to   find all types of context files that GitHub Copilot supports: Copilot   instructions, CLAUDE.md, AGENTS.md, and GEMINI.md [10]. We then   manually checked all repositories to exclude non-English and non-   software projects.",
+        "score": 0.4529870462006818,
+        "source": "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+        "page": 2
+      },
+      {
+        "text": "DSPy seeks to generalize this space: it offers a rich framework for optimizing arbitrary pipelines from high-level declarative signatures, by bootstrapping high-quality multi-stage demon- strations with constraints. In this framework, DSPy teleprompters may apply optimization using model selection techniques like cross-validation or, in principle, with sophisticated techniques in- volving RL and LM feedback (Hu et al., 2023; Zhao et al., 2023a; Shinn et al., 2023) or learned or Bayesian hyperparameter optimization methods (Bergstra et al., 2013; Akiba et al., 2019).   The present paper seeks to motivate DSPy as a programming model and to report new empirical findings from applying the DSPy compiler. This is inspired by formative work by Bergstra et al. (2010; 2013), Paszke et al. (2019), and Wolf et al. (2020), who support their respective programming models with a mix of benchmark numbers and some qualitative measures.",
+        "score": 0.45111160729074307,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 3
+      },
+      {
+        "text": "DSPy modules are parameterized, meaning they can learn (by creating and collecting demonstrations) how to apply compositions of prompt- ing, finetuning, augmentation, and reasoning techniques. We design a compiler that will optimize any DSPy pipeline to maximize a given metric. We conduct two case studies, showing that succinct DSPy programs can express and optimize sophisticated LM pipelines that reason about math word problems, tackle multi- hop retrieval, answer complex questions, and control agent loops. Within minutes of compiling, a few lines of DSPy allow GPT-3.5 and llama2-13b-chat to self- bootstrap pipelines that outperform standard few-shot prompting (generally by over 25% and 65%, respectively) and pipelines with expert-created demonstra- tions (by up to 5–46% and 16–40%, respectively). On top of that, DSPy pro- grams compiled to open and relatively small LMs like 770M-parameter T5 and llama2-13b-chat are competitive with approaches that rely on expert-written prompt chains for proprietary GPT-3.5. DSPy is available at https://github.com/stanfordnlp/dspy.   1 INTRODUCTION   Language models (LMs) are enabling researchers to build NLP systems at higher levels of abstrac- tion and with lower data requirements than ever before (Bommasani et al., 2021).",
+        "score": 0.4408695326785308,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf"
+    ]
+  }
+}

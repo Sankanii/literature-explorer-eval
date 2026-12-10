@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why are benchmarks like MMLU or GSM8K considered poor proxies for measuring agent capabilities?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.433,
+    "timestamp": "2026-12-09T13:52:13.693322+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-9000d372-09fe-4cd6-8962-8ec2568921ec",
+    "object": "chat.completion",
+    "created": 1796824335,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Benchmarks like MMLU or GSM8K are considered poor proxies for measuring agent capabilities because they are designed to be solved in a single iteration, with no tool calls, and do not account for an agent system's ability to reason over multiple steps or access outside information. They measure the abilities of base language models but are not good proxies for agent capabilities."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 73,
+      "total_tokens": 1633
+    },
+    "contexts": [
+      {
+        "text": "Furthermore, researchers have found that “As LLMs progress at a rapid pace, existing datasets usually fail to match the models’ ever-evolving capabilities, because the complexity level of existing benchmarks is usually static and fixed” [37]. To address this, work has been done to create dynamic benchmarks that are resistant to simple memorization [38, 37]. Researchers have also explored the idea of generating an entirely synthetic benchmark based on a user’s specific environment or use case [14, 27]. While these techniques can help with contamination, decreasing the level of human involvement can pose additional risks regarding correctness and the ability to solve problems.   6.4 Benchmark Scope and Transferability   Many language model benchmarks are designed to be solved in a single iteration, with no tool calls, such as MMLU or GSM8K [3, 10]. While these are important for measuring the abilities of base language models, they are not good proxies for agent capabilities because they do not account for agent systems’ ability to reason over multiple steps or access outside information. StrategyQA improves upon this by assessing models’ reasoning abilities over multiple   10steps, but the answers are limited to Yes/No responses [7]. As the industry continues to pivot towards agent focused use-cases additional measures will be needed to better assess the performance and generalizability of agents to tasks involving tools that extend beyond their training data.",
+        "score": 0.5384801664391654,
+        "source": "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+        "page": 10
+      },
+      {
+        "text": "LLM evaluation has progressed from static language and reasoning benchmarks to executable agent benchmarks. Static benchmarks such as MMLU [Hendrycks et al., 2021], GSM8K [Cobbe et al., 2021], BIG-bench [Srivastava et al., 2023], and HELM [Liang et al., 2023] measure model capabilities in text-based settings, while agent benchmarks such as SWE- bench [Jimenez et al., 2024], Terminal-Bench [Merrill et al., 2026], WebArena [Zhou et al., 2024], and OSWorld [Xie et al., 2024] evaluate agents in software, terminal, web, and operating-system environments. More recent workflow-agent benchmarks, including AgentBench [Liu et al., 2024], GAIA [Mialon et al., 2024], and Claw-Eval [Ye et al., 2026], further emphasize multi-step execution, external state, traceability, safety, robustness, and cost-aware evaluation.",
+        "score": 0.5305594112001651,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 2
+      },
+      {
+        "text": "With so many different agents—many behind paywalls and all evaluated in bespoke ways—how are end users and AI developers to know which perform best?   Unfortunately, existing agent benchmark suites have several deficiencies, when considered as a general measure of AI skill, including for their ability to do scientific research (Table 1). First, suites often lack the standard task environments and tools necessary for realistic, controlled comparison of agents on a level playing field; for example, no large-scale, controlled document retrieval tools exist, making it unclear whether a ‘winning’ agent has superior AI capabilities or merely access to a more relevant information source. Second, they fail to properly account for confounding variables; we are unaware of agent benchmarks that account for variations in tool usage, and only a few like HAL (Kapoor et al., 2025) measure cost, which is critical since even simplistic strategies (e.g., taking a majority vote over repeated invocation) can boost accuracy by spending more (Kapoor et al., 2024).",
+        "score": 0.5259493589735752,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 2
+      },
+      {
+        "text": "ar X   iv :2   60 5.   27 92   2v 1   [ cs   .A I]   2 7   M ay   2 02   6         https://github.com/Qihoo360/harness-bench        http://www.harness-bench.ai/        https://arxiv.org/abs/2605.27922v1Existing benchmarks have advanced LLM and agent evaluation across static reasoning, executable en- vironments, and standardized workflow settings. Static benchmarks such as MMLU [Hendrycks et al., 2021], GSM8K [Cobbe et al., 2021], BIG-bench [Srivastava et al., 2023], and HELM [Liang et al., 2023] measure text-based model capabilities, while agent benchmarks such as SWE-bench [Jimenez et al., 2024], WebArena [Zhou et al., 2024], OSWorld [Xie et al., 2024], and Terminal-Bench [Mer- rill et al., 2026] evaluate complete systems in executable environments.",
+        "score": 0.5209389324413595,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 1
+      },
+      {
+        "text": "Then, one can use metrics like test coverage and bug detection rate to measure the effectiveness of LLM-based agents.30 Front. Comput. Sci., 2025, 0(0): 1–42   Benchmarks: Given the metrics and protocols, a crucial aspect of evaluation is the selection of appropriate benchmarks. Over time, various bench- marks have been introduced to assess the capa- bilities of LLM-based agents across diverse do- mains and scenarios. Many studies employ envi- ronments such as ALFWorld [60], IGLU [161], and Minecraft [16, 33, 38] to evaluate agent ca- pabilities in interactive and task-oriented simula- tions. Tachikuma [168] evaluates LLMs’ ability to infer and understand complex interactions involv- ing multiple characters and novel objects through TRPG game logs. AgentBench [169] provides a comprehensive framework for evaluating LLMs as autonomous agents across diverse environments. It represents the first systematic assessment of LLMs as agents on real-world challenges across diverse domains. SocKET [163] is a comprehensive bench- mark for evaluating the social capabilities of LLMs across 58 tasks covering five categories of social information such as humor and sarcasm, emotions and feelings, credibility, etc.",
+        "score": 0.5189979993607037,
+        "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "page": 29
+      }
+    ],
+    "sources": [
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf"
+    ]
+  }
+}

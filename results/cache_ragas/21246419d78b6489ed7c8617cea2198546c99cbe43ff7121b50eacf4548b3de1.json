@@ -1,0 +1,14 @@
+{
+  "id": "SHF-014",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the AgenticData system, what are the two specific types of agents that comprise the collaborative multi-agent planning framework?",
+    "response": "The two specific types of agents that comprise the collaborative multi-agent planning framework in the AgenticData system are the data profiling agent and the data planning agent."
+  },
+  "score": 0.9952095101824435,
+  "tries": [
+    0.9952095101824435
+  ]
+}

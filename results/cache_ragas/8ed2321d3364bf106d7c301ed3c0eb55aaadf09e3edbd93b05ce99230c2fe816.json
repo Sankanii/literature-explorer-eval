@@ -1,0 +1,14 @@
+{
+  "id": "SHC-037",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "Why does the concept of 'LLM-hard tasks' make explicitly articulating requirements more crucial?",
+    "response": "The concept of 'LLM-hard tasks' makes explicitly articulating requirements more crucial because these tasks require significant customization where users must intentionally deviate LLMs from their default behaviors, making autofulfillment impossible. For such tasks, LLMs cannot meet expectations relying solely on their parametric knowledge without explicit clarification of the requirements. Therefore, explicitly articulating requirements becomes more crucial for LLM-hard tasks to ensure the LLMs can be properly customized to achieve the desired outcomes."
+  },
+  "score": 0.9861486252347719,
+  "tries": [
+    0.9861486252347719
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.227,
+    "timestamp": "2026-12-10T08:55:26.424865+00:00"
+  },
+  "response": {
+    "query": "Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy",
+    "contexts": [
+      {
+        "text": "Agent2Agent Threats in Safety-Critical LLM Assistants: A Human-Centric Taxonomy   Lukas Stappen1, Ahmet Erkan Turan1, Johann Hagerer2, and Georg Groh2   1 BMW Group Research, Munich, Germany 2 Technical University Munich, Munich, Germany   Abstract. The integration of Large Language Model (LLM)-based con- versational agents into vehicles creates novel security challenges at the intersection of agentic AI, automotive safety, and inter-agent communi- cation. As these intelligent assistants coordinate with external services via protocols such as Google’s Agent-to-Agent (A2A), they establish at- tack surfaces where manipulations can propagate through natural lan- guage payloads, potentially causing severe consequences ranging from driver distraction to unauthorized vehicle control. Existing AI security frameworks, while foundational, lack the rigorous “separation of con- cerns” standard in safety-critical systems engineering by co-mingling the concepts of what is being protected (assets) with how it is attacked (at- tack paths). This paper addresses this methodological gap by proposing a threat modeling framework called AgentHeLLM (Agent Hazard Explo- ration for LLM Assistants) that formally separates asset identification from attack path analysis.",
+        "score": 0.7739904541637423,
+        "source": "163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf",
+        "page": 1
+      },
+      {
+        "text": "This knowledge might then be used for phishing attacks or social engineering attempts, targeting high-value individuals and exposing their personal and financial information to further risks.   3.2 Specific Threats on Agents Unlike traditional LLMs that directly generate final outputs, LLM agents continuously interact with external environments to form language reasoning traces, which introduces diverse forms of potential attacks against LLM agents [104]. In addition to threats present during the training and configuration steps, LLM agents also face threats in the workflow of performing specific tasks, including perception, thought, and action [96]. Specific threats on LLM agents are categorized in this part based on their objectives into Knowledge Poisoning, Output Manipulation and Functional Manipulation. Figure 10 illustrates the alignment of these threats with different stages of an LLM agent’s workflow and their corresponding consequences. Detailed descriptions of each threat are provided below.   Fig. 10. Specific Threats on LLM Agent: Framework   • Knowledge Poisoning. Knowledge poisoning refers to attackers compromising the training of the LLM engine and the response process of the LLM agent by integrating malicious data into the training dataset or knowledge base. For instance, malicious agents such as FraudGPT and WormGPT [21] are chatbots exclusively designed for offensive activities and are trained on large volumes of data from diverse sources, including illegitimate websites, dark web forums, hacker manuals, malware samples, and phishing templates. These agents utilize   Proc. ACM Meas. Anal.",
+        "score": 0.5581950340345866,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 14
+      },
+      {
+        "text": "Given that LLM agents are still in their early stages, their significant commercial and application values make them attractive targets for attackers. In addition, recent studies have quantitatively highlighted the risks faced by LLM agents. For example, SafeAgentBench [111] evaluated 16 representative LLM agents on 2,000 test cases in 349 environments and found that none of the tested LLM agents achieved an overall safety score above 60%, with some agents scoring below 20%. This includes severe vulnerabilities such as misusing tools, and failing to recognize implicit safety risks. These findings highlight significant safety vulnerabilities in present LLM agents. Traditional machine learning (ML) security focuses on well-defined threat models such as adversarial example attacks that perturb inputs to cause mistakes, data poisoning attacks that compromise training datasets, and model extraction attacks that steal model parameters [100]. These threats typically target model prediction accuracy in constrained tasks, with impacts largely limited to misclassification or regression errors. While LLMs as advanced ML models inherit traditional vulnerabilities, they also introduce additional concerns through their generative capabilities and natural language processing. LLM agents, built on   Proc. ACM Meas. Anal. Comput. Syst., Vol. 37, No. 4, Article 111.",
+        "score": 0.5567113195803041,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 2
+      },
+      {
+        "text": "These issues include overlooking permissions, mismanaging tool interactions, and failing to consider implicit safety risks, leading to unsafe task outcomes. Similarly, failures could result in outcomes like leaking sensitive information, spreading misinformation, or even executing harmful actions unintentionally. Depending on the application domain of LLM agents, such attacks could pose serious threats to physical security, financial security, or overall system integrity. This paper categorizes the security threats faced by LLM agents into inherited LLM attacks and unique   agent-specific threats. The threats inherited from LLMs can be further divided into technical vulnerabilities and intentional malicious attacks. Technical vulnerabilities include issues like hallucinations, catastrophic forgetting, and misunderstandings [96], which arise from the initial model creation and are influenced by the model’s structure. These vulnerabilities can cause users to observe incorrect results during prolonged use of LLM agents, affecting user trust and decision-making processes. For instance, AgentBench [52] demonstrated that LLMs achieve low success rates between 12% and 14% across real-world tasks, frequently exhibiting hallucination behaviors in knowledge-intensive scenarios, catastrophic forgetting in multi-turn interactions, and misunderstanding in complex reasoning scenarios. On the other hand, intentional malicious attacks deliberately exploit these vulnerabilities to achieve adversarial goals.",
+        "score": 0.5491157540220893,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 3
+      },
+      {
+        "text": "This paper addresses this methodological gap by proposing a threat modeling framework called AgentHeLLM (Agent Hazard Explo- ration for LLM Assistants) that formally separates asset identification from attack path analysis. We introduce a human-centric asset taxon- omy derived from harm-oriented “victim modeling” and inspired by the Universal Declaration of Human Rights, and a formal graph-based model that distinguishes poison paths (malicious data propagation) from trig- ger paths (activation actions). We demonstrate the framework’s practical applicability through an open-source attack path suggestion tool Agen- tHeLLM Attack Path Generator that automates multi-stage threat discovery using a bi-level search strategy.   Keywords: Agentic AI Security · Prompt Injection · Threat Modeling · Multi-Agent Systems · Automotive Cybersecurity · LLM · TARA · OWASP · AI Safety Framework · AgentHeLLM · AI Safety · LLM in-car Agent · Attack Vectors   1 Introduction   The automotive industry is undergoing a transformation marked by the inte- gration of Large Language Model (LLM)-based conversational agents into vehi- cles [21].",
+        "score": 0.5441163478766017,
+        "source": "163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

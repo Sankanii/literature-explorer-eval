@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the ChoiceMates system, how can the system help users build preferences relative to a domain without requiring them to form standards from scratch?"
+      }
+    ]
+  },
+  "variant": "repeat-2",
+  "meta": {
+    "status": 200,
+    "latency_s": 1.9,
+    "timestamp": "2026-12-09T15:52:10.350579+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-e228a2ac-82cf-4225-b24d-2944eb84161d",
+    "object": "chat.completion",
+    "created": 1796831532,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The system can use exploration history as a starting point to surface preference candidates, and have the users confirm or revise them. To reduce the risk of filter bubbles, the system should also surface contrasting opinions alongside emerging preferences. Identified aspects could then function as evidence for the user to evaluate later discovered information and gradually clarify their preferences over the decision-making period."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1578,
+      "completion_tokens": 71,
+      "total_tokens": 1649
+    },
+    "contexts": [
+      {
+        "text": "Facilitate users in building preferences relative to the domain. The participants mentioned the difficulty of gain- ing personalized standards (e.g., a travel destination less than 3 hours via flight) that would help them assess the information found. Rather than assuming users can form standards from scratch, the system can use exploration his- tory as a starting point to surface preference candidates, and have the users confirm or revise them. To reduce theChoiceMates IUI ’26, March 23–26, 2026, Paphos, Cyprus   risk of filter bubbles, the system should also surface con- trasting opinions alongside emerging preferences. Identified aspects could then function as evidence for the user to eval- uate later discovered information and gradually clarify their preferences over the decision-making period.   5 ChoiceMates: A Multi-Agent Conversational System   From our findings and the design goals, we designed and developed ChoiceMates, an interactive multi-agent conversational system that assists users in unfamiliar decision-making—situations where users must make a decision in a domain where they lack prior do- main knowledge and well-formed preferences, often under a limited time budget. Note that the scope of unfamiliar decision-making ChoiceMates is designed to support does not include primarily high-stakes or overly complex decision contexts (e.g., those requir- ing extensive verification, long-term deliberation, or multi-stage planning), which we discuss further in Section 7.3.",
+        "score": 0.5856724380450877,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 6
+      },
+      {
+        "text": "The user can pin important keywords to the preference space (3) to build their own preference in the process and make an informed and confident final decision.   Abstract Frompurchasing a gift to deciding on a hobby, unfamiliar decisions— decisions without domain knowledge and experience—are frequent and significant. The complexity and uncertainty of such decisions demand unique approaches to information seeking, understanding, and decision-making. Our formative study highlights that in the ∗This work was mostly conducted while Jeongeon was at KAIST.   This work is licensed under a Creative Commons Attribution 4.0 International License. IUI ’26, Paphos, Cyprus © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-1984-4/2026/03 https://doi.org/10.1145/3742413.3789107   current workflow, users want to start by discovering broad and relevant domain information evenly and simultaneously, quickly address emerging inquiries, and gain personalized standards to assess information found. We present ChoiceMates, an interactive multi-agent system designed to address these needs by enabling users to engage with a dynamic set of LLM agents each presenting a unique experience in the domain.",
+        "score": 0.5834773662594376,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 1
+      },
+      {
+        "text": "The Preference space (Fig. 2-3) provides a dedicated space for the user to store their preferences throughout the session, in the form of agents, criteria, and options. This space supports the user to not only build up their preferences in the domain (DG4), but also to guide the conversations with the agents.   We use the preference toggle button right to the input message box to give users the option to decide their exploration path between broad and personalized information (DG2, Fig. 5). Turning off the toggle button does not reveal any current preferences to the agent, which makes the agents-to-respond and the responses independent from the user’s preference space (Fig. 5-1). On the other side, turning the button on will make the agents-to-respond and the responses more relevant to the user’s preference space.   5.3 Implementation and Prompt Engineering ChoiceMates was built as a web application using the ReactJS frame- work, and OpenAI’s GPT-4-0613 API was utilized to generate the conversations. To scrape information about the options, we used the Newspaper3k library4 on top of a Flask-based server. The messages and interaction logs were stored in a Firebase realtime database.",
+        "score": 0.5638242743305005,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 10
+      },
+      {
+        "text": "By asking the agents to ‘debate each other’, Sally understands the crucial differences between the options and concludes that Nikon Coolpix B500 best fits her preferences and adds it to her preference space. She checks her preference space and the saved criteria and options one more time and confidently makes the decision.   5.2 System Components ChoiceMates (Fig. 2) is an interface that allows the user to interact with a set of agents to make an unfamiliar decision. Agents are the main unit of conversation in ChoiceMates and are the basis of gaining information about the domain.   ChoiceMates consists of a conversation space where the user can converse with a dynamic set of agents, a conversation history that automatically lists agents, criteria, options discovered during the conversation, and a preference space where the user can gather and save relevant information throughout the process. In this section, we first describe agents, the conversation space with the agents and additional support in the conversation space to manage the in- formation, then the conversation history and the preference space.   5.2.1 Agent: Basic unit of information.",
+        "score": 0.5443051095663936,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 7
+      },
+      {
+        "text": "ChoiceMates: Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions   Jeongeon Park∗ jep034@ucsd.edu   University of California, San Diego La Jolla, CA, USA   Bryan Min bdmin@ucsd.edu   University of California, San Diego La Jolla, CA, USA   Kihoon Son kihoon.son@kaist.ac.kr   School of Computing, KAIST Daejeon, Republic of Korea   Jean Y. Song jeansong@yonsei.ac.kr   Information and Interaction Design, Yonsei University   Incheon, Republic of Korea   Xiaojuan Ma mxj@cse.ust.hk   Hong Kong University of Science and Technology   Hong Kong, China   Juho Kim juhokim@kaist.ac.kr   School of Computing, KAIST Daejeon, Republic of Korea   juho@skillbench.com SkillBench   Santa Barbara, CA, USA   Figure 1: ChoiceMates is an interactive multi-agent conversational system designed to support online decision-making in unfamiliar domains. In ChoiceMates, the user can converse with any selected set of agents in the conversation space (1) to gather diverse information and perspectives in the domain (supported by features that auto-highlight criteria and options in the conversation history) (2) tomanage and understand the information found.",
+        "score": 0.5406602221605705,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf"
+    ]
+  }
+}

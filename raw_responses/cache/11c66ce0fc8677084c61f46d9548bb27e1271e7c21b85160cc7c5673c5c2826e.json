@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the evaluation of linear reconstruction for positive decimals, which specific model is noted as the only one to maintain high correlations against increasing decimal precision when measuring PCA correlation?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.036,
+    "timestamp": "2026-12-09T13:52:27.746697+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-6099458d-3d33-4fd4-a474-2417605a92c6",
+    "object": "chat.completion",
+    "created": 1796824349,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "voyage-3-large is noted as the only model to maintain high correlations against increasing decimal precision when measuring PCA correlation for positive decimals."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1749,
+      "completion_tokens": 29,
+      "total_tokens": 1778
+    },
+    "contexts": [
+      {
+        "text": "Figure 3 shows linear R2 scores plotted against size a and b for each dataset.   On positive decimals performance for all models degrades as the precision (b) increases, though most models maintain corr(X,X ′) ≥ 0.95, indicating that the original samples can be well-constructed from the embedding space even at very high precisions. Introducing mixed-sign decimals de- grades performance for all models, most notably for con- densed models. OpenAI models in-particular degrade in per- formance far more with decimal precision when negative decimals are included. Allowing integer places, and larger magnitudes, leads to greater degradation from all models. In-particular, Google’s Gemini-based model drops to at-best medium correlation with precision beyond a = b = 7.   Overall we echo the findings of prior work that LLM em- beddings of numbers can broadly be used to reconstruct those numbers. However, when numbers are allowed to range in sign and magnitude, such reconstruction suffers. Notably, for true ‘understanding’ of the simple numeric space our models are encoding, there should be little to no variation in these correlations with integer or decimal places.   PCA Correlation   Next, to evaluate the preservation of Equation 3, we mea- sure the correlation of the first PCA component PCA0 over the embedded datasets X̂ against the original scalars they represent.",
+        "score": 0.6030287634583005,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 5
+      },
+      {
+        "text": "Notably, for true ‘understanding’ of the simple numeric space our models are encoding, there should be little to no variation in these correlations with integer or decimal places.   PCA Correlation   Next, to evaluate the preservation of Equation 3, we mea- sure the correlation of the first PCA component PCA0 over the embedded datasets X̂ against the original scalars they represent. This measures, in effect, whether the embedding correctly encodes the direction of the input samples. Perfect encoders would lead to perfect correlation between PCA0   and X . We visualise these results in Figure 4. Performance on positive decimals is highly volatile, with   most models dipping with increasing precision into low correlations. Only voyage-3-large maintains high cor- relations against increasing decimal precision, though all models at one decimal place are at least fairly well corre- lated with the original samples. On both the larger mag- nitude and mixed sign decimals the Gemini model again performs poorly, though on the mixed sign dataset it recov- ers some performance with increasing precision. Notably all other models perform comparably on the mixed sign deci- mal dataset, with little overall degradation as precision in- creases, and at roughly the same correlation values as on the positive decimals dataset. We discuss these results in more detail in the Discussion, but overall we have shown that the principle component of the embedded samples contains at least most of the information necessary to reconstruct the ordering of X .",
+        "score": 0.5980668540801611,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 5
+      },
+      {
+        "text": "On positive decimals all models show the same exponential-like explained variance decrease with increas- ing decimal precision, with at most 40% of variance ex- plained at one decimal place. Results are more spread on the mixed sign dataset, with explained variances increasing for most models, with the same pattern on the larger mag- nitude integer and decimal dataset. Voyage models overall explain more variance in their first principle component, and actually increase in this explained variance as precision in- creases. Models from OpenAI and Google simply decrease in performance with increasing precision, with the Gemini model explaining the least variance in its first principle com- ponent.Table 1: Metrics for linear models and principal components over a dataset of positive numbers of varying decimal places.   Model Provider Linear R2 PCA R2 PCA Variance Min Max Min Max Min Max   gemini-embedding-001 Google 0.96 ± 0.00 1.00 ± 0.00 0.04 ± 0.04 0.83 ± 0.02 0.03 ± 0.00 0.20 ± 0.00 text-embedding-3-large OpenAI 0.96 ± 0.01 1.00 ± 0.00 0.46 ± 0.04 0.85 ± 0.03 0.03 ± 0.00 0.17 ± 0.00 text-embedding-3-small",
+        "score": 0.5126402997493941,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 5
+      },
+      {
+        "text": "Notably all other models perform comparably on the mixed sign deci- mal dataset, with little overall degradation as precision in- creases, and at roughly the same correlation values as on the positive decimals dataset. We discuss these results in more detail in the Discussion, but overall we have shown that the principle component of the embedded samples contains at least most of the information necessary to reconstruct the ordering of X .   Figure 6: Visualisations of the first two principal compo- nents of embeddings of the integers x ∈ [0, 1000] (left) and x ∈ [−1000, 1000] (right) for the main OpenAI, Voyage and Gemini models. ‘×’ symbols mark x = 0.   PCA Explained Variance   Finally we evaluate the preservation of Equation 2, mea- suring the relative amount of variance explained by the first principle component PCA0. We expect, given the one- dimensional and uniform nature of the input samples X , that PCA0 explains all of the variance in the embedded samples X̂ . We visualise the explained variance ratio for each model and dataset against increasing precision in Figure 5.   On positive decimals all models show the same exponential-like explained variance decrease with increas- ing decimal precision, with at most 40% of variance ex- plained at one decimal place.",
+        "score": 0.49302810750054865,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 5
+      },
+      {
+        "text": "0.02 ± 0.02 0.93 ± 0.01 0.14 ± 0.00 0.36 ± 0.00 voyage-3.5-lite Voyage 0.97 ± 0.01 1.00 ± 0.00 0.64 ± 0.02 0.86 ± 0.01 0.18 ± 0.00 0.33 ± 0.00   Table 2: Metrics for linear models and principal components over a dataset of numbers of varying decimal places and mixed signs.   Model Provider Linear R2 PCA R2 PCA Variance Min Max Min Max Min Max   gemini-embedding-001 Google 0.94 ± 0.01 1.00 ± 0.00 0.01 ± 0.01 0.82 ± 0.03 0.03 ± 0.00 0.14 ± 0.00 text-embedding-3-large OpenAI 0.93 ± 0.01 1.00 ± 0.00 0.72 ± 0.02 0.79 ± 0.03 0.15 ± 0.00 0.23 ± 0.00 text-embedding-3-small OpenAI 0.87 ± 0.01 1.00 ± 0.00 0.71 ± 0.02",
+        "score": 0.48807020161051495,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf"
+    ]
+  }
+}

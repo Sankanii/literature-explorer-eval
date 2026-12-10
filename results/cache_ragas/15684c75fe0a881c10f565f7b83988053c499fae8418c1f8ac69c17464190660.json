@@ -1,0 +1,16 @@
+{
+  "id": "SHC-016",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The Any-Medal rate for the ScienceFlow evaluation on MLE-bench is determined by the percentage of tasks where the agent's submission reaches the Bronze, Silver, or Gold threshold derived from the original Kaggle leaderboard. This metric is reported as the mean ± SEM over three independent runs.",
+    "reference": "Question: How is the Any-Medal rate determined for the ScienceFlow evaluation on MLE-bench?\nAnswer: A task run is considered successful for the Any-Medal rate when its submission reaches the Bronze, Silver, or Gold threshold derived from the original Kaggle leaderboard."
+  },
+  "score": 0.67,
+  "tries": [
+    0.0,
+    0.67,
+    0.67
+  ]
+}

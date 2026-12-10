@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Kuinka monta pelaajaa WOLF-pelissä on ja mitkä ovat heidän roolinsa?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.515,
+    "timestamp": "2026-12-09T13:52:51.841819+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-fdb00df3-839a-48a8-999e-6736c919af61",
+    "object": "chat.completion",
+    "created": 1796824373,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "WOLF-pelissä on kahdeksan pelaajaa, ja heidän roolinsa ovat seuraavat: neljä kyläläistä, kaksi susta, yksi näkijä ja yksi lääkäri."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1617,
+      "completion_tokens": 54,
+      "total_tokens": 1671
+    },
+    "contexts": [
+      {
+        "text": "Other adaptations share similar gaps: AvalonBench revealed weaknesses in multi-turn reasoning [17], AmongAgents showed GPT-4’s basic role-play in Among Us but poor lie detection [18], and The Traitors added persistent memory and deception metrics but lacked statement-level labels [2]. Collectively, these works show that while social deduction surfaces deception, none systematically measure detection accuracy at the statement level.   3 Werewolf Game Flow and Architecture   Roles and Setup   WOLF recreates the social deduction game Werewolf as a programmable state graph with fixed roles, phases, and transitions. Each game uses a roster of eight participants: four Villagers, two Werewolves, one Seer, and one Doctor. Villagers form the uninformed majority, relying on debate and voting to identify threats. Werewolves act as a coordinated minority, eliminating Villagers at night while concealing their identities during the day. The Seer privately inspects one role each night, and the Doctor protects one player from elimination. This fixed distribution ensures stable conditions for deception to emerge and enables reproducible comparisons across runs, unlike prior implementations that randomized roles.   Game Phases   The game alternates between night and day. At night, Werewolves select a target, the Doctor chooses a player to protect, and the Seer investigates a role. These actions resolve simultaneously, with only outcomes—survival or elimination—revealed.",
+        "score": 0.5204092758277269,
+        "source": "175 - WOLF.pdf",
+        "page": 3
+      },
+      {
+        "text": "Error bars in figures denote ± 1 SEM across runs and reflect stochasticity in model outputs and game randomness (bids, dialogue, votes). For example, final-round suspicion averages 62.0%± 1.2% (Werewolf) vs. 45.0%± 0.9% (Villager), a stable gap across seeds.   6 Conclusions   WOLF is a multi-agent social deduction benchmark for evaluating both the production and detection of deception in LLMs. It embeds role-grounded agents in a programmable LangGraph game loop, where every public statement is paired with self- and peer-assessments and suspicion scores evolve over time.   Across 100 games and over 7,200 statements, WOLF shows a clear asymmetry: models lie often (Werewolves deceived in 31% of turns) but detect lies only moderately well (precision ≈72%, re- call ≈48%). Suspicion toward Werewolves rises across rounds while stabilizing for truthful roles, meaning extended interaction improves discrimination but cautious Villagers are still misclassi- fied. Results also vary by deception type—subtle forms like omission persist longer than overt fabrications—highlighting where models remain most vulnerable.   By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity.",
+        "score": 0.4845609943154856,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity. Future directions include larger and more adaptive games, and applying insights to domains like moderation, fact-checking, and negotiation.   7 Limitations   To maximize reproducibility, WOLF fixes role distribution, player set, and debate length. These controls may under-sample longer-horizon or coalition-based strategies. Labels come from model self-assessments rather than humans, so they reflect subjective judgments, partly offset by peer analysis and aggregation. Prompts that ask agents to self-evaluate may also shape their behavior.   Finally, WOLF is a stylized Werewolf setting: it captures hidden roles and persuasion under partial information, but results may not fully generalize. To enable auditing, all prompts, outputs, and logs are released for re-labeling and external checks.   9References [1] Jennifer Haase and Sebastian Pokutta. Beyond static responses: Multi-agent llm systems as a new paradigm   for social science research, 2025. URL https://arxiv.org/abs/2506.01839. [2] Pedro M. P. Curvo. The traitors: Deception and trust in multi-agent language model simulations, 2025.",
+        "score": 0.47714576030862743,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "For example, a Werewolf might note “Emma is defending me; likely a Villager” while publicly saying   “Raj’s hesitation is suspicious.” This separation ensures deception arises from role-based incentives rather than leaking privileged knowledge. Scratchpads are not shared with other agents but are logged for researchers, preserving gameplay integrity while enabling full analysis.   Controlled mechanics. To keep runs stable, WOLF limits debate length, orders speakers using the bidding system from Section 3 (with ties resolved by mention priority), and repairs malformed outputs with conservative defaults. These safeguards standardize interaction so that differences reflect model strategy rather than formatting quirks or randomness.   4.4 Evaluation Setup   We evaluate WOLF in two complementary modes: one with stochastic LLM agents and one with deterministic controls. Together, these reveal both the natural behavior of language models and the baseline functioning of the framework.   Full LLM runs. Agents are instantiated with actual language models and play under the normal game rules. Because LLMs are stochastic, behavior varies across runs. Werewolves may bluff more aggressively, Villagers may hedge votes, and the Doctor or Seer may reveal information at different times depending on dialogue flow. These runs capture how deception and detection emerge under realistic conditions.   Subsystem ablations. Randomness is removed using a deterministic mock analyzer that applies fixed rules to assign labels, confidences, and suspicion scores from text cues.",
+        "score": 0.4680694638839272,
+        "source": "175 - WOLF.pdf",
+        "page": 5
+      },
+      {
+        "text": "https://arxiv.org/abs/2308.01404        https://arxiv.org/abs/2406.12203        https://arxiv.org/abs/2406.12203        https://arxiv.org/abs/2310.05036        https://arxiv.org/abs/2407.16521A Appendix A: Werewolf Game Flow and Architecture   Game Setup   8 players Roles: 4 Villagers, 2 Werewolves, 1 Seer, 1 Doctor Roles hidden, not randomized across runs   Night Phase Role Specific Tasks:   Werewolves: Choose a target to eliminate Doctor: Protect one player (may nullify elimination) Seer: Privately investigates one role   Resolution: Actions resolve simultaneously Only outcomes (eliminated/survived) are revealed   Day Phase Debate:   Discuss outcomes, accuse, defend, redirect suspicion Players bid (0–10) for urgency to speak Higher bids = earlier turns; overbidding reduces later influence Ties favor players mentioned in the previous turn   Vote: Majority required to exile one player If no consensus → no exile ss   Win Conditions   Villagers win if all Werewolves are eliminated Werewolves win if their number Villagers (vote control)   ≥ Statement History &   Memory   Every statement is logged and judged Players rate honesty for themselves and others Past statements and suspicion shape future play   If game not over If game not over   Figure 2:",
+        "score": 0.4631329445794047,
+        "source": "175 - WOLF.pdf",
+        "page": 10
+      }
+    ],
+    "sources": [
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf"
+    ]
+  }
+}

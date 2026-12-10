@@ -1,0 +1,14 @@
+{
+  "id": "SHF-032",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How many agent rollouts were conducted for the Holistic Agent Leaderboard, and what was the total compute cost?",
+    "response": "The Holistic Agent Leaderboard conducted 21,730 agent rollouts spanning 9 benchmarks and 9 models, costing about $40,000 in compute."
+  },
+  "score": 0.9617918628007329,
+  "tries": [
+    0.9617918628007329
+  ]
+}

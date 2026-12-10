@@ -1,0 +1,14 @@
+{
+  "id": "HW-VOY-01",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In Minecraft, how many more unique items does the Voyager agent obtain compared with the prior state of the art?",
+    "response": "The Voyager agent obtains 3.3 times more unique items compared with the prior state of the art."
+  },
+  "score": 0.9481457002270325,
+  "tries": [
+    0.9481457002270325
+  ]
+}

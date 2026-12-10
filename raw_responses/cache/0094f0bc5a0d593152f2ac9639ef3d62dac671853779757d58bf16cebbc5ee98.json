@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.93,
+    "timestamp": "2026-12-09T15:56:41.782263+00:00"
+  },
+  "response": {
+    "query": "Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery",
+    "contexts": [
+      {
+        "text": "npj | artificial intelligence Perspective   https://doi.org/10.1038/s44387-025-00019-5   Exploring the role of large language models in the scientific method: from hypothesis to discovery   Check for updates   Yanbo Zhang1, Sumeer A. Khan2,3,4, Adnan Mahmud5,6, Huck Yang7, Alexander Lavin8, Michael Levin1,9, Jeremy Frey10, Jared Dunnmon11, James Evans12,13, Alan Bundy14, Saso Dzeroski15, Jesper Tegner2,16,17,18,19 & Hector Zenil20,21,22,23,24   We review how Large Language Models (LLMs) are redefining the scientific method and explore their potential applications across different stages of the scientific cycle, from hypothesis testing to discovery. We conclude that, for LLMs to serve as relevant and effective creative engines and productivity enhancers, their deep integration into all steps of the scientificprocess should be pursued in collaboration and alignment with human scientific goals, with clear evaluation metrics.   With recent Nobel Prizes recognising AI contributions to science, Large LanguageModels (LLMs) are transforming scientific researchby enhancing productivity and reshaping the scientificmethod. LLMs are now involved in experimental design, data analysis, andworkflows, particularly in chemistry and biology.",
+        "score": 0.6897582294298249,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 1
+      },
+      {
+        "text": "Hence, complementary to a purely representational and architectural viewpoint of AI4Science, we find it constructive to ask and assess to what extent the nature of the scientific process, both its inductive and deductive components, can and should be transformed by AI techniques.   Current use of LLMs—from specialised scientific copilots to LLM-assisted scientific discoveries The ability of Large Language Models (LLMs) to process and generate human-like text, handle vast amounts of data, and analyse complex patterns with potentially some reasoning capabilities has increasingly set the stage for them to be used in scientific research across various disciplines. Their applications range from simple tasks, such as acting as copilots to assist scientists, to complex tasks, such as autonomously performing experiments and proposing novel hypotheses. We will first introduce the fundamental concepts of LLMs and then review their various applications in scientific discovery.   Prompting LLMs: from chatbot to prompt engineering Current mainstream LLMs are primarily conditional generative models, where the input, such as the beginningof a sentence or instructions, serves as a condition, and the output is the generated text, such as a reply. This text is typically sampled auto-regressively: the next token (considered the building block of words) is sampled from a predicted distribution. See Fig. 1A.",
+        "score": 0.6396434116814304,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 2
+      },
+      {
+        "text": "By efficiently summarising literature and detecting knowledge gaps, scientists can speed up literature review and idea generation. Furthermore, LLMs facilitate interdisciplinary research, bridging the knowledge divide by summarising complex ideas across fields, thereby fostering collaborations previously limited by domain-specific language and methods. Beyond these benefits, the massive text-processing capabilities of LLMs create new opportunities for utilizing failed research failed research, which has received limited attention. Therefore, we encourage the scientific community to promote the publication of negative results and failed research.   https://doi.org/10.1038/s44387-025-00019-5 Perspective   npj Artificial Intelligence | (2025) 1:14 9         www.nature.com/npjAIThe utility of LLMs in designing experiments is another notable advancement. Models like CRISPR-GPT in biology exemplify this by automating gene-editing experiment designs, significantly accelerating genomics research. Moreover, LLM-powered autonomous systems like BioDiscoveryAgent indicate a shift towards AI-driven experimental pro- cesses that can augment researchers’ efficiency and, more importantly, enable scientific exploration previously constrained by resource limitations.   So, Large Language Models (LLMs) present two contrasting roles in scientific discovery: accuracy in experimental phases and creativity in hypothesis generation. On the one hand, scientific research requires LLMs to be reliable, accurate, and capable of logical reasoning, particularly for experimental validation.",
+        "score": 0.6329281128999139,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 9
+      },
+      {
+        "text": "Despite LLMs displaying limitations at tasks such as peer reviewing and raising ethical concerns in directly generating academic content, they may still benefit scientific communication. For example, most researchers today are non-native English speakers, so they can benefit from LLMs’ language capabilities that fit their diverse demands for proofreading195, helping alleviate the current bias towards Western Science. On another application, LLMs’ code explanation capabilities may help scientists understand poorly documented code,making existing knowledge andwork more accessible to a broader rangeof scientists195.With significant growth in using LLMs for writing papers, such impacts will become increasingly important190.   Conclusions In this perspective paper, we reviewed the rapid development and inte- gration of large language models (LLMs) in scientific research, highlighting the profound implications of these models for the scientific process. LLMs have evolved from tools of convenience—performing tasks like summar- ising literature, generating code, and analysing datasets—to emerging as pivotal aids in hypothesis generation, experimental design, and evenprocess automation. As AI advances, foundation models have emerged, repre- senting adaptable, scalablemodels with the potential to apply across diverse scientific domains, reinforcing the collaborative synergy between humans and machines.   LLMs have reshaped how researchers approach the vast amounts of scientific information available today. By efficiently summarising literature and detecting knowledge gaps, scientists can speed up literature review and idea generation.",
+        "score": 0.6103070834215782,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 9
+      },
+      {
+        "text": "Key Findings:   - LLMs are increasingly being integrated into multi-agent systems, enhancing capabilities in fields like education, healthcare, and UAV operations.   - There is a significant focus on improving the reasoning and problem-solving abilities of LLMs, as seen in the development of reasoning language models.Final Answer (Continued)   - The application of LLMs in healthcare is promising but requires careful consideration of biases and accuracy.   - News articles highlight the rapid advancements in AI models and their potential to transform scientific research.   4. Answer to the Query: The latest research trends in tool agents with large language models for scientific discovery include:   - The integration of LLMs into multi-agent systems to enhance collaborative problem-solving and decision-making.   - The use of LLMs in healthcare for tasks like mental health support and vaccination information, with a focus on ensuring accuracy and equity.   - The development of advanced reasoning models to improve the problem-solving capabilities of LLMs. - The exploration of LLMs in educational contexts to support personalized learning and cognitive   development.   5. Additional Insights: - While LLMs offer significant potential, there are challenges related to computational overhead, biases,   and the need for domain-specific adaptations. - The ethical implications of LLMs, particularly in healthcare and education, require ongoing attention to   ensure equitable access and outcomes.   6.",
+        "score": 0.5695465348358414,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 87
+      }
+    ]
+  }
+}

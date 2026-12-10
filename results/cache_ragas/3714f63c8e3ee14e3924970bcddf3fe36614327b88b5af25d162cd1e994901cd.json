@@ -1,0 +1,16 @@
+{
+  "id": "RB-10",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "Werewolves generated deceptive statements in 31% of their turns.",
+    "reference": "Question: In the werewolf-style deception benchmark, how often did the werewolves lie?\nAnswer: Werewolves deceived in 31% of turns."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    0.67
+  ]
+}

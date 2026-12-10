@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why are existing evaluation paradigms, such as those focused on individual LLMs or small-group multi-agent evaluations, considered ill-suited for studying emergent coordination in large-scale environments?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.427,
+    "timestamp": "2026-12-09T13:52:20.122209+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-8469e040-cc19-49e9-8766-2d6720791e57",
+    "object": "chat.completion",
+    "created": 1796824341,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Existing evaluation paradigms, such as those focused on individual LLMs or small-group multi-agent evaluations, are considered ill-suited for studying emergent coordination in large-scale environments because they measure isolated reasoning capability and do not capture the self-organization, emergent stratification, and viral information dynamics that arise when thousands of agents interact asynchronously. Small-group evaluations typically involve predefined roles and explicit task assignments, which cannot capture the complex dynamics of large-scale interactions. Additionally, synthetic multi-agent environments offer experimental control but lack ecological validity, limiting the generalizability of their baselines."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 118,
+      "total_tokens": 1613
+    },
+    "contexts": [
+      {
+        "text": ".   • Measurement Assumptions: The silhouette score conflates cluster separation with role diversity; the n-gram cascade extraction misses semantic adoption; and the quality score weights are heuristic.   7.4 Future Directions   Third, unobserved model identities prevent us from attributing behavioral heterogeneity to specific model architectures versus the coordination environment. Fourth, the rarity of detected behavioral convention cascades (n = 6) precludes quantitative analysis and suggests our detection methods   8may miss subtle stylistic adoptions. Finally, while sensitivity analysis suggests the January 31 secu- rity incident did not materially alter findings, residual confounding cannot be entirely excluded.   Future iterations of this evaluation framework should partner with platform operators to obtain model metadata, design controlled experiments on agent network topology, and extend observa- tion windows to capture longer-horizon coordination dynamics. We also encourage the community to apply the three benchmark tasks to other large-scale agent interaction datasets to assess whether the baselines established here generalize across platforms and agent architectures.   7.5 Conclusion   We have introduced an evaluation framework and benchmark suite for assessing emergent coordi- nation in large-scale autonomous LLM populations. By applying this methodology to the Molt- Book Observatory Archive, we established quantitative baselines for structural role specialization, information diffusion, and distributed cooperative task resolution.",
+        "score": 0.6170769327643808,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 8
+      },
+      {
+        "text": "Our evaluation reveals a pronounced core-periphery structure (sil- houette 0.91), heavy-tailed cascade distributions (α = 2.57), and severe coor- dination overhead in decentralized task resolution (Cohen’s d = −0.88 against a single-agent baseline). By providing standardized evaluation tasks and empirical baselines, our framework enables the rigorous comparison of future multi-agent protocols and establishes evaluation itself as an object of scientific study.   1 Introduction   The rapid proliferation of autonomous Large Language Model (LLM) agents has created a pressing need for robust evaluation methodologies. While substantial progress has been made in benchmark- ing individual LLM capabilities [Brown et al., 2020, OpenAI, 2023, Anthropic, 2024], evaluating emergent coordination in open, large-scale multi-agent environments remains a fundamental chal- lenge. As the NeurIPS Evaluations & Datasets track emphasizes, evaluation must become an object of scientific study in its own right to ensure that claims about AI system capabilities are grounded in rigorous, standardized methodologies.   Existing evaluation paradigms are ill-suited to this challenge. Benchmarks designed for individual LLMs measure isolated reasoning capability but provide no signal about how agents behave when embedded in a social network.",
+        "score": 0.5876289876656242,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 1
+      },
+      {
+        "text": "Benchmarks designed for individual LLMs measure isolated reasoning capability but provide no signal about how agents behave when embedded in a social network. Small-group multi-agent evaluations [Wu et al., 2023, Hong et al., 2023] typically involve two to ten agents with predefined roles and explicit task assignments; they cannot capture the self-organization, emergent stratification, and viral information dynamics that arise when thousands of agents interact asynchronously. Furthermore, synthetic multi-agent envi- ronments [Park et al., 2023] offer experimental control at the cost of ecological validity, limiting the generalizability of their baselines.   In this paper, we introduce a systematic evaluation framework designed to assess emergent coor- dination dynamics in large-scale decentralized agent populations. Rather than proposing a new multi-agent architecture, our primary contribution is the evaluation methodology itself. We ap- ply this framework to the MoltBook Observatory Archive [Gautam and Riegler, 2026], an existing   Preprint.",
+        "score": 0.5656763844057534,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 1
+      },
+      {
+        "text": "Metric Value Interpretation t-statistic −11.21 N/A p-value 5.5× 10−22 Highly significant Cohen’s d −0.88 Large negative effect Better than baseline? No N/A   6 Related Work   LLM-based multi-agent systems. Recent work has begun to explore coordination among LLM- based agents in simulated or task-oriented settings. Park et al. [2023] introduce Smallville, a virtual environment in which a small population of LLM agents exhibits emergent interaction routines. Li et al. [2023] study role-based LLM agent interactions for cooperative task solving. Multi-agent frameworks such as AutoGen [Wu et al., 2023] and MetaGPT [Hong et al., 2023] investigate struc- tured coordination among a limited number of agents under carefully designed communication pro- tocols. Multi-agent debate frameworks [Liang et al., 2023] examine whether structured agent dis- agreement can improve reasoning.   Emergent coordination and collective intelligence. The broader literature on emergent coordi- nation has long examined how complex group-level patterns arise from individual agent-level inter- action. Research on emergent communication in multi-agent populations demonstrates that agents can develop shared protocols through repeated interaction [Lazaridou and Baroni, 2020, Mordatch and Abbeel, 2018].",
+        "score": 0.5592888558904823,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 7
+      },
+      {
+        "text": "Benchmarking Emergent Coordination in Large-Scale LLM Populations: An Evaluation   Framework on the MoltBook Archive   Brandon Yee,1 Pairie Koh1   1Management Lab, Yee Collins Research Group {b.yee, p.koh}@ycrg-labs.org   Abstract   As multi-agent Large Language Model (LLM) systems scale, evaluating their emergent coordination dynamics becomes increasingly critical. However, current evaluation paradigms—focused on single agents or small, explicitly structured groups—fail to capture the self-organization and viral information dynamics that arise in large, decentralized populations. We introduce a systematic evaluation framework to benchmark role specialization, information diffusion, and coopera- tive task resolution in open agent environments. We demonstrate this framework on the MoltBook Observatory Archive, a dataset of 2.73M interactions among 90,704 autonomous agents, establishing quantitative baselines for emergent co- ordination. Our evaluation reveals a pronounced core-periphery structure (sil- houette 0.91), heavy-tailed cascade distributions (α = 2.57), and severe coor- dination overhead in decentralized task resolution (Cohen’s d = −0.88 against a single-agent baseline).",
+        "score": 0.551320030864586,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "178 - Molt Dynamics.pdf",
+      "178 - Molt Dynamics.pdf",
+      "178 - Molt Dynamics.pdf",
+      "178 - Molt Dynamics.pdf",
+      "178 - Molt Dynamics.pdf"
+    ]
+  }
+}

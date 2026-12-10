@@ -1,0 +1,14 @@
+{
+  "id": "SHC-008",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the ChoiceMates system, how can the system help users build preferences relative to a domain without requiring them to form standards from scratch?",
+    "response": "The system can use exploration history as a starting point to surface preference candidates, and have the users confirm or revise them. To reduce the risk of filter bubbles, the system should also surface contrasting opinions alongside emerging preferences. Identified aspects could then function as evidence for the user to evaluate later discovered information and gradually clarify their preferences over the decision-making period."
+  },
+  "score": 0.8752300214836769,
+  "tries": [
+    0.8752300214836769
+  ]
+}

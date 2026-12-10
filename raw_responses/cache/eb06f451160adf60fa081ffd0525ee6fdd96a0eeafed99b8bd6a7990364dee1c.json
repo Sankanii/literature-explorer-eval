@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Cradle"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.896,
+    "timestamp": "2026-12-09T15:56:51.227397+00:00"
+  },
+  "response": {
+    "query": "Cradle",
+    "contexts": [
+      {
+        "text": "This includes leading pro- prietary models (GPT-4o, Claude 3.7), a strong open-source GUI agent (UI-TARS-1.5 [1]), and the two most relevant API-free agents (CRADLE [12] and the Bottom-up Agent [13]). This selection is motivated by the limitations of many existing frameworks, which are often incompatible with the API-free setting or require task-specific priors (e.g., predefined subgoals). For the CRADLE baseline, which natively depends on a library of atomic skills, we adapted its core prompts for our tasks. To ensure a fair comparison, we converted the skills learned by SAG-Agent into a compatible format that could be utilized by the CRADLE framework, thereby providing it with the necessary prerequisite capabilities.   Implementation Details. We use GPT-4o for semantic rea- soning and a pre-trained CLIP ViT-B/32 for visual encoding.   All hyperparameters remain consistent across all experiments to ensure fair and reproducible comparisons. For the SAG, the state merging threshold θmerge is set to 0.95, and the similarity edge threshold θsimi to 0.88. For skill edge weight computation (Eq. 1), we use a balancing factor α = 0.7 and fitness sensitivity constant C0 = 5.0.",
+        "score": 0.4120636496899382,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 7
+      },
+      {
+        "text": "Xu, W. Yu, J. Ji, Y. Wang, Z. Wang, Y. Dong, M. Ding et al., “Cogagent: A visual language model for gui agents,” in CVPR, 2024, pp. 14 281–14 290.   [12] W. Tan, W. Zhang, X. Xu, H. Xia, Z. Ding, B. Li, B. Zhou, J. Yue, J. Jiang, Y. Li, R. An, M. Qin, C. Zong, L. Zheng, Y. Wu, X. Chai, Y. Bi, T. Xie, P. Gu, X. Li, C. Zhang, L. Tian, C. Wang, X. Wang, B. F. Karlsson, B. An, S. YAN, and Z. Lu, “Cradle: Empowering foundation agents towards general computer control,” in ICML, 2025.   [13] J. Du, J. Wu, Y. Chen, Y. Hu, B. Li, and J. T. Zhou, “Rethinking agent design: From top-down workflows to bottom-up skill evolution,” arXiv preprint arXiv:2505.17673, 2025.   [14] M. R. Morris, J. Sohl-Dickstein, N.",
+        "score": 0.40672823650124257,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 11
+      },
+      {
+        "text": ".   [70] Weihao Tan, Wentao Zhang, Xinrun Xu, Haochong Xia, Gang Ding, Boyu Li, Bohan Zhou, Junpeng Yue, Jiechuan Jiang, Yewen Li, et al. Cradle: Empowering foundation agents towards general computer control. In NeurIPS 2024 Workshop on Open-World Agents, 2024.   [71] Gemini Team, Rohan Anil, Sebastian Borgeaud, Jean-Baptiste Alayrac, Jiahui Yu, Radu Soricut, Johan Schalkwyk, Andrew M Dai, Anja Hauth, Katie Millican, et al. Gemini: a family of highly capable multimodal models. arXiv preprint arXiv:2312.11805, 2023.   36         https://openai.com/index/introducing-gpt-5/        https://openai.com/index/introducing-operator/        https://github.com/ppaquette/gym-super-mario        https://qwenlm.github.io/blog/qwen3/[72] Qwen Team. Qwen3-vl: Sharper vision, deeper thought, broader action. https://qwen.ai/blog?id= 99f0335c4ad9ff6153e517418d48535ab6d8afef&from=research.latest-advancements-list, 2025.",
+        "score": 0.40442125549235175,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 36
+      },
+      {
+        "text": "All thinking models are with default thinking budgets. To adapt these general-purpose models for gameplay, we integrate them into the Cradle framework [70]. Interaction is enabled through a predefined set of skills in code format (e.g., turn(degree),   17move_forward(duration) and attack()), that models can invoke via function calls. Models maintain at most five recent steps as historical information in the context as input, which we found empirically to yield the best performance.   Evaluation Setting. In simple and hard tasks, all agents operate under identical early-game conditions, limited to the four starter characters, Traveler, Amber, Kaeya, and Lisa, at level 20 with default weapons in World Level 1. For unseen tasks in Liyue and Inazuma, the same four characters are used at level 40 and with appropriate equipment that aligns with the expected game progression. At the start of each task, the agent is placed at a predefined location and given textual instructions specifying the objective. We use human evaluation to assess task performance. Unless stated otherwise, each task is run five times.",
+        "score": 0.4034402281070786,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 17
+      },
+      {
+        "text": "0.58 48.73± 2.43 0.49± 0.02 1.01± 0.03 14.67± 2.08 1.00± 0.00 0.57± 0.01 0.91± 0.02 Claude3.7* 1.00± 0.00 5.00± 0.00 0.79± 0.01 1.22± 0.04 19.33± 2.52 3.33± 0.58 0.92± 0.01 1.18± 0.09 UITARS-1.5* 1.00± 0.00 5.00± 0.00 0.54± 0.01 0.49± 0.24 11.33± 1.15 1.33± 0.58 0.92± 0.02 0.12± 0.01 CRADLE* 1.00± 0.00 5.00± 0.00 NA 4.89± 0.23 0.00± 0.00 0.00± 0.00 NA 4.23± 0.28   GPT-4o 1.00± 0.00",
+        "score": 0.3894225678347182,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 7
+      }
+    ]
+  }
+}

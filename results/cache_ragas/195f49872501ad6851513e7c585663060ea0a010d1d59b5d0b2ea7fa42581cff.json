@@ -1,0 +1,16 @@
+{
+  "id": "SHF-004",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The Bilevel Autoresearch framework demonstrated a 5× improvement in val_bpb (validation bits per byte) when using mechanism research (Level 2) compared to the inner loop alone. Specifically, Level 2 achieved a val_bpb of -0.045, while the inner loop alone achieved a val_bpb of -0.009.",
+    "reference": "Question: In the Bilevel Autoresearch framework, what was the specific performance improvement of mechanism research (Level 2) compared to the inner loop alone?\nAnswer: Mechanism research (Level 2) produced a 5× improvement over the inner loop alone, with results of −0.045 ± 0.030 vs. −0.009 ± 0.002."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.8,
+    0.0
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which two models were used to assess the cost-efficiency of EduAgentQG in comparison to COT, COT_N, ReAct, and EQPR?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.215,
+    "timestamp": "2026-12-09T13:51:59.347371+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-d9001730-3dce-4b8d-8b34-1ac886fe4d6f",
+    "object": "chat.completion",
+    "created": 1796824320,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1899,
+      "completion_tokens": 7,
+      "total_tokens": 1906
+    },
+    "contexts": [
+      {
+        "text": "The best economical model is ReAct with gpt-5-mini, scoring 32%—within 21% (absolute) of the best performing models—while costing over an order of magnitude less at $0.04 per problem.   Powering a general agent with an expensive model can lower the overall cost. Though the per-token cost is 3 to 25 times lower for gemini-flash and llama-scout compared to o3 or sonnet, the weaker models often take more steps or get stuck in loops, causing a ReAct agent to end up being twice as expensive in addition to lower-performing.   Surprisingly, most of our specialized agents (Asta Scholar QA (Table 6), Asta DataVoyager (Table 4), Asta Code (Table 8)) perform worse with gpt-5 than with previous models, while ReAct performs much better. One possible explanation for this is that gpt-5 has been tuned to do well with now-common ReAct-style workflows, and conversely may be relatively less adaptive to alternate workflows. If this is indeed true, and trends continue, there may be diminishing value in application-specific workflows.   As the LLM underlying ReAct, gpt-5’s boost over o3 is generally light, with only a gain of 0%- 5% across most benchmarks.",
+        "score": 0.49889680311092066,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 9
+      },
+      {
+        "text": "Method Latency (s)↓ # Rollouts↓ ReAct + GEPA 53898 1434 ReAct + ACE 9517(-82.3%) 357(-75.1%)   (a) Offline (AppWorld).   Method Latency (s)↓ Token Cost ($)↓ DC (CU) 65104 17.7 ACE 5503(-91.5%) 2.9(-83.6%)   (b) Online (FiNER).   Table 4: Cost and Speed Analysis. We measure the context adaptation latency, number of rollouts, and dollar costs of ACE against GEPA (offline) and DC (online).   Fine-Grained Cost Analysis We conduct a fine-grained cost analysis of ACE and GEPA (as a rep- resentative baseline). On AppWorld, ACE is substantially cheaper during offline adaptation, reduc- ing input/output token usage by 80.8%/83.6% vs. GEPA: ACE avoids GEPA’s prompt-validation loop and replaces repeated full rewrites with localized delta updates. At evaluation time, while ACE may use more raw input tokens due to a richer playbook, this does not necessarily translate to higher billed serving cost because a large fraction of the context is reused by KV caching; we quantify this effect in the next paragraph. Full results, including a component-wise token breakdown for both methods, are in Appendix §A.3.",
+        "score": 0.4711351771273598,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 10
+      },
+      {
+        "text": "Smolagents (gemini-2.5-flash) Smolagents (llama-4-scout)   Figure 6: Score vs. cost analysis for Code & Execution benchmarks (Table 15). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval (CORE-Bench-Hard−, SUPER-Expert, DS-1000). Note: the x-axis (cost) uses a log scale. † denotes models not pinned to a date-stamped version.   28Published as a conference paper at ICLR 2026   Table 16: Data Analysis DiscoveryBench results.   O T Agent Model DiscoveryBench   Score Cost   ∼ ✓ ReAct claude-3-5-haiku 24.3± 4.7 0.012± 0.001 ∼ ✓ ReAct claude-sonnet-4 23.2± 4.1 0.132± 0.009 ∼ ✓ ReAct gpt-4.1 30.5± 5.1 0.025± 0.003 ∼ ✓ ReAct gpt-4o 13.2± 3.7 0.040± 0.010 ∼ ✓ ReAct gpt-5-mini 26.9± 4.8",
+        "score": 0.463125580693811,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 28
+      },
+      {
+        "text": ". The percentages compare ACE (total) against GEPA (total).   Method Total # input tokens Total # output tokens Total # rollouts Total # eval queries   Base ReAct 27,460,411 289,802 2,430 160 GEPA 26,960,675 251,442 2,470 160 ACE 58,623,267 (+117.4%) 270,652 (+7.6%) 2,354 (-4.7%) 160 (+0.0%)   Table 14: Evaluation-Stage Aggregate Cost Statistics on AppWorld. The percentages compare ACE against GEPA.   Method Avg # input / rollout Avg # output / rollout Avg # input / query Avg # output / query Total # rollouts Total # eval queries   Base ReAct 11,298.5 119.3 171,627.6 1,811.3 2,430 160 GEPA 10,918.5 101.8 168,504.2 1,571.5 2,470 160 ACE 24,912.4 (+128.2%) 115.0 (+13.0%) 366,395.4 (+117.4%) 1,691.6 (+7.6%) 2,354 (-4.7%) 160 (+0.0%)   Table 15: Evaluation-Stage Average Cost Statistics on AppWorld.",
+        "score": 0.46280540156492805,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 19
+      },
+      {
+        "text": "Agent Model ScholarQA-CS2 LitQA2-FullText   Score Cost Score Cost   ∼ ✓ ReAct gpt-5 79.8± 3.5 0.373± 0.034 82.7± 8.6 0.276± 0.114 ∼ × Asta v0 mixture 87.7± 1.4 1.529± 0.291 70.7± 10.4 0.306± 0.093 A × FutureHouse Crow gpt-4.1-mini,   o3-mini, gemini-2.5-flash   81.1± 1.7 0.107± 0.004 72.0± 10.2 0.065± 0.003   A × FutureHouse Falcon gpt-4.1-mini, gemini-2.5-flash, o3-mini   77.6± 1.3 0.403± 0.051 74.7± 9.9 0.220± 0.011   ∼ ✓ ReAct o3 66.4± 3.0 0.275± 0.039 80.0± 9.1 0.347± 0.083 ∼ ∼ Smolagents Coder gpt-5 68.4± 4.4",
+        "score": 0.45991479034795013,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 19
+      }
+    ],
+    "sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  }
+}

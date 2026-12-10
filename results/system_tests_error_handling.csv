@@ -1,0 +1,13 @@
+test,status,expected,flags,response
+no auth header,401,401/403,,"{""error"": {""message"": ""invalid API key""}}"
+wrong API key,401,401/403,,"{""error"": {""message"": ""invalid API key""}}"
+empty messages list,400,400/422,,"{""error"": {""message"": ""messages must contain a user message""}}"
+message with empty content,400,400/422,,"{""error"": {""message"": ""messages must contain a user message""}}"
+missing messages field,400,400/422,,"{""error"": {""message"": ""messages must contain a user message""}}"
+invalid message role,400,400/422,,"{""error"": {""message"": ""messages must contain a user message""}}"
+invalid JSON body,502,400/422,5xx; unexpected status,"""Internal Server Error"""
+unknown route,404,404,,"{""error"": {""message"": ""use POST /v1/chat/completions or POST /v1/context""}}"
+GET instead of POST,400,405,unexpected status,"{""error"": {""message"": ""messages must contain a user message""}}"
+"very long question (20,000 chars)",200,200/400/413/422,,"{""id"": ""chatcmpl-bf317a72-4d1c-4935-ab03-1d34e7e447ca"", ""object"": ""chat.completion"", ""created"": 1796831469, ""model"": ""literatureexplorer"", ""choices"": [{""index"": 0, ""finish_reason"": ""stop"", ""message"": {""role"": ""assistant"", ""content"": ""The WOLF benchmark is a multi-agent social deduction benchmark des"
+/v1/context with empty query,400,400/422,,"{""error"": {""message"": ""body must contain a query""}}"
+/v1/context missing query field,400,400/422,,"{""error"": {""message"": ""body must contain a query""}}"

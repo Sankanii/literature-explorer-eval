@@ -1,0 +1,16 @@
+{
+  "id": "MH-004",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "I don't know.",
+    "reference": "Question: How do the specific attack mechanisms described in 'AI Agent Traps', such as agents consuming malicious prompts from emails or web pages, relate to the architectural components and modeling limitations of the AgentHeLLM framework?\nAnswer: The 'AI Agent Traps' describe attacks where agents consume malicious prompts embedded in external resources like emails or web pages. In the AgentHeLLM framework, these correspond to datasource consumption where write actions produce 'dormant poison' that requires triggers to be consumed; however, a limitation of AgentHeLLM is that it excludes scenarios where victims autonomously consume poison, such as through periodic email polling."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

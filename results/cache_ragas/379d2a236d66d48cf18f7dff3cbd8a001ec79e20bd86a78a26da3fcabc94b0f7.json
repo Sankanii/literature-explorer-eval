@@ -1,0 +1,16 @@
+{
+  "id": "SHF-038",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "voyage-3-large is noted as the only model to maintain high correlations against increasing decimal precision when measuring PCA correlation for positive decimals.",
+    "reference": "Question: In the evaluation of linear reconstruction for positive decimals, which specific model is noted as the only one to maintain high correlations against increasing decimal precision when measuring PCA correlation?\nAnswer: Only voyage-3-large maintains high correlations against increasing decimal precision."
+  },
+  "score": 0.8,
+  "tries": [
+    0.67,
+    1.0,
+    0.8
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who won the 2022 FIFA World Cup?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 0.991,
+    "timestamp": "2026-12-09T13:52:40.899679+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-a514e85b-996d-4f0a-ada6-4ecbfd03194f",
+    "object": "chat.completion",
+    "created": 1796824362,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1142,
+      "completion_tokens": 7,
+      "total_tokens": 1149
+    },
+    "contexts": [
+      {
+        "text": "Correspondence: dhruv@weco.ai, zhengyao@weco.ai © 2026 Weco AI.",
+        "score": 0.3717129736593004,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Surfer 2 The Next Generation of Cross-Platform   Computer Use Agents   M. Andreux, M. Bakler, Y. Barbier, H. Benchekroun, E. Biré, A. Bonnet, R. Bordie,   N. Bout, M. Brunel, A. Cambray, P.-L. Cedoz, A. Chassang, G. Cloix, E. Connelly,   A. D. Constantinou, R. De Coster, H. de La Jonquière, A. Delfosse, M. Delpit,   A. Deprez, A. Derupti, M. Diaz, S. D’Souza, J. Dujardin, A. Edmund, M. Eickenberg,   A. Fatalot, W. Felissi, I. Herring, X. Koegler, E. Le Jumeau de Kergaradec, A. Lac,   M. Langevin, C. Lauverjat, A. Loison, A. Manevich, A. Moyal, A. Nguyen Kerbel,   M. Parovic, J. Revelle, G. Richard, M.L. Richter, R. Riochet, M. Santos, R. Savidan,   L. Sifre, M. Theillard, M.",
+        "score": 0.37118118833619784,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Therefore, there are a total of 20 baseballs.   Solution Summarizer AnswerAction   Predictor Context Verifier   Command Generator   Command Executor   Task-specific Toolset   Optimization   Action Context   Query Analyzer   (3) Executor   (2) Planner   (1) Tool cards   Image: \"baseball.png\"   a   Step 1: Command Executor The image shows four blue buckets, each containing five baseballs. Each bucket has a handle on the side.   Step 1: Context Verifier Completeness: Context provides a description of the image. Inconsistencies: There are no inconsistencies. Verification: Given limitations of Image Captioner Tool in counting, verify the count using Object Detector Tool. Ambiguities: There are no ambiguities. Conclusion: CONTINUE   Step 1: Command Generator Analysis: The task requires using Image Captioner Tool to generate a description of an image to identify baseballs. The metadata specifies that it needs an image path and a prompt. Command: tool.execute(image=\"baseball.png\", prompt=\"Describe this image.\")   Step 1: Action Predictor Context: Image path: \"baseball.png\" Sub-goal: Generate a description of the image to identify baseballs and relevant objects. Tool name: Image_Captioner_Tool   Step 0: Query Analyzer Summary: determine the total number of baseballs in the image.",
+        "score": 0.370273239461363,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 2
+      },
+      {
+        "text": "Verification: Given limitations of Image Captioner Tool in counting, verify the count using Object Detector Tool. Ambiguities: There are no ambiguities. Conclusion: CONTINUE   Step 1: Command Generator Analysis: The task requires using Image Captioner Tool to generate a description of an image to identify baseballs. The metadata specifies that it needs an image path and a prompt. Command: tool.execute(image=\"baseball.png\", prompt=\"Describe this image.\")   Step 1: Action Predictor Context: Image path: \"baseball.png\" Sub-goal: Generate a description of the image to identify baseballs and relevant objects. Tool name: Image_Captioner_Tool   Step 0: Query Analyzer Summary: determine the total number of baseballs in the image.   Required skills: 1. understanding and interpreting visual content. 2. ability to operate and execute commands using the tools. 3. evaluating tool outputs and making decisions.   Relevant tools: Image_Captioner_Tool Object_Detector_Tool   Additional considerations: Consider the limitations of each tool, e.g., potential inaccuracies in object detection in complex scenes or object detection. Verify results and be aware of the need for supplementary tools for precise counting.   Image Captioner Tool tool_description=\"A tool that generates captions for images.\"   inputs={image, prompt}   outputs={str: \"The generated caption.\"}   demos=tool.execute(image=\"image.png\", prompt=\"Describe the image.\")",
+        "score": 0.37018557538855634,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 2
+      },
+      {
+        "text": "[422] Zixuan Li, Yutao Zeng, Yuxin Zuo, Weicheng Ren, Wenxuan Liu, Miao Su, Yucan Guo, Yantao Liu, Xiang Li, Zhilei Hu, et al.",
+        "score": 0.37017920440892604,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 62
+      }
+    ],
+    "sources": [
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf"
+    ]
+  }
+}

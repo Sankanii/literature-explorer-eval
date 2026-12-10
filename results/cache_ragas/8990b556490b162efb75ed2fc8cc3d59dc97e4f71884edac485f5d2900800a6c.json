@@ -1,0 +1,14 @@
+{
+  "id": "SHC-022",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How does the meta-optimization process for the data scientist agent function to improve its prompt and strategy?",
+    "response": "The meta-optimization process for the data scientist agent functions by iteratively improving its prompt and strategy through a series of steps:\n\n1. **Selection of a Parent Prompt**: A parent prompt is selected from the population via Boltzmann sampling, favoring high-scoring candidates while allowing for exploration.\n\n2. **Evaluation on Training Papers**: The selected parent prompt is evaluated on a minibatch of training papers, collecting agent trajectories and scores from weak and strong solvers.\n\n3. **Analysis of Trajectories**: The trajectories are analyzed by an LLM agent to identify systematic failure patterns, such as generic answers and context leakage.\n\n4. **Implementation of Prompt Modifications**: A code-editing agent reads the analysis and produces an improved prompt modification based on the identified issues.\n\n5. **Re-evaluation on Validation Papers**: Both the parent and the modified (mutant) prompts are re-evaluated on held-out validation papers.\n\n6. **Acceptance of Mutant**: The mutant prompt is accepted and added to the population only if its validation score strictly exceeds its parent’s.\n\n7. **Logging Outcomes**: The outcome of each iteration is summarized into a history log for subsequent analysis.\n\nThis process improves the agent's ability to generate high-quality synthetic data by addressing systematic weaknesses identified through trajectory analysis."
+  },
+  "score": 0.9665165730049257,
+  "tries": [
+    0.9665165730049257
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SHF-009",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "I don't know.",
+    "reference": "Question: Which two models were used to assess the cost-efficiency of EduAgentQG in comparison to COT, COT_N, ReAct, and EQPR?\nAnswer: The two models used for the cost-efficiency assessment are GPT-4o-mini and Qwen2.5-72B-Instruct."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

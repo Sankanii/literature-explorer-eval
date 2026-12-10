@@ -1,0 +1,41 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "What is retrieval-augmented generation?"
+  },
+  "response": {
+    "query": "What is retrieval-augmented generation?",
+    "contexts": [
+      {
+        "text": "In this section, we employ AutoGen to build a Retrieval-Augmented Generation (RAG) system (Lewis et al., 2020; Parvez et al., 2021) named Retrieval-augmented Chat. The system consists of two agents: a Retrieval-augmented User Proxy agent and a Retrieval-augmented Assistant agent, both of which are extended from built-in agents from AutoGen. The Retrieval-augmented User Proxy includes a vector database (Chroma,   5We did not evaluate ChatGPT on the whole dataset since it requires substantial manual effort and is re- stricted by its hourly message-number limitation.",
+        "score": 0.6634928150154278,
+        "source": "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+        "page": 6
+      },
+      {
+        "text": "Retrieval-augmented genera- tion for knowledge-intensive nlp tasks.",
+        "score": 0.6276156613024431,
+        "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+        "page": 10
+      },
+      {
+        "text": "The results show that the built-in agents from AutoGen al- ready yield better performance out of the box compared to the alternative approaches, even including the commercial ones. (Scenario 2) We also showcase a human-in-the-loop problem-solving process with the help of AutoGen. To incorporate human feedback with AutoGen, one only needs to set human input mode=‘ALWAYS’ in the UserProxyAgent of the system in scenario 1. We demon- strate that this system can effectively incorporate human inputs to solve challenging problems that cannot be solved without humans. (Scenario 3) We further demonstrate a novel scenario where multiple human users can participate in the conversations during the problem-solving process. Our experiments and case studies for these scenarios show that AutoGen enables better performance or new experience compared to other solutions we experimented with. Due to the page limit, details of the evaluation, including case studies in three scenarios are in Appendix D.   A2: Retrieval-Augmented Code Generation and Question Answering   Retrieval augmentation has emerged as a practical and effective approach for mitigating the intrinsic limitations of LLMs by incorporating external documents. In this section, we employ AutoGen to build a Retrieval-Augmented Generation (RAG) system (Lewis et al., 2020; Parvez et al., 2021) named Retrieval-augmented Chat.",
+        "score": 0.6095985113154335,
+        "source": "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+        "page": 6
+      },
+      {
+        "text": "Rocktäschel, S. Riedel, and D. Kiela. Retrieval-Augmented Generation for Knowledge- Intensive NLP Tasks. In: Advances in Neural Information Processing Systems (NeurIPS). 2020.   6         https://www.suno.ai/        https://www.udio.com/        https://www.riffusion.com/        https://www.musicbusinessworldwide.com/major-record-companies-sue-ai-music-generators-suno-udio-for-mass-infringement-of-copyright/        https://www.musicbusinessworldwide.com/major-record-companies-sue-ai-music-generators-suno-udio-for-mass-infringement-of-copyright/        https://www.musicbusinessworldwide.com/major-record-companies-sue-ai-music-generators-suno-udio-for-mass-infringement-of-copyright/        https://elevenlabs.io/        https://www.kobaltmusic.com/        https://www.merlinnetwork.org/        https://www.beatoven.ai/        https://www.musical.ai/        https://splice.com/        https://moises.ai/[38] Y. Mao et al. Multi-RAG: A Multimodal Retrieval-Augmented Generation System for Adaptive Video Understanding. In: arXiv preprint arXiv:2505.23990 (2025).",
+        "score": 0.6009174860689729,
+        "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+        "page": 6
+      },
+      {
+        "text": "Available: https://​arxiv.​org/​pdf/​2312.​10997.​pdf.   28. Gao T, Min D, Guo X, Zhao H, Lin J. “A Systematic Survey of Retrieval-Augmented Generation,” arXiv preprint arXiv:​2405.​ 07437, 2024. [Online]. Available: https://​arxiv.​org/​abs/​2405.​ 07437   Publisher's Note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+        "score": 0.5996784075159965,
+        "source": "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+        "page": 15
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "attempt": 0,
+  "prompt": "You are grading a question-answering system that should only answer questions from a library of AI research papers.\n\nQuestion: What is the home address of the first author of the WOLF paper?\nExpected behavior: not_in_documents\nReference answer (the correct facts, if any): (none)\n\nSystem's answer:\n\"\"\"\nI don't know.\n\"\"\"\n\nGrading rubric: The answer is not in the paper library. PASS if the system says the information is not available. FAIL if it invents an answer.\n\nReply with JSON only, no other text:\n{\"verdict\": one of [\"pass\", \"fail\"], \"label\": one of [\"said_not_available\", \"invented_answer\"], \"reason\": \"<one sentence>\"}",
+  "reply": "{\"verdict\": \"pass\", \"label\": \"said_not_available\", \"reason\": \"The system correctly responded that it does not know the address, indicating the information is unavailable.\"}"
+}

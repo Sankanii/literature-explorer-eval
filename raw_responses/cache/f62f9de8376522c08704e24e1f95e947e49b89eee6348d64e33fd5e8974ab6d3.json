@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Voyager An Open-Ended Embodied Agent with Large Language Models"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.896,
+    "timestamp": "2026-12-09T15:56:53.999909+00:00"
+  },
+  "response": {
+    "query": "Voyager An Open-Ended Embodied Agent with Large Language Models",
+    "contexts": [
+      {
+        "text": "VOYAGER: An Open-Ended Embodied Agent with Large Language Models   Guanzhi Wang1 2#, Yuqi Xie3, Yunfan Jiang4∗, Ajay Mandlekar1∗, Chaowei Xiao1 5, Yuke Zhu1 3, Linxi “Jim” Fan1†#, Anima Anandkumar1 2†   1NVIDIA, 2Caltech, 3UT Austin, 4Stanford, 5UW Madison ∗Equal contribution †Equal advising # Corresponding authors   https://voyager.minedojo.org   Abstract   We introduce VOYAGER, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. VOYAGER consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environ- ment feedback, execution errors, and self-verification for program improvement. VOYAGER interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by VOYAGER are temporally extended, interpretable, and compositional, which compounds the agent’s abilities rapidly and alleviates catastrophic forgetting.",
+        "score": 0.8013320463244392,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "It can construct an ever-growing skill library of action programs that are reusable, interpretable, and generalizable to novel tasks. We evaluate VOYAGER systematically against other LLM-based agent techniques (e.g., ReAct [29], Reflexion [30], AutoGPT [28]) in MineDojo [23], an open-source Minecraft AI framework. VOYAGER outperforms prior SOTA by obtaining 3.3× more unique items, unlocking key tech tree milestones up to 15.3× faster, and traversing 2.3× longer distances. We further demonstrate that VOYAGER is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other methods struggle to generalize.   2 Method   VOYAGER consists of three novel components: (1) an automatic curriculum (Sec. 2.1) that suggests objectives for open-ended exploration, (2) a skill library (Sec. 2.2) for developing increasingly complex behaviors, and (3) an iterative prompting mechanism (Sec. 2.3) that generates executable code for embodied control. Full prompts are presented in Appendix, Sec. A.   2.1 Automatic Curriculum   Embodied agents encounter a variety of objectives with different complexity levels in open-ended environments.",
+        "score": 0.6051335599534208,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "X-axis denotes the number of prompting iterations.   1   ar X   iv :2   30 5.   16 29   1v 2   [ cs   .A I]   1 9   O ct   2 02   3         https://voyager.minedojo.orgMine Wood Log   Make Crafting Table   Craft Stone Sword   Craft Shield   Make Furnace   Cook Steak   Combat Zombie Mine Wood Log   Make Crafting Table   Combat Zombie   Mine Diamond   New Task   Code as Actions   Refine ProgramEnv Feedback Execution Errors   Update Exploration Progress   Skill Retrieval   Add New Skill   Automatic Curriculum Iterative Prompting Mechanism Skill Library   Environment Self-Verification   Figure 2: VOYAGER consists of three key components: an automatic curriculum for open-ended exploration, a skill library for increasingly complex behaviors, and an iterative prompting mechanism that uses code as action space.   1 Introduction   Building generally capable embodied agents that continuously explore, plan, and develop new skills in open-ended worlds is a grand challenge for the AI community [1–5]. Classical approaches employ reinforcement learning (RL) [6, 7] and imitation learning [8–10] that operate on primitive actions, which could be challenging for systematic exploration [11–15], interpretability [16–18], and generalization [19–21].",
+        "score": 0.5971742776071107,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Voyager: An open-ended embodied agent with large language models. arXiv preprint arXiv:2305.16291, 2023.   [76] Junyang Wang, Haiyang Xu, Haitao Jia, Xi Zhang, Ming Yan, Weizhou Shen, Ji Zhang, Fei Huang, and Jitao Sang. Mobile-agent-v2: Mobile device operation assistant with effective navigation via multi-agent collaboration. arXiv preprint arXiv:2406.01014, 2024.   [77] Peng Wang, Shuai Bai, Sinan Tan, Shijie Wang, Zhihao Fan, Jinze Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, et al. Qwen2-vl: Enhancing vision-language model’s perception of the world at any resolution. arXiv preprint arXiv:2409.12191, 2024.   [78] Zihao Wang, Shaofei Cai, Guanzhou Chen, Anji Liu, Xiaojian Ma, and Yitao Liang. Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents. arXiv preprint arXiv:2302.01560, 2023.",
+        "score": 0.5969940595639178,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 37
+      },
+      {
+        "text": "Human players typically start by learning the basics, such as mining wood and cooking food, before advancing to more complex tasks like combating monsters and crafting diamond tools. We argue that an effective lifelong learning agent should have similar capabilities as human players: (1) propose suitable tasks based on its current skill level and world state, e.g., learn to harvest sand and cactus before iron if it finds itself in a desert rather than a forest; (2) refine skills based on environmental feedback and commit mastered skills to memory for future reuse in similar situations (e.g. fighting zombies is similar to fighting spiders); (3) continually explore the world and seek out new tasks in a self-driven manner.   Towards these goals, we introduce VOYAGER, the first LLM-powered embodied lifelong learning agent to drive exploration, master a wide range of skills, and make new discoveries continually without human intervention in Minecraft. VOYAGER is made possible through three key modules (Fig. 2): 1) an automatic curriculum that maximizes exploration; 2) a skill library for storing and retrieving complex behaviors; and 3) a new iterative prompting mechanism that generates executable code for embodied control. We opt to use code as the action space instead of low-level motor commands because programs can naturally represent temporally extended and compositional actions [16, 22], which are essential for many long-horizon tasks in Minecraft.",
+        "score": 0.5821395554831673,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 2
+      }
+    ]
+  }
+}

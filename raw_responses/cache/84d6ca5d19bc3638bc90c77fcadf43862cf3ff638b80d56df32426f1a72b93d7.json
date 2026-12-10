@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many categorical dimensions are used to build the representation in the Persona 8B dataset?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.028,
+    "timestamp": "2026-12-09T13:52:07.920850+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-951bc0e1-71f4-4147-a45c-88943a8ca8a4",
+    "object": "chat.completion",
+    "created": 1796824329,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Persona 8B dataset uses 1,290 categorical dimensions to build its representation."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1748,
+      "completion_tokens": 21,
+      "total_tokens": 1769
+    },
+    "contexts": [
+      {
+        "text": "(238)   Psychology (210)   Capability (331)   Behavior and Interaction (124)   Lifestyle and Health (387)   Figure 4: Complete three-layer taxonomy of the Persona 8B schema. The left column gives the five top-level groups and their attribute totals; the middle column gives 16 subgroups; and the right column gives all 55 conceptual categories with counts. The hierarchy covers exactly 1,290 attributes and excludes latent or helper variables used only by the generation graph.MatrAIx: Simulating the World with 8.3 Billion Persona Agents 25   Table 4: Complete index of the 43 schema categories. Counts sum to 1,290 attributes. Examples are labels from the authoritative dimension catalog; the complete attribute-level mapping is supplied as supp_material/persona_taxonomy_mapping.csv.   Group Subgroup Schema category Count Representative attributes   Background Demographics Demographic: Core 25 Age bracket; region; gender identity Background Demographics Demographic: Cultural 2 Cultural background; attitude toward immigration Background Demographics Demographic: Family 1 Household size Background Demographics Demographic: Life Events 24 Life stage; major life events; childhood environment Background Language Linguistic: Language 53 Primary language; English proficiency; multilingualism Background Language Linguistic: Communication 37 Expected tone; verbosity; communication preferences Background Education Learning: Academic 34 Highest education; academic field; institution tier Background Education Learning: Style 1 Learning style Background Career Professional:",
+        "score": 0.5857957889866223,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 24
+      },
+      {
+        "text": "The full dependency graph appears in Appendix C.1 (Figure 5).MatrAIx: Simulating the World with 8.3 Billion Persona Agents 6   Top-level group Dims. Representative attributes Representative grounding Background 238 Age, region, language, education, family, career,   industry Population statistics, household surveys, educa- tion and labor taxonomies   Psychology 210 Personality, values, worldview, motivation, risk Validated instruments, values surveys, schema de- sign priors   Capability 331 Domain expertise, general skills, tools, program- ming, developer context   Occupational taxonomies, technology/developer surveys   Behavior and Interaction   124 Preferences, habits, interaction state, work prac- tices, technology adoption   Time-use, consumer, workplace, and technology- use evidence   Lifestyle 387 Interests, media, culture, hobbies, sports, food, health, fitness   Health statistics, consumption surveys, cultural sources   Total 1,290   Table 1: Persona 8B schema overview. Dimension counts refer to emitted categorical attributes. Sources provide different kinds and strengths of grounding; they do not imply direct population estimates for every value.   3.2 Synthetic Persona Generation with DAG Sampling   Matching marginal distributions alone does not produce a coherent population. Independent sampling can break age– education, region–language, employment–seniority, and other dependencies, producing implausible profiles despite accurate aggregate counts.",
+        "score": 0.5717869299240634,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "(10)   Preferences (34)   Habits (30)   Time Use (3)   Current Emotional State (1)   Task & Interaction Context (4)   General Work Practices (2)   Developer Open Source Behavior (7)   Developer Community Behavior (4)   Developer AI Tool Adoption (8)   Developer AI Workflow Tasks (12)   Developer Coding Agent Adoption (11)   Developer Technology Evaluation (8)   Broad Interest Areas (78)   Media (81)   Hobbies (50)   Sports (40)   Food (35)   Cultural Familiarity (40)   Lifestyle Patterns (34)   Health Status & Accessibility (25)   Health Orientation & Behaviors (4)   Demographics   Language   Education   Career   Personality   Worldview   Decision-Making   Domains   Skills   Personal Behavior   Interaction State   Work Practices   Technology Use   Interests   Culture and Daily Life   Health   Background (238)   Psychology (210)   Capability (331)   Behavior and Interaction (124)   Lifestyle and Health (387)   Figure 4: Complete three-layer taxonomy of the Persona 8B schema. The left column gives the five top-level groups and their attribute totals; the middle column gives 16 subgroups; and the right column gives all 55 conceptual categories with counts.",
+        "score": 0.5581229108085363,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 24
+      },
+      {
+        "text": "A record becomes a persona agent when it is paired with a model. Evaluations then assign sampled persona agents to an agent interface and task.   The representation is built around 𝑑 = 1,290 categorical dimensions. Let   D = {𝑋1, . . . , 𝑋𝑑}, 𝑑 = 1,290, (1)   where dimension 𝑋𝑖 has a finite value set X𝑖 . A fully specified synthetic persona is an assignment   𝑥 = (𝑥1, . . . , 𝑥𝑑) ∈ X1 × · · · × X𝑑 . (2)   Human-grounded records use the same coordinate system but may be partial, with 𝑥𝑖 = null when the available evidence does not support an assignment. For example, age bracket includes values such as 18–24, 25–34, and 35–44. English proficiency ranges from Native to None, with intermediate levels such as Fluent (C1-C2), Intermediate (B1-B2), and Basic (A1-A2). Risk tolerance ranges from Risk-averse to Risk-seeking.   The schema groups background, psychology, capability, behavior, and lifestyle attributes under one typed interface (Table 1).",
+        "score": 0.5483817699941858,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "The schema contains 1,290 dimensions spanning background, psychology, capability, behavior, and lifestyle. Persona 8B contains 8.3 billion records built using two complementary approaches. Synthetic records are sampled from a dependency graph that combines source-informed distributions, cross-attribute correlations, and compatibility rules. For example, English-proficiency probabilities are adjusted using primary language and region, while a compatibility rule excludes a persona whose primary language is English but whose English proficiency is None. Human-grounded records draw from six sources: Wikipedia biographies, Amazon Reviews histories, the Stack Overflow Developer Survey, the General Social Survey (GSS), PRISM Alignment profiles, and consented MatrAIx Persona Survey responses. All are mapped into the same schema. Each populated attribute includes a natural-language description, so the result reads as a profile rather than a list of categorical values. To protect privacy, human-grounded records are de-identified by removing direct identifiers such as names and contact details while retaining only the ex- tracted attributes and descriptions. Together, these complementary paths combine principles from synthetic-population modeling (Borysov et al., 2019; Chapuis et al., 2022) and grounded user profiling (Wang et al., 2025b). To support research use, we apply contradiction checks, deduplication, and calibration toward selected real-world demographic distributions.",
+        "score": 0.5424437446973226,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf"
+    ]
+  }
+}

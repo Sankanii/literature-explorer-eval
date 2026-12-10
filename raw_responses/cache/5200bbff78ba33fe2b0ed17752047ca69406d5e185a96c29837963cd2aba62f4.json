@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the AgenticData system, what are the two specific types of agents that comprise the collaborative multi-agent planning framework?"
+      }
+    ]
+  },
+  "variant": "repeat-1",
+  "meta": {
+    "status": 200,
+    "latency_s": 1.908,
+    "timestamp": "2026-12-09T15:52:07.559024+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-a6e3b59b-13f5-4451-8ed2-6d60964f1075",
+    "object": "chat.completion",
+    "created": 1796831530,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The two specific types of agents that comprise the collaborative multi-agent planning framework in the AgenticData system are the data profiling agent and the data planning agent."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1536,
+      "completion_tokens": 33,
+      "total_tokens": 1569
+    },
+    "contexts": [
+      {
+        "text": "AgenticData begins with a collaborative multi-agent planning framework that transforms an NL query into a semantic plan composed of a data profiling agent and a data planning agent. The data profiling agent is designed to thoroughly understand the data and data relation- ships, extract catalogs from diverse datasets, and proactively learn domain knowledge from the datasets. The planning agent is respon- sible for generating the semantic plan. Given the tendency of LLMs to produce errors, especially in complex plans, we design seman- tic and grammar validation techniques as well as smart memory management to provide essential feedback for plan correction. Contribution. In summary, we make the following contributions. (1) We propose AgenticData, an in-context learning-based agen- tic data system featuring multi-agent collaboration that can au- tonomously analyze multi-source heterogeneous data using NL queries (Section 2).",
+        "score": 0.6381973767637217,
+        "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+        "page": 1
+      },
+      {
+        "text": "Validators and memory provide the critic feedback for the plan C(P), and our method iteratively updates the plan P?+1 = ???minP (C(P? )). The optimizer aims to reduce the execution cost and query latency of the plan, and transforms P into a more efficient plan. The executor then runs the optimized plan and generates the final result. 2.2 System Architecture To achieve autonomous data analytics capabilities, AgenticData is powered by multiple collaborative data agents. These agents are responsible for profiling the underlying data, selecting relevant data, generating a high-quality semantic logical plan, optimizing it into an effective semantic physical plan, and executing the plan efficiently. The data profiling agent constructs data profiles for struc- tured and unstructured data, which are used to identify relevant data for orchestrating a plan. The data planning agent generates a high-quality plan, which includes a memory agent to store both short-term information (such as error feedback) and long-term information (such as planning knowledge), along with a plan val- idator that provides feedback to ensure the plan?s correctness. The plan optimization agent optimizes the logical plan to reduce LLM costs. The plan execution agent efficiently executes the plan. Data Profiling Agent (Section 3). It analyzes both unstructured and structured data from various perspectives and generates a data profile for them.",
+        "score": 0.6071296667086685,
+        "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+        "page": 2
+      },
+      {
+        "text": "However, general AI agents are not specifically de- signed for collaborative multi-agent systems in data analytics tasks, which results in lower-quality outcomes in these scenarios. The challenges in developing an agentic data analytics system include: Challenge 1:How canwe efficiently discover query-specific datasets from vast data repositories in production environments? For exam- ple, bank production systems contain thousands of diverse datasets, but many lack detailed metadata and schema documentation. Challenge 2: How can we develop logically correct and valid se- mantic plans for an NL query? With dozens of primitive relational and semantic operators, the number of possible plans expands to trillions of variations, making the task of finding the correct solu- tion akin to searching for a needle in a haystack. Challenge 3: How can we detect plan errors and provide effective feedback to enhance plan accuracy? Since LLMs may introduce hal- lucinations, effectively detecting plan errors and efficiently storing and reusing these errors to provide feedback for improving plan accuracy is challenging.   To address these challenges, we propose AgenticData, a multi- agent data analytics system on heterogeneous data. AgenticData begins with a collaborative multi-agent planning framework that transforms an NL query into a semantic plan composed of a data profiling agent and a data planning agent. The data profiling agent is designed to thoroughly understand the data and data relation- ships, extract catalogs from diverse datasets, and proactively learn domain knowledge from the datasets.",
+        "score": 0.6031487576417213,
+        "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+        "page": 1
+      },
+      {
+        "text": "Data Profiling Agent (Section 3). It analyzes both unstructured and structured data from various perspectives and generates a data profile for them. The data profile is encoded as a graph, where each node represents a data profile (including metadata, summary, embedding) for either an unstructured document or a structured table, and each edge indicates the relationships between two nodes (including data linkage and metadata relationships).   Semantic Planner   Validator   Semantic Optimizer   Semantic Executor   Customized MCP Server   Data Profiling Agent   Edge Profiling Semantic RepresentationNode Profiling   Query Planning Agent Task   Decomposition Data Selection Single-step Planning   Memory Management Grammar   Semantic   Semantic Cost Estimation Semantic Query Rewrite Semantic Plan Selection   Relational Operators Semantic Operators   Join Intersect Selection Union   Diff   Semantic Extract   Database Server PG MySQL   File Server CSV JSONOracle TXT   Web Server Google Baidu   Multi-step Planning   Projection   Semantic Scan Semantic Filter Semantic Join   Semantic Group Semantic Classify Agg   Group   Sort   Transition Feedback   Error Feedback   Cross-Task Feedback   Bing   Data Missing   Figure 1: Architecture of Our AgenticData System.   Query Planning Agent (Section 4). Unlike existing NL2Data systems that generate a logical plan in a single step using sufficient prompts [33, 41], AgenticData employs multiple specialized agents for planning, with each agent acting as an expert in specific sub- tasks.",
+        "score": 0.6008198720306318,
+        "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+        "page": 2
+      },
+      {
+        "text": "Unlike existing NL2Data systems that generate a logical plan in a single step using sufficient prompts [33, 41], AgenticData employs multiple specialized agents for planning, with each agent acting as an expert in specific sub- tasks. This approach enhances performance by allowing each expert agent to focus on solving a particular aspect of the problem. The data planning agent selects relevant datasets based on the semantic requirements of the task and domain knowledge, reasoning the plan step-by-step. If there are errors, the plan validator provides feedback to enhance its correctness. Plan Validator Agent (Section 5). Relying solely on LLMs to comprehend lengthy contexts can lead to flawed plans containing unexpected grammatical and logical errors, as the attention mecha- nism might miss key information. To identify these errors before executing the plan, we propose a plan validator agent that checks both the grammar and semantic correctness of the generated plan. If any errors are detected, the plan validator agent stores detailed error messages in memory, which are then used to inform and guide subsequent plan generation. Feedback-Aware Memory Management Agent (Section 6). To optimize memory utilization, we introduce a sophisticated mech- anism designed to manage both short-term errors and long-term knowledge while coordinating its use as feedback for multiple agents. AgenticData relies on memory for data collection and pro- vides feedback for learning through analogy and error correction.",
+        "score": 0.5882563771804905,
+        "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf"
+    ]
+  }
+}

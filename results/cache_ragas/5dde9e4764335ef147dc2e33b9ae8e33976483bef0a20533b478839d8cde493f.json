@@ -1,0 +1,14 @@
+{
+  "id": "SHF-038",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the evaluation of linear reconstruction for positive decimals, which specific model is noted as the only one to maintain high correlations against increasing decimal precision when measuring PCA correlation?",
+    "response": "voyage-3-large is noted as the only model to maintain high correlations against increasing decimal precision when measuring PCA correlation for positive decimals."
+  },
+  "score": 0.9816114079183147,
+  "tries": [
+    0.9816114079183147
+  ]
+}

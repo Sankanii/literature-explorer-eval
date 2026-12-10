@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many tasks are included in the curated subset of WebVoyager used for the experiments?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.266,
+    "timestamp": "2026-12-09T13:51:56.336644+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-60b8c4a3-6bfe-46fa-8443-3386860eea46",
+    "object": "chat.completion",
+    "created": 1796824317,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The curated subset of WebVoyager used for the experiments includes 590 tasks."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1679,
+      "completion_tokens": 19,
+      "total_tokens": 1698
+    },
+    "contexts": [
+      {
+        "text": "Multi-step reasoning: Tasks require sequential actions with con- ditional branching based on intermediate observations, assessing the agent’s ability to plan and adapt over long horizons. Real-world environments: Benchmarks rely on realistic environments, such as actual websites (WebVoyager, WebArena), production desktop applications (OSWorld), and authentic mobile apps (AndroidWorld) rather than simulators, exposing agents to dynamic content, varied layouts, and real-world edge cases. High-precision visual grounding: Success depends on accurate localization of UI elements within pixel-dense screenshots, where small coordinate errors cause action failures, demanding tight inte- gration of vision and language reasoning. Diverse interaction modalities: The benchmark suite spans mouse/keyboard control (desktop), touch gestures (mobile), and hybrid web interactions, ensuring that our orchestration framework generalizes across fundamentally different action spaces and environment dynamics.   WebVoyager consists of 643 tasks spanning 15 popular websites in its original formulation, including e-commerce, travel, and information platforms (e.g., Amazon, Booking.com, ArXiv). These tasks require complex agent interactions such as visually grounded information retrieval, comparison, and multi-step form completion. However, the dynamic nature of live websites introduces instability that can render tasks obsolete. To ensure experimental comparability, we adopted the curated 590-task subset established by Magnitude [59]. Details on access restriction mitigations are available in Appendix A.1.",
+        "score": 0.6277105047049995,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 8
+      },
+      {
+        "text": "Accessed: 2025-10-16. 2025. url: https://github.com/web-arena-x/webarena.   16         https://doi.org/10.48550/arXiv.2411.04549        http://arxiv.org/abs/2411.04549        https://doi.org/10.48550/arXiv.2508.16153        http://arxiv.org/abs/2508.16153        https://arxiv.org/abs/2303.11366        https://arxiv.org/abs/2410.08164        https://github.com/sagekit/webvoyager?tab=readme-ov-file        https://github.com/babelcloud/android_world_benchmark        https://github.com/babelcloud/android_world_benchmark        https://cdn.openai.com/cua/CUA_eval_extra_information.pdf        https://cdn.openai.com/cua/CUA_eval_extra_information.pdf        https://github.com/web-arena-x/webarenaA Appendix   A.1 WebVoyager Evaluation   • Description: 590 tasks across 15 websites: Amazon, Apple, Google Flights, Booking.com, ArXiv, GitHub, Hugging Face, Coursera, BBC News, Cambridge Dictionary, Allrecipes, Google Maps, Bing Search, ESPN and Wolfram Alpha.   • Task types: Information retrieval, comparison and navigation.",
+        "score": 0.5993798211772594,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 16
+      },
+      {
+        "text": "Synthetic tasks provide controlled coverage for recurring study designs, including purchase intent, price sensitivity, retention, support resolution, and recommendation. Our current release contains 1,010 unique task speci- fications: 621 Survey, 371 AI Chatbot, 12 Web, and 6 App tasks (Table 3). Appendix F describes the inventory and distinguishes available, implemented, executed, and reported tasks.   5.2 Application Task Specification   Each task specifies four elements. It names the evaluation target, such as an AI model, agent, chatbot, website, or native application. It also defines the persona cohort, the user-facing scenario and objective, and the response, behavior, outcome, or final state that counts as evidence. Keeping these fields in the task contract makes tasks portable without placing product credentials or scoring rules in the persona instructions. For example, a price-sensitivity task can present the same price increase to shoppers with different economic motivations and record their purchase intent and rationale. The stored cohort query and seed support repetition with the same sample or comparison with a different population while holding the product and scenario fixed.   Each task also specifies the evidence to retain and how it will be evaluated. Survey tasks produce structured answers and rationales. AI Chatbot tasks record the conversation and post-run feedback. Web tasks preserve the pages viewed, actions taken, considered options, and final submission.",
+        "score": 0.5252665387325,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 9
+      },
+      {
+        "text": "Our goal was to evaluate our approach on real-world web- tasks, as opposed to the simulator based tasks in WebArena.   Since WebVoyager does not have any training data, we used the text-only WebVoyager model with GPT-4o to collect 1500 synthetic trajectories (Section 4.1) and used QWQ- 32B to annotate the plans (Section 4.2), CoT reasoning (Sec- tion 3.4) and to generate 10k synthetic plans (Section 4.3).",
+        "score": 0.5231708993371903,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 9
+      },
+      {
+        "text": "Each Skill folder uses the standard layout: a required SKILL.md plus optional scripts, references, and assets.   Composition. The current task inventory contains 87 tasks across 8 domains (Figure 4), stratified by estimated human-specialist completion time without AI assistance: 6 Core (<60 min), 53 Extended (1–4 h), 28 Extreme (>4 h). Per-domain counts range from N = 5 to N = 16.   18%   16%   16%16%   10%   9%   8% 6%   7%   61%   32%   87 tasks   SKILLSBENCH   Domain (outer ring) Software Engineering 16 Industrial & Physical Systems 14 Natural Science 14 Office & White Collar 14 Finance & Economics 9 Mathematics & OR 8 Cybersecurity 7 Media & Content Production 5   Difficulty (inner ring) Core <60 min 6 Extended 1–4 h 53 Extreme >4 h 28   Figure 4: SKILLSBENCH spans 8 domains (87 tasks total), weighted toward production workflows rather than classroom problem sets. The inner ring shows the difficulty stratification; domain definitions and the per-task mapping appear in Table 19.   44 Experiment   Models, harnesses, and conditions.",
+        "score": 0.49660761896451316,
+        "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf"
+    ]
+  }
+}

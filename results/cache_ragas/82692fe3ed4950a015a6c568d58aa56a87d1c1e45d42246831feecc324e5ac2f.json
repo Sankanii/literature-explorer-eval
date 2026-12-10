@@ -1,0 +1,14 @@
+{
+  "id": "SHF-006",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How many tasks are included in the curated subset of WebVoyager used for the experiments?",
+    "response": "The curated subset of WebVoyager used for the experiments includes 590 tasks."
+  },
+  "score": 0.99999978898289,
+  "tries": [
+    0.99999978898289
+  ]
+}

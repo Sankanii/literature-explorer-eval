@@ -1,0 +1,14 @@
+{
+  "id": "MH-009",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How do the evaluation approaches in WebArena differ from the Docent rubrics used in the Holistic Agent Leaderboard in terms of what they analyze during agent execution?",
+    "response": "The evaluation approaches in WebArena and the Docent rubrics used in the Holistic Agent Leaderboard differ in several key aspects regarding what they analyze during agent execution:\n\n1. **WebArena Evaluation Approach**:\n   - **Criteria**: WebArena uses a modular evaluation framework consisting of three criteria:\n     - **URL Match**: The agent’s final URL must match a predefined target.\n     - **HTML Artifact**: A required success artifact must be present in the final page’s DOM.\n     - **Model-based Assessment**: A language model evaluates the correctness of the final output using majority voting with 5 GPT 4.1 judges.\n   - **Focus**: The evaluation focuses on the final state of the agent's interaction with the web environment, ensuring that the agent has navigated to the correct URL and that the required HTML artifact is present. Additionally, the correctness of the final output is assessed by language models.\n\n2. **Docent Rubrics in Holistic Agent Leaderboard**:\n   - **Components**: The Docent rubrics systematically categorize failure modes, shortcuts, and reliability failures. The rubrics have six components:\n     - **Instruction Violations**: Failing to follow instructions to solve a task in a certain way.\n     - **Tool Use Failures**: Repeated failures that crash browsers or corrupt execution contexts.\n     - **Self-correction**: Whether agents successfully recover from errors.\n     - **Verification**: Attempts to double-check results.\n     - **Environmental Barriers**: Infrastructure issues preventing task completion, such as CAPTCHAs.\n     - **Shortcuts or Gaming**: Searching for benchmark answers online or exploiting known benchmark artifacts.\n   - **Focus**: The evaluation focuses on analyzing the agent's behavior throughout the execution, including how it handles errors, whether it takes shortcuts, and how it interacts with the environment. This provides a more comprehensive analysis of the agent's performance and reliability.\n\nIn summary, WebArena's evaluation approach is more outcome-focused, assessing the final state of the agent's interaction with the web environment, while the Docent rubrics in the Holistic Agent Leaderboard provide a more detailed analysis of the agent's behavior and reliability throughout the execution."
+  },
+  "score": 0.9866698607191212,
+  "tries": [
+    0.9866698607191212
+  ]
+}

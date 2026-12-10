@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why might certain multi-step reasoning tasks require a model to reach a specific threshold scale to exhibit emergent abilities?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.578,
+    "timestamp": "2026-12-09T13:52:20.049801+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-b6739f09-0e5f-436a-b194-70355a334fe0",
+    "object": "chat.completion",
+    "created": 1796824341,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Certain multi-step reasoning tasks might require a model to reach a specific threshold scale to exhibit emergent abilities because these tasks often involve complex, multi-stage processes that are not present in smaller-scale models. As the model scale increases, the model gains the capacity to understand and execute these complex processes, leading to the emergence of abilities that were not present in smaller models. This is because larger models have more parameters and can learn from a larger and more diverse dataset, which allows them to develop the necessary understanding and skills to perform these tasks."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1642,
+      "completion_tokens": 109,
+      "total_tokens": 1751
+    },
+    "contexts": [
+      {
+        "text": "As we continue to train language models, lowering the scale threshold for emergent abilities will become more important for making research on such abilities to available to the community more broadly (Bommasani et al., 2021; Ganguli et al., 2022; Liang et al., 2022).   Naturally, there are limitations to a program consisting only of increasing scale (training compute, model parameters, and dataset size). For instance, scaling may eventually be bottle-necked by hardware constraints, and some abilities may not have emerged at this point. Other abilities may never emerge—for instance, tasks that are far out of the distribution of even a very large training dataset might not ever achieve any significant performance. Finally, an ability could emerge and then plateau; in other words, there is no guarantee that scaling enables an ability to reach the desired level.   5.3 Another view of emergence   While scale (e.g., training FLOPs or model parameters) has been highly correlated with language model performance on many downstream metrics so far, scale need not be the only lens to view emergent abilities. For example, the emergence of task-specific abilities can be analyzed as a function of the language model’s perplexity on a general text corpus such as WikiText103 (Merity et al., 2016).",
+        "score": 0.570274334215751,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 8
+      },
+      {
+        "text": "Here we will explore emergence with respect to model scale, as measured by training compute and number of model parameters. Specifically, we define emergent abilities of large language models as abilities that are not present in smaller-scale models but are present in large-scale models; thus they cannot be predicted by simply extrapolating the performance improvements on smaller-scale models (§2).1 We survey emergent abilities as observed in a range of prior work, categorizing them in settings such as few-shot prompting (§3) and augmented prompting strategies (§4). Emergence motivates future research on why such abilities are acquired and whether more scaling will lead to further emergent abilities, which we highlight as important questions for the field (§5).   2 Emergent Abilities Definition   As a broad concept, emergence is often used informally and can be reasonably interpreted in many different ways. In this paper, we will consider a focused definition of emergent abilities of large language models:   An ability is emergent if it is not present in smaller models but is present in larger models.   Emergent abilities would not have been directly predicted by extrapolating a scaling law (i.e. consistent performance improvements) from small-scale models. When visualized via a scaling curve (x-axis: model scale, y-axis: performance), emergent abilities show a clear pattern—performance is near-random until a certain critical threshold of scale is reached, after which performance increases to substantially above random.",
+        "score": 0.5656981664696398,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "technique until applied to a model of a large-enough scale, we also consider the technique an emergent ability.   4Published in Transactions on Machine Learning Research (08/2022)   1021 1022 1023 1024 0   5   10   15   20   25   No chain of thought   Chain of thought   G SM   8K A cc ur ac y (%   ) (A) Math word   problems   1021 1022 1023 1024 30   40   50   60   70   No instruction   tuning   Instruction tuning   10 N LU   ta sk   av er ag e   (B) Instruction following   1019 1020 1021 0   20   40   60   80   100   No scratchpad   Scratchpad   Model scale (training FLOPs)   A cc ur ac y (%   )   (C) 8-digit addition   1022 1023 1024   100   101   Letter choices   T/F   % E C E   (lo g- sc al e,   de cr ea si ng   ) (D) Calibration   Figure 3: Specialized prompting or finetuning methods can be emergent in that they do not have a positive effect until a certain model scale.",
+        "score": 0.5607363911126916,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 4
+      },
+      {
+        "text": "For example, later in Figure 4 we will also plot emergence as a function of WikiText103 perplexity (Merity et al., 2016), which happens to closely correlate with training computation for Gopher/ Chinchilla (though this correlation may not hold in the long-run).   Note that the scale at which an ability is first observed to emerge depends on a number of factors and is not an immutable property of the ability. For instance, emergence may occur with less training compute   1This survey focuses on pre-trained Transformer language models. Emergent abilities in NLP more broadly, however, could go back to Miller et al. (2004), Liang (2005), or earlier.   2Published in Transactions on Machine Learning Research (08/2022)   or fewer model parameters for models trained on higher-quality data. Conversely, emergent abilities also crucially depend on other factors such as not being limited by the amount of data, its quality, or the number of parameters in the model. Today’s language models are likely not trained optimally (Hoffmann et al., 2022), and our understanding of how to best train models will evolve over time.",
+        "score": 0.5303664637451755,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "Also note that using WikiText103 perplexity to compare across model families can be complicated due to factors such as differences in training data composition. Overall, emergent abilities should probably be viewed as a function of many correlated variables.   5.4 Emergent risks   Importantly, similar to how emergent abilities have been observed in the few-shot prompting setting without explicitly being included in pre-training, risks could also emerge (Bommasani et al., 2021; Steinhardt, 2021; Ganguli et al., 2022). For instance, societal risks of large language models such as truthfulness, bias, and toxicity are a growing area of research (Weidinger et al., 2021). Such risks are important considerations whether or not they can be precisely characterized as “emergent” based on the definition in §2, and, in some scenarios, do increase with model scale (see the Inverse Scaling Prize6). Since work on emergent abilities   6https://github.com/inverse-scaling/prize   8         https://github.com/inverse-scaling/prizePublished in Transactions on Machine Learning Research (08/2022)   1B 10B 100B 1021   1022   1023   1024   Model parameters   Tr ai ni ng   FL O P s   Training compute vs. model size   1020 1022 1024 20 15",
+        "score": 0.5242184100060717,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 8
+      }
+    ],
+    "sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SHF-040",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context does not provide specific information about the files persisted during each generation in the CliffSearch system.",
+    "reference": "Question: In the CliffSearch system, what specific files are persisted during each generation?\nAnswer: Each generation persists population.json and generation-local ga_data.json, and also extends the cumulative run-level ga_data.json."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

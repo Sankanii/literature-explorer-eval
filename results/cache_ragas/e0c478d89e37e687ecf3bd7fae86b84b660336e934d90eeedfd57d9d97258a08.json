@@ -1,0 +1,16 @@
+{
+  "id": "SHF-006",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The curated subset of WebVoyager used for the experiments includes 590 tasks.",
+    "reference": "Question: How many tasks are included in the curated subset of WebVoyager used for the experiments?\nAnswer: The experiments used a curated subset of 590 tasks for WebVoyager, which was established by Magnitude."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.67,
+    0.67
+  ]
+}

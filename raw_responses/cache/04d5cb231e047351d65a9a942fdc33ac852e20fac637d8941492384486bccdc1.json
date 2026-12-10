@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which paper in the library has the most citations right now?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.104,
+    "timestamp": "2026-12-09T13:52:50.708837+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-72f182ea-3869-468c-bdd5-087f3dd864ce",
+    "object": "chat.completion",
+    "created": 1796824372,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1611,
+      "completion_tokens": 7,
+      "total_tokens": 1618
+    },
+    "contexts": [
+      {
+        "text": "Ori Ram, Yoav Levine, Itay Dalmedigos, Dor Muhlgay, Amnon Shashua, Kevin Leyton-Brown, and Yoav Shoham. In-context retrieval-augmented language models. Transactions of the Association for Computational Linguistics, 11:1316–1331, 2023.   Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins, Dipanjan Das, Slav Petrov, Gaurav Singh Tomar, Iulia Turc, and David Reitter. Measuring attribution in natural language generation models. Computational Linguistics, 49(4):777–840, 2023.   David Rau, Hervé Déjean, Nadezhda Chirkova, Thibault Formal, Shuai Wang, Vassilina Nikoulina, and Stéphane Clinchant. Bergen: A benchmarking library for retrieval-augmented generation. arXiv preprint arXiv:2407.01102, 2024.   Dongyu Ru, Lin Qiu, Xiangkun Hu, Tianhang Zhang, Peng Shi, Shuaichen Chang, Jiayang Cheng, Cunxiang Wang, Shichao Sun, Huanyu Li, et al.",
+        "score": 0.4413457312260409,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 12
+      },
+      {
+        "text": "Und. (search) CS 267 66 Corpus 2025-06-01 LitQA2-FullText-Search Lit. Und. (search) Biology 75 10 Corpus 2024-10-17 ScholarQA-CS2 ∗† Lit. Und. (report) CS 100 100 Corpus 2025-05-01 LitQA2-FullText Lit. Und. (MC) Biology 75 10 Corpus 2024-10-17 ArxivDIGESTables-Clean ∗ Lit. Und. (table) Mixed 100 70 Snippet‡ Paper IDs   SUPER-Expert ∗ Code & Exec. CS 45 50 Code — CORE-Bench-Hard− Code & Exec. Mixed 37 35 Code — DS-1000 Code & Exec. CS 900 100 Code —   DiscoveryBench ∗ Data Analysis Mixed 239 25 Code —   E2E-Bench ∗† End-to-End Disc. CS 40 10 Code — E2E-Bench-Hard ∗† End-to-End Disc. CS 40 10 Code —   mechanism over those papers (useful for detailed literature analysis, e.g., in ArxivDIGESTables- Clean).",
+        "score": 0.43192575287522866,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 6
+      },
+      {
+        "text": "Zihan Guo, Yuanjian Zhou, Chenyi Wang, Linlin You, Minjie Bian, and Weinan Zhang. Betaweb: Towards a blockchain-enabled trustworthy agentic web. arXiv preprint arXiv:2508.13787, 2025.   Florian Häse, Loïc M Roch, and Alán Aspuru-Guzik. Next-generation experimentation with self-driving laboratories. Trends in Chemistry, 1(3):282–291, 2019.   Jessica He, Stephanie Houde, and Justin D Weisz. Which contributions deserve credit? perceptions of attribution in human-ai co-creation. In Proceedings of the 2025 CHI conference on human factors in computing systems, pp. 1–18, 2025.   Alex O Holcombe. Contributorship, not authorship: Use credit to indicate who did what. Publications, 7(3):48, 2019.   Chuxuan Hu, Liyun Zhang, Yeji Lim, Aum Wadhwani, Austin Peters, and Daniel Kang. Repro-bench: Can agentic ai systems assess the reproducibility of social science research? In Findings of the Association for Computational Linguistics: ACL 2025, pp. 23616–23626, 2025.",
+        "score": 0.4291158011003148,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 25
+      },
+      {
+        "text": "Orion Weller, Benjamin Chang, Eugene Yang, Mahsa Yarmohammadi, Sam Barham, Sean MacA- vaney, Arman Cohan, Luca Soldaini, Benjamin Van Durme, and Dawn Lawrie. mfollowir: a multilingual benchmark for instruction following in retrieval. arXiv preprint arXiv:2501.19264, 2025a.   Orion Weller, Kathryn Ricci, Marc Marone, Antoine Chaffin, Dawn Lawrie, and Benjamin Van Durme. Seq vs seq: An open suite of paired encoders and decoders. arXiv preprint arXiv:2507.11412, 2025b.   Orion Weller, Kathryn Ricci, Eugene Yang, Andrew Yates, Dawn Lawrie, and Benjamin Van Durme. Rank1: Test-time compute for reranking in information retrieval. arXiv preprint arXiv:2502.18418, 2025c.   Chenghao Xiao, G Thomas Hudson, and Noura Al Moubayed. Rar-b: Reasoning as retrieval benchmark. arXiv preprint arXiv:2404.06347, 2024.   Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William W Cohen, Ruslan Salakhutdinov, and Christopher D Manning.",
+        "score": 0.42858254451777766,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 14
+      },
+      {
+        "text": "D. PaperQA: Retrieval- Augmented Generative Agent for Scientific Research. ArXiv, abs/2312.07559, 2023.   Lavon, B., Katz, S., and Wolf, L. Execution Guided Line- by-Line Code Generation. In NeurIPS, 2025.   Lehman, J., Gordon, J., Jain, S., Ndousse, K., Yeh, C., and Stanley, K. O. Evolution through large models. In Handbook of Evolutionary Machine Learning. Springer, 2023.   Li, T., Zhang, Y., Yu, P., Saha, S., Khashabi, D., Weston, J. E., Lanchantin, J., and Wang, T. Jointly Reinforcing Diversity and Quality in Language Model Generations. ArXiv, abs/2509.02534, 2025.   Liang, W., Zhang, Y., Cao, H., Wang, B., Ding, D., Yang, X., Vodrahalli, K., He, S., Smith, D. S., Yin, Y., Mc- Farland, D. A., and Zou, J. Can large language models provide useful feedback on research papers? a large-scale empirical analysis. NEJM AI, 2024.",
+        "score": 0.426865131335731,
+        "source": "088 - Towards Execution-Grounded Automated AI Research.pdf",
+        "page": 11
+      }
+    ],
+    "sources": [
+      "029 - Sufficient Context.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "088 - Towards Execution-Grounded Automated AI Research.pdf"
+    ]
+  }
+}

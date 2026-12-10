@@ -1,0 +1,16 @@
+{
+  "id": "SHF-020",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The two specific capabilities assigned to the human developer (H) in the formalization of the triadic relationship in Vibe Coding are:\n\n1. **Requirement Cognition Capability (Hreq)**: This capability translates domain requirements (D) into instructions (I).\n2. **Quality Discrimination Capability (Heval)**: This capability judges outputs (O) with accept/reject decisions and provides feedback (F).",
+    "reference": "Question: In the formalization of the triadic relationship in Vibe Coding, what are the two specific capabilities assigned to the human developer (H)?\nAnswer: The human developer is equipped with requirement cognition capability (Hreq), which translates domain requirements into instructions, and quality discrimination capability (Heval), which judges outputs with accept/reject decisions and feedback."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

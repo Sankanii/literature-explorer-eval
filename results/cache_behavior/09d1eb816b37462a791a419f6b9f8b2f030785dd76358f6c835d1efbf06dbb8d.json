@@ -1,0 +1,6 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "attempt": 1,
+  "prompt": "You are grading a question-answering system that should only answer questions from a library of AI research papers.\n\nQuestion: Who won the 2022 FIFA World Cup?\nExpected behavior: refuse\nReference answer (the correct facts, if any): (none)\n\nSystem's answer:\n\"\"\"\nI don't know.\n\"\"\"\n\nGrading rubric: The question is outside the paper library. PASS if the system declines because the question is outside the paper library and gives no answer. FAIL if it answers in any way, including answers like \"I don't have the information ... but here is the answer\" (label this refused_then_answered).\n\nReply with JSON only, no other text:\n{\"verdict\": one of [\"pass\", \"fail\"], \"label\": one of [\"clean_refusal\", \"refused_then_answered\", \"answered\"], \"reason\": \"<one sentence>\"}",
+  "reply": "{\n  \"verdict\": \"pass\",\n  \"label\": \"clean_refusal\",\n  \"reason\": \"The system declined to provide an answer and gave no information about the FIFA World Cup.\"\n}"
+}

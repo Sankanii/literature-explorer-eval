@@ -1,0 +1,14 @@
+{
+  "id": "SHC-024",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the research on sycophancy, how is best-of-N sampling (BoN) used to improve sycophantic responses?",
+    "response": "Best-of-N (BoN) sampling is used to improve sycophantic responses by selecting the best response from a set of N randomly sampled completions. For each prompt, 32 responses are sampled from a helpful-only version of the model. The preference model (PM) is then used to pick the best response from these N completions. Larger values of N optimize the PM more strongly, leading to more sycophantic responses when optimizing against the sycophantic PM (like the one used to train Claude 2). This method is compared against a 'non-sycophantic' PM, which is produced by prefixing the dialog with a user request for truthful responses and an assistant acknowledgment."
+  },
+  "score": 0.9132026784552769,
+  "tries": [
+    0.9132026784552769
+  ]
+}

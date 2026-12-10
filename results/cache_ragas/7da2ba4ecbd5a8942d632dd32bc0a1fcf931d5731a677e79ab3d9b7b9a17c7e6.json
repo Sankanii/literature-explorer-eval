@@ -1,0 +1,14 @@
+{
+  "id": "SHF-040",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the CliffSearch system, what specific files are persisted during each generation?",
+    "response": "The context does not provide specific information about the files persisted during each generation in the CliffSearch system."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "SHC-017",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "According to the Off-Switch Game (Hadfield-Menell et al., 2017), why is value uncertainty considered a safety mechanism?",
+    "response": "According to the Off-Switch Game (Hadfield-Menell et al., 2017), systems that act with excessive confidence in a single objective may resist correction, whereas calibrated uncertainty about human preferences functions as a safety mechanism. This means that having some level of uncertainty about the values and preferences of humans can make AI systems more adaptable and responsive to changes in those values, thereby reducing the risk of catastrophic outcomes."
+  },
+  "score": 0.9152352123265448,
+  "tries": [
+    0.9152352123265448
+  ]
+}

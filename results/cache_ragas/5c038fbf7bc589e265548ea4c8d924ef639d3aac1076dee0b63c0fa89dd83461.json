@@ -1,0 +1,16 @@
+{
+  "id": "SHC-012",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The ACI-Benchmark (ACI-bench) dataset was used as a baseline for generating synthetic Arabic medical dialogues because it is the largest publicly available dataset for model-assisted clinical note generation, with 207 dialogue-note pairs. It was created and validated by domain experts, ensuring high-quality and accurate clinical notes. Using this dataset as a baseline allowed the researchers to compare their models' outputs against a well-established dataset, ensuring high-quality Arabic dialogues evaluated for medical accuracy, communication effectiveness, and adherence to clinical documentation standards.",
+    "reference": "Question: Why was the ACI-Benchmark (ACI-bench) dataset used as a baseline for generating synthetic Arabic medical dialogues?\nAnswer: The ACI-bench dataset was used as an English baseline to allow for a comparison of the models' outputs against a well-established dataset. This ensures that the generated Arabic dialogues can be evaluated for medical accuracy, communication effectiveness, and adherence to clinical documentation standards."
+  },
+  "score": 0.57,
+  "tries": [
+    0.4,
+    0.57,
+    0.67
+  ]
+}

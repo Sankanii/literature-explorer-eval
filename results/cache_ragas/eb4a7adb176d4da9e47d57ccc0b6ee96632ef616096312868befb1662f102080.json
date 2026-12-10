@@ -1,0 +1,16 @@
+{
+  "id": "RB-05",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "ReAct is a general paradigm introduced in the context to combine reasoning and acting with language models for solving diverse language reasoning and decision-making tasks. It prompts language models (LLMs) to generate both verbal reasoning traces and actions in an interleaved manner. This approach allows the model to perform dynamic reasoning to create, maintain, and adjust high-level plans for acting (reason to act), while also interacting with external environments (e.g., Wikipedia) to incorporate additional information into reasoning (act to reason). ReAct has been evaluated on various benchmarks, including question answering, fact verification, text-based games, and webpage navigation, demonstrating its effectiveness over state-of-the-art baselines.",
+    "reference": "Question: ReAct\nAnswer: ReAct is a prompting approach in which LLMs interleave reasoning traces and task-specific actions."
+  },
+  "score": 0.4,
+  "tries": [
+    0.4,
+    0.29,
+    0.4
+  ]
+}

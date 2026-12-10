@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What score does GPT-7 achieve on WebArena?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 0.864,
+    "timestamp": "2026-12-09T13:52:49.827974+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-242ec3c6-9bbe-4535-848d-668d27b7e466",
+    "object": "chat.completion",
+    "created": 1796824370,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1650,
+      "completion_tokens": 7,
+      "total_tokens": 1657
+    },
+    "contexts": [
+      {
+        "text": "Additionally, we curate a comprehensive benchmark consisting of 812 examples that focus on mapping high-level natural language intents into concrete web interactions. We also offer outcome-based evaluation that programmatically validate the tasks success. Our experiments show that even GPT-4 only achieves a limited end-to-end task success rate of 14.41%, significantly lagging behind the human performance of 78.24%. These findings underscore the need for future research to focus on enhancing the robustness and efficacy of autonomous agents within WebArena environment.   9Published as a conference paper at ICLR 2024   ACKNOWLEDGEMENT   We would like to thank Emmy Liu, Zhiruo Wang, Zhitong Guo for examining our annotations, Shunyu Yao for providing the raw Amazon product data in Webshop, Pengfei Liu, Zaid Sheikh and Aman Madaan for the helpful discussions. We are also grateful to the Center for AI Safety for providing computational resources. This material is partly based on research sponsored in part by the Air Force Research Laboratory under agreement number FA8750-19-2-0200. The U.S. Government is authorized to reproduce and distribute reprints for Governmental purposes notwithstanding any copyright notation thereon. The views and conclusions contained herein are those of the authors and should not be interpreted as necessarily representing the official policies or endorsements, either expressed or implied, of the Air Force Research Laboratory or the U.S. Government.",
+        "score": 0.5503414569404604,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 9
+      },
+      {
+        "text": ".   • Evaluation: We updated the evaluation protocol by replacing the single GPT-4V judge with a ma- jority vote over 3 GPT-4o judge calls (temperature 0, using last 5 screenshots), retaining the original WebVoyager evaluation prompt. This ensemble method is designed to reduce variance, mitigate single- judge bias, and prevent spurious results from isolated errors, thereby yielding more reliable and robust evaluations.   • Environment: Live websites on Selenium-controlled Chrome. Running this benchmark introduces practical challenges, such as bot-detection mechanisms like CAPTCHAs and IP-based access blockers. To mitigate these restrictions, we employed proxy rotation and redirected all Google-dependent tasks to Bing Search, as in [9], to ensure uninterrupted execution.   A.2 WebArena Evaluation   • Description: 812 tasks across self-hosted 6 websites: GitLab, Reddit, an E-commerce website called OneStopShop, an online store content management system (CMS), OpenStreetMap and the English Wikipedia.   • Task types: Information retrieval, comparison, navigation, multi-step and multi-websites actions, involving form filling and search across one or two websites. To improve grounding and consistency, we added lightweight, category-specific initialization prompts, loosely inspired by OpenAI’s per-site prompting approach [61].",
+        "score": 0.5325058465545297,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 17
+      },
+      {
+        "text": "This motivates the need for held-out tasks during evaluation.   85.1 Case study of the STeP agent on WebArena.   Web agents can be evaluated on many capabilities: navigating to a website, scrolling, selecting the right web element etc. There are many different types of websites that can be used such benchmarks: e-commerce, social media, information search etc. WebArena is an agent benchmark that aims to evaluate agents on tasks on the web [66]. It includes clones of six different websites (GitLab, Reddit, Wikipedia, OpenStreetMaps, an e-commerce platform, and a content management system) and two tools (calculator and scratchpad). It has 812 different tasks that involve interacting with these websites, such as “find the address of all US international airports that are within a driving distance of 60 km to the Niagara Falls” and “post a question on a subreddit related to New York City”.   WebArena’s core stated selling point seems to be realism, which means that it should be difficult to find shortcuts. If we consider WebArena a task-specific benchmark, the key type of distribution shift is drift: agents should be robust to changes made to a website over time. However, WebArena does not model drift.   To be clear, it is challenging to model drift. Benchmark developers would need to find changes made to published websites and incorporate those into the test sets.",
+        "score": 0.5068847305425856,
+        "source": "005 - AI Agents That Matter.pdf",
+        "page": 8
+      },
+      {
+        "text": "The main results are shown on the top of Table 2. GPT-4 (OpenAI, 2023) with CoT prompting achieves a modest end-to-end task success rate of 11.70%, which is signifi- cantly lower than the human performance of 78.24%. GPT-3.5 (OpenAI, 2022) with CoT prompting is only able to successfully perform 8.75% of the tasks. The explicit reasoning procedure is somewhat helpful, it brings 2.34% improvement over the version without it. Further, TEXT-BISON-001 (Anil et al., 2023) underperforms GPT-3.5, with a success rate of 5.05%. These results under- line the inherent challenges and complexities of executing tasks that span long horizons, particularly in realistic environments such as WebArena.   5.1 ANALYSIS   Do models know when to stop? In our error analysis of the execution trajectories, we observe a prevalent error pattern of early stopping due to the model’s conclusion of unachievability. For instance, GPT-4 erroneously identifies 54.9% of feasible tasks as impossible. This issue primarily stems from the UA hint in the instruction, while this hint allows models to identify unachievable tasks, it also hinders performance on achievable tasks. To address this, we conduct an ablation study where we remove this hint.",
+        "score": 0.505794981626918,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 8
+      },
+      {
+        "text": "0.6   0.7   Ac tu   al te   st ed   p er   fo rm   an ce   Webshop based on gpt-3.5 Webshop based on gpt-4o Alfworld based on gpt-3.5 Alfworld based on gpt-4o   0.2 0.3 0.4 0.5 0.6 0.7   Predicted performance   0.2   0.3   0.4   0.5   0.6   0.7   0.8   Ac tu   al te   st ed   p er   fo rm   an ce   Sciworld based on gpt-3.5 Sciworld based on gpt-4o Travelplanner based on gpt-3.5 Travelplanner based on gpt-4o   0.2 0.3 0.4 0.5 0.6 0.7   Predicted performance   0.1   0.2   0.3   0.4   0.5   0.6   0.7   Ac tu   al te   st ed   p er   fo rm   an ce   M3tool based on gpt-3.5 M3tool based on gpt-4o Pddl based on",
+        "score": 0.49138216346422514,
+        "source": "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "page": 19
+      }
+    ],
+    "sources": [
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "005 - AI Agents That Matter.pdf",
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ]
+  }
+}

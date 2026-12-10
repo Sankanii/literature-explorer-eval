@@ -1,0 +1,14 @@
+{
+  "id": "RB-06",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What is WOLF, and what is the core module in DSPy for working with signatures?",
+    "response": "The context does not provide information about WOLF. However, the core module in DSPy for working with signatures is the Predict module."
+  },
+  "score": 0.9556195969240425,
+  "tries": [
+    0.9556195969240425
+  ]
+}

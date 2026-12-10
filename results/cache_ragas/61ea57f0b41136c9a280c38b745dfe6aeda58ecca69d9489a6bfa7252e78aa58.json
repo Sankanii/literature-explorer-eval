@@ -1,0 +1,16 @@
+{
+  "id": "SHC-007",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "Dittrich et al. proposed common evaluation criteria for qualitative research quality due to inconsistent review standards. They highlighted the need for detailed procedures in qualitative data analysis to improve the understanding and interpretation of results.",
+    "reference": "Question: What reason did Dittrich et al. provide for proposing common evaluation criteria for qualitative research quality?\nAnswer: Dittrich et al. proposed common evaluation criteria because they were motivated by inconsistent review standards. They proposed eight criteria that emphasize the importance of clarity in the contribution of qualitative studies."
+  },
+  "score": 0.5,
+  "tries": [
+    0.5,
+    0.5,
+    0.4
+  ]
+}

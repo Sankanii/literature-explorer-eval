@@ -1,0 +1,16 @@
+{
+  "id": "SHC-040",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context does not provide specific details on how nodes that fail to meet the 'winner' criteria are routed for further processing. It only mentions that winners are defined by passing both reviewer gates (correct and original) and having a score above the median of the generation.",
+    "reference": "Question: In the CliffSearch framework, how are nodes that fail to meet the 'winner' criteria routed for further processing?\nAnswer: Nodes that are not winners are routed to mutation: correct but non-original nodes undergo exploration mutation, while incorrect or weak-score nodes undergo correction mutation."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

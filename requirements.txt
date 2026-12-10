@@ -1,0 +1,7 @@
+ragas
+openai
+python-dotenv
+pandas
+requests
+pypdf
+openpyxl

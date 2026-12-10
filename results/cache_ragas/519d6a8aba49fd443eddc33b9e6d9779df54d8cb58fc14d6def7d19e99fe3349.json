@@ -1,0 +1,16 @@
+{
+  "id": "MH-011",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The concept of scientific discovery as a reward-searching process in the study of LLMs in the scientific method can be related to the mathematical formulation of plan exploration in AgenticData through the idea of optimization and exploration in a search space. In both contexts, the process involves navigating a complex space to find valuable outcomes. In scientific discovery, this involves proposing hypotheses and verifying them through experiments, which can be seen as searching for \"rewards\" in an abstract knowledge space. Similarly, in AgenticData, the plan exploration process is formulated as a reward optimization problem, where the state represents a logical plan explored by the query planning, and the action represents a transitioned subsequent plan. The policy and reward functions guide the exploration to find valid and efficient plans. Both scenarios require iterative processes and validation to ensure the reliability and efficiency of the outcomes.",
+    "reference": "Question: How does the concept of scientific discovery as a reward-searching process in the study of LLMs in the scientific method relate to the mathematical formulation of plan exploration in AgenticData?\nAnswer: In scientific discovery, the process is described as a reward-searching process where hypotheses are proposed and verified. Similarly, AgenticData formulates plan exploration as a reward optimization problem where the objective is to maximize the total reward by identifying an optimal state transition policy."
+  },
+  "score": 0.75,
+  "tries": [
+    0.67,
+    0.75,
+    0.8
+  ]
+}

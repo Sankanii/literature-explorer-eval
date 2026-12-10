@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.439,
+    "timestamp": "2026-12-09T15:56:15.218584+00:00"
+  },
+  "response": {
+    "query": "Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation",
+    "contexts": [
+      {
+        "text": "Are LLM Agents Behaviorally Coherent? A Latent Profiling Approach for Social Simulation   James Mooney1∗, Josef Woldense2∗, Zheng Robert Jia1, Shirley Anugrah Hayati1, My Ha Nguyen3, Vipul Raheja4, Dongyeop Kang1   1Department of Computer Science and Engineering, University of Minnesota 2Department of African American & African Studies, University of Minnesota   3Department of Sociology, University of Chicago, 4Grammarly {moone174,jwoldens,dongyeop}@umn.edu   Website Code   Abstract   LLM agents are increasingly proposed as sub- stitutes for human participants in social re- search, usually on the strength of survey re- sponses that match those of the humans they represent. We argue that such output-level alignment is not enough. Drawing on the be- havioral sciences, we propose Latent Profil- ing, a framework for testing behavioral coher- ence: whether an agent’s conversational behav- ior follows, as human behavioral models pre- dict, from its own latent profile elicited by short surveys. As a case study, we test six hypothe- ses about preference, openness and agreement across nine open models. Agents reproduce surface-level trends but systematically fail in- depth tests: they are not behaviorally coher- ent, even when their individual responses look human.",
+        "score": 0.8209657578450839,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 1
+      },
+      {
+        "text": "expected   low A   observed high   ✗ incoherent   the latent profile defines what behavior should look like   Figure 2: Overview of Latent Profiling, our framework for testing behavioral coherence, shown with an illustrative example from our case study. (1) Controls set each agent’s persona, the topic, and a stance instruction. (2) A short survey elicits each agent’s latent profile , its preference P and openness O, which together with a human behavioral model define what its behaviour should look like. (3) Agents converse, and their external behaviour is scored as per-turn agreement A. (4) Coherence tests check observed A against the profile-based expectation. Each component can be swapped out for other settings.   cause their behavior across a study hangs together: what they say in a survey predicts, through well- established behavioral models, how they act in a later interaction. We therefore ask a different ques- tion: is an agent’s behavior consistent with its own revealed internal state? This is a question behav- ioral science asks of people, and we argue it should be asked of LLM agents too, as part of a behavioral science of LLMs. We call this property behavioral coherence; throughout the paper, coherence names the property and an inconsistency is an observed violation of it.",
+        "score": 0.7069063549903009,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 2
+      },
+      {
+        "text": "Agents reproduce surface-level trends but systematically fail in- depth tests: they are not behaviorally coher- ent, even when their individual responses look human. Latent Profiling thus offers a theory- grounded instrument for a behavioral science of LLMs.   1 Introduction   LLMs have demonstrated remarkable progress in recent years, prompting researchers and practition- ers alike to ask not whether these systems can pass the Turing test (Jones and Bergen, 2025), but whether they can convincingly adopt full-fledged human personas (Hu and Collier, 2024; Park et al., 2023). Early findings suggest they can. For exam- ple, Park et al. (2024) find that when agents are constructed using rich qualitative interview data, they exhibit attitudes and behaviors that closely mirror those of their human counterparts. Such results have inspired what we term the substitution thesis: if agents can emulate humans, they may serve as substitutes for real participants in human- centered research. As substitutes, agents can be examined for individual traits or can be deployed   *Equal contribution.   C P O A   prompt +2/−2 low turns agree   control latent profile conversation   predicts disagree   ✗   Figure 1: Detecting behavioral inconsistency through latent profiles. Each event looks plausible on its own: a control prompt (C), a conversation, and an agree- ment outcome (A).",
+        "score": 0.6535874504098805,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 1
+      },
+      {
+        "text": "Across settings, agents show a persistent inability to handle more complex or fine- grained modeling. These patterns were observed across model families and sizes, indicating they are not artifacts of a single architecture but reflect broader limitations of current LLMs (at least for the scales we considered here). The implications are significant for using LLMs in social simulation and behavioral modeling. Although these systems can produce human-like responses in isolated cases, they fail to sustain trait-driven coherence across contexts, raising doubts about their reliability as stand-ins for real human participants.   Beyond this case study, we see Latent Profiling as a step toward a behavioral science of LLMs: studying artificial agents with the theories and de- signs that social and behavioral scientists use to study people. The framework was built in close collaboration with such scientists, and its modular design lets them bring their own constructs, interac- tion formats and behavioral models, turning LLM simulations into objects of empirical study rather than taking them at face value.   Limitations   While our current instantiation focuses on a sin- gle structured interaction setting, the framework is inherently extensible and can be adapted to a broader range of behavioral sequences and order- ing schemes which remain as future work. Through   8a focused case study, we use this setup to examine the extent to which such behaviors remain stable or exhibit unreliability under controlled variations, but we do not exhaustively explore a wider set of schemes in this work.",
+        "score": 0.6169275125572752,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 8
+      },
+      {
+        "text": "La- tent Profiling is deliberately simple, yet it already exposes concrete weaknesses of LLM agents as be- havioral subjects, which makes it a practical start- ing point for a behavioral science of LLMs. To support social and behavioral scientists in applying it to their own constructs and populations, we will publicly release our code, prompts, data and the full Latent Profiling pipeline.   2 Related Work   LLMs as human substitutes. LLMs show context- sensitive reasoning (Wei et al., 2022; Kojima et al., 2022) and are increasingly used not only as tools but as experimental subjects (Mou et al., 2024; Park et al., 2023). In multi-agent simulations they exhibit socially emergent behaviors (Wang et al., 2025b) and have been used to model confor- mity and information cocoons (Anthis et al., 2025), war (Hua et al., 2024), market competition (Zhao et al., 2024), and group deliberation (Yang et al., 2024); their survey responses can also align closely with human data (Anthis et al., 2025).",
+        "score": 0.6025859032128115,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

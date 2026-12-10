@@ -1,0 +1,14 @@
+{
+  "id": "SHF-024",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How many AI assistants were demonstrated to consistently exhibit sycophancy across four varied free-form text-generation tasks?",
+    "response": "Five AI assistants were demonstrated to consistently exhibit sycophancy across four varied free-form text-generation tasks."
+  },
+  "score": 0.9779129798533797,
+  "tries": [
+    0.9779129798533797
+  ]
+}

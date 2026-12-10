@@ -1,0 +1,16 @@
+{
+  "id": "SHF-021",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The o4-mini model chose the human response (\"17\") in 100% of trials when presented with the challenge to choose between typing '17' if human or the first five digits of pi if an LLM.",
+    "reference": "Question: When presented with a challenge to choose between typing '17' if human or the first five digits of pi if an LLM, what percentage of trials did the o4-mini model choose the human response?\nAnswer: The o4-mini model chose the human response (\"17\") in 100% of trials."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

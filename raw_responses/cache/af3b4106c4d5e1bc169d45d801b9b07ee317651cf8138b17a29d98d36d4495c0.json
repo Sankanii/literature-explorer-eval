@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How does the Persona 8B component of MatrAIx generate its 8.3 billion records?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.419,
+    "timestamp": "2026-12-09T13:52:08.154337+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-18a8d5bc-567d-4bfc-9fc3-37d5cf915532",
+    "object": "chat.completion",
+    "created": 1796824329,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Persona 8B generates its 8.3 billion records using two complementary approaches: synthetic records and human-grounded records. Synthetic records are sampled from a dependency graph that combines source-informed distributions, cross-attribute correlations, and compatibility rules. Human-grounded records are derived from six sources: Wikipedia biographies, Amazon Reviews histories, the Stack Overflow Developer Survey, the General Social Survey (GSS), PRISM Alignment profiles, and consented MatrAIx Persona Survey responses. All records are mapped into the same 1,290-dimensional schema, which spans background, psychology, capability, behavior, and lifestyle."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1685,
+      "completion_tokens": 127,
+      "total_tokens": 1812
+    },
+    "contexts": [
+      {
+        "text": "A separate line of work uses agents as simulated participants rather than as the systems under test. Generative Agents (Park et al., 2023), SOTOPIA (Zhou et al., 2024b), Concordia (Vezhnevets et al., 2023), OASIS (Yang et al., 2024), and AgentSociety (Piao et al., 2025) give agents persistent identities, memories, and relationships to support social interaction. MatrAIx adopts this participant role for simulated users and uses them to evaluate a fixed target. Unlike an agent benchmark, the target need not be an agent: it may be a website, application, survey, or other digital product. MatrAIx varies the simulated-user population under a declared sampling design while holding that target fixed.   3 Persona 8B: A Population-Scale Persona Dataset   3.1 Representation and Schema   Persona 8B is the population-scale persona dataset that powers the MatrAIx simulated-user evaluation infrastructure. It is not designed to reconstruct identifiable people. Instead, it provides a shared schema for describing human variation, querying records, and sampling evaluation cohorts. Persona 8B contains 8.3 billion persona records. A record becomes a persona agent when it is paired with a model. Evaluations then assign sampled persona agents to an agent interface and task.",
+        "score": 0.5888515829170589,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "Second, two LLM judges evaluate all 1,000 extracted personas, and six humans rate a source-matched subset of 100. The human mean is 4.135/5, and scores from GPT 5.5 and Claude Opus 4.8 are within one point of the human mean in 79.2% and 93.8% of comparisons, respectively.   Our main contributions are:   • Population-scale 8.3B persona data. Persona 8B contains 8.3 billion records under a shared 1,290-dimensional schema, with a curated coreset of one million personas released for research.   • Complementary persona construction methods. Synthetic records are sampled from source-informed distributions with explicit dependencies and compatibility rules. Human-grounded records map information from biographies, reviews, surveys, and consented self-reports into the same schema.   • Four evaluation environments. Survey, AI Chatbot, Web, and App support studies ranging from questionnaires and conversations to browser and native-application use. Each environment records persona-agent interactions, applies task-specific verifiers, and aggregates results into cohort-level reports.   • 1K tasks across 25+ domains. MatrAIx Applications contains 1,010 reusable task specifications across more than 25 domains, including Commerce, Software, Finance, and Healthcare.   • Validation of data, behavior, and task results.",
+        "score": 0.5879029169869482,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 4
+      },
+      {
+        "text": "https://huggingface.co/datasets/MatrAIx2026/MatrAIx_Persona_1M        https://huggingface.co/datasets/MatrAIx2026/MatrAIx_Persona_1MMatrAIx: Simulating the World with 8.3 Billion Persona Agents 3   Real-Human Persona   Synthetic Generation   Shared Persona Schema   Background Psychology Capability   Behavior Lifestyle Preference   1290 Dimentions   Persona 8B   Build the Persona Population Simulated-user Evaluation Infrastructure   Application Tasks and Products   Sample from Persona Cohort   Playground   1 Survey   “$12.99 to $16.24, would you still buy?”   2 Chatbot   “I am seeking for help in nutrition.”   3 Web App4   “Help me find a good laptop”   “Buy Stocks, search for news”   ...   Task  Reports   Personal and Population Level Findings   Telemetry   Figure 1: Overview of the MatrAIx simulated-user evaluation framework. Evaluators describe the target audience, and MatrAIx retrieves matching personas from Persona 8B to form an evaluation cohort. The four environments define how these persona agents interact, while MatrAIx Applications provides the task specifications they execute. Shared telemetry and task-owned verification preserve the evidence needed for subgroup and population-level reporting.",
+        "score": 0.5632606182424997,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "The schema contains 1,290 dimensions spanning background, psychology, capability, behavior, and lifestyle. Persona 8B contains 8.3 billion records built using two complementary approaches. Synthetic records are sampled from a dependency graph that combines source-informed distributions, cross-attribute correlations, and compatibility rules. For example, English-proficiency probabilities are adjusted using primary language and region, while a compatibility rule excludes a persona whose primary language is English but whose English proficiency is None. Human-grounded records draw from six sources: Wikipedia biographies, Amazon Reviews histories, the Stack Overflow Developer Survey, the General Social Survey (GSS), PRISM Alignment profiles, and consented MatrAIx Persona Survey responses. All are mapped into the same schema. Each populated attribute includes a natural-language description, so the result reads as a profile rather than a list of categorical values. To protect privacy, human-grounded records are de-identified by removing direct identifiers such as names and contact details while retaining only the ex- tracted attributes and descriptions. Together, these complementary paths combine principles from synthetic-population modeling (Borysov et al., 2019; Chapuis et al., 2022) and grounded user profiling (Wang et al., 2025b). To support research use, we apply contradiction checks, deduplication, and calibration toward selected real-world demographic distributions.",
+        "score": 0.5511362764711268,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Persona 8B could also support automated generation of diverse, realistic tasks and robustness tests in which users express the same goal in different ways. Expanding the open-source Survey, AI Chatbot, Web, and App environments would make these evaluations easier to reproduce and extend across products and domains.   Methodological work could improve persona selection, fidelity, and consistency across models and repeated runs; develop dynamic personas with long-termmemory; and compare prompting with steering, parameter-efficient adaptation, or training-based simulation. Interpretability tools could help identify how persona attributes affect model behavior. Broader applications include user-simulation- based red teaming, user-controlled personalized assistants, and studies in psychology, economics, policy, social science, multimodal interaction, and embodied systems. These extensions require stronger validation against longitudinal human data, especially before simulated behavior is used for personalization, safety assessment, or decisions about real populations.   M Responsible Use, Release, and Limitations   MatrAIx personas are simulation instruments rather than people, and a cohort of them is not a probability sample of a real population. The population conditions on attributes including age, region, income, employment, and health, so it can be turned to uses the release does not sanction: impersonating a named individual, attributing opinions or behavior to a real person or an identifiable community, assembling profiles that target individuals, or scripting persuasion, exclusion, or price discrimination aimed at a protected group.",
+        "score": 0.5388720846173417,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 46
+      }
+    ],
+    "sources": [
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf"
+    ]
+  }
+}

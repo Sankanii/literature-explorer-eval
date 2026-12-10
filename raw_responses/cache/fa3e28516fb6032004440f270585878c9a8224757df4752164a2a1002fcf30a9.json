@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why does the concept of 'LLM-hard tasks' make explicitly articulating requirements more crucial?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.298,
+    "timestamp": "2026-12-09T13:52:27.054187+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-acf21930-0a63-4ecb-a719-b8534a309975",
+    "object": "chat.completion",
+    "created": 1796824348,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The concept of 'LLM-hard tasks' makes explicitly articulating requirements more crucial because these tasks require significant customization where users must intentionally deviate LLMs from their default behaviors, making autofulfillment impossible. For such tasks, LLMs cannot meet expectations relying solely on their parametric knowledge without explicit clarification of the requirements. Therefore, explicitly articulating requirements becomes more crucial for LLM-hard tasks to ensure the LLMs can be properly customized to achieve the desired outcomes."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1559,
+      "completion_tokens": 95,
+      "total_tokens": 1654
+    },
+    "contexts": [
+      {
+        "text": "These tasks require significant customization where users must intentionally deviate LLMs from their default behaviors [23, 54, 61], making autofulfillment impossible (e.g., how many rounds of questions should be asked in Figure 2). At the time of writing, tasks that involve multi-step processes, decision-making, or context knowledge are likely more LLM-hard and thus benefit more from explicit requirements. However, this is a dynamic concept that evolves as LLMs improve.   ACM Transactions on Computer-Human Interaction, Vol. 32, No. 4, Article 41. Publication date: August 2025.41:8 Q. Ma et al.   Nowadays, LLMs arewidely used by end-user to create reusable prompt programs, and these prompt programs are often LLM-hard, as users frequently seek customization with various requirements, anticipating diverse inputs and expected outputs. From content creators crafting prompts for creative graphics, educators tailoring LLMs as tutors, to office workers automating workflows with GPT, people across various fields are all building natural language prompt programs.8 We argue that all these potential prompt programmers would benefit from articulating better requirements.9  The Challenge of ROPE and the Call for Requirement-Focused Training. Ideally, we hope LLM users would naturally refine requirements in prompts based on unsatisfactory model outputs. In reality, this is challenging.",
+        "score": 0.5707946926881553,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 7
+      },
+      {
+        "text": "In crafting executable prompt programs, users should focus on iterating and refining requirement-related components, leaving other aspects automated. We find recent advancements in prompt optimizers (Section 2.2) particularly promising. With a consistent set of user requirements, we hope future optimizers could function like program synthesizers, searching through possible “implementations”—in terms of phrasing, examples, and structure—to generate prompts that best align with each LLM’s preferences.   The Applicability of ROPE: LLM-Hard Tasks and Prompt Programmers. In theory, any task can have countless requirements; for instance, implicit needs like “reply in the same language” are almost always assumed in LLM applications. However, not all requirements need to be explicitly stated. For standard tasks well-represented in LLM training data, e.g., “correct the grammar in this email,” LLMs can meet expectations relying on their parametric knowledge without explicit clarification (e.g., on what grammatical rules exist).   We argue that explicitly articulating requirements becomes more crucial for what we refer to as LLM-hard tasks. These tasks require significant customization where users must intentionally deviate LLMs from their default behaviors [23, 54, 61], making autofulfillment impossible (e.g., how many rounds of questions should be asked in Figure 2).",
+        "score": 0.5562145039460652,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 7
+      },
+      {
+        "text": "LLMs should explicitly communicate their understandings of user intent, such as translating ambiguous natural language requirements into more formal specifications [33, 34], asking clarifying questions [10, 30, 53], or extracting and refining generated criteria [26, 68, 77]. This is not a perfect solution, as models’ translations may still reflect their biases and models may miss to ask about LLM-hard requirements. Nonetheless, to correctly implement requirements in LLM outputs when what is LLM-hard keeps evolving, humans need to learn when and how to specify requirements with more granularity, and models need to keep communicating what requirements might be LLM-hard or LLM-conflict.   8 Conclusion In this work, we advocate for focusing PE effort on human-centered tasks, ensuring users include all necessary requirements in their prompt to achieve goals. We introduce the ROPE paradigm, and design training materials where prompting novices practice requirement articulation on complex prompting tasks. We also develop aligned assessment metrics capturing both the intrinsic quality of user prompts in terms of requirement quality, as well as the extrinsic quality of prompt effectiveness in achieving intended outcomes. By providing targeted feedback on requirements, our ROPE system helps users produce higher-quality requirements and prompts more effectively than traditional PE training. As we look to the future, it is clear that the demand for LLM-based applications will only grow.",
+        "score": 0.5438180527570948,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 22
+      },
+      {
+        "text": "Each task consists of two key components: (1) a set of interaction examples from which users can deduce requirements; and (2) a set of gold requirements that precisely reflect the app’s behavior. Ideally, an expert skilled in requirement-driven PE should be able to express all the gold requirements within their prompts, guiding the LLM to generate an app that produces all the interaction examples.   This setup requires users to derive requirements from provided examples, which represents a realistic form of communication from a client to a developer. It captures actual challenges of requirement articulation, especially for LLM-hard tasks in the real world (as described in Section 3): Users as LLM app developers often have access to some text inputs or visual examples like a demo or a Figma mockup, often need to refine their requirements by analyzing available outputs, but do not always know how to connect model outputs with abstract requirements. We discuss potential future work of open-ended tasks in Section 7.1.    Task Selection and Customization. To cover broad types of realistic prompt programs users may write, we incorporate both GPTs applications directly powered by natural languages, as well as natural-language-to-code applications.",
+        "score": 0.5412756661440995,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 9
+      },
+      {
+        "text": "This ability to adjust specificity in requirements can be influenced by domain expertise, for example, expert developers can iterate prompts with more accurate details to successfully generate code while students often struggle [46]. Future studies should offer adaptive support for adjusting require- ment granularity based on task complexity and user expertise, such as via interactive dialog and automated diagnosis.   We believe that improving humans’ requirement specification skills will remain important de- spite rapid model advancements, since it is grounded in a fundamental challenge in human–LLM interaction: LLMs need access to user intent, but specific intent may not be available until users articulate it. As mentioned before, requirements might be ambiguous or entirely missing. The former might be mitigated by more capable models (or prompting support tools) that are better at, e.g., making personalized guesses on user needs, asking clarification questions, or providing requirement-specific feedback [45, 80]. However, these can only be complementary to humans’ own requirement elicitation—a model that always asks for clarification on vague instructions can quickly become tedious and overwhelming to interact with. More importantly, missing requirements will remain a challenge, especially in LLM-hard tasks. When humans actually need to deviate the model’s behavior but forget to articulate it, models may already have a strong default behavior that prevents them from noticing anything missing.",
+        "score": 0.524377045777086,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 21
+      }
+    ],
+    "sources": [
+      "018 - What Should We Engineer in Prompts.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "018 - What Should We Engineer in Prompts.pdf"
+    ]
+  }
+}

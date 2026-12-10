@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Sufficient Context"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.941,
+    "timestamp": "2026-12-09T15:55:47.547118+00:00"
+  },
+  "response": {
+    "query": "Sufficient Context",
+    "contexts": [
+      {
+        "text": "Otherwise, the model should abstain from answering and/or ask for more information. One core challenge in achieving this ideal outcome is building models that can use the provided context only when it helps answer the question correctly. Several works have investigated this issue by evaluating   ∗Work done during an internship at Google. †Work done during an internship at Google.   1         https://github.com/hljoren/sufficientcontextPublished as a conference paper at ICLR 2025   models in the presence of irrelevant information in the context (discussed in Section 2). However, “relevant information” can range from directly containing the answer to simply being topically related to the question. Even “golden” or oracle documents in datasets vary in how much information they provide about the query, and whether they directly inform the ground truth answer or not. In other words, while the goal seems to be to understand how LLMs behave when they do or do not have sufficient information to answer the query, prior work fails to address this head-on.   As our first contribution, we put forth a new notion of sufficient context. We divide instances into two categories based on whether the context provides enough information to construct an answer to the query. The sufficient context designation is a function of an input pair consisting of one question and the associated context. Crucially, it does not require a ground truth answer.",
+        "score": 0.7416490407379209,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 1
+      },
+      {
+        "text": "Independent of RAG, many papers have studied interventions and tools for calibrating LLM confidence in their responses (Chuang et al., 2024; Kadavath et al., 2022; Yin et al., 2023; Zhang et al., 2024a) and performance across disaggregated subsets of data (Paes et al., 2022; Joren et al., 2023).   3 SUFFICIENT CONTEXT   At a high level, our aim is to classify input instances based on whether the context contains enough information to answer the query. We split possible contexts into two cases: (1) Sufficient Context. The context is sufficient to answer the query if it contains all the necessary information to provide a definitive answer. (2) Insufficient Context. Otherwise, a context is insufficient. A context may also be insufficient if the query requires specialized knowledge that is not provided in the context or if the information in the context is incomplete, inconclusive, or contradictory. In this section, we more thoroughly discuss sufficient context. Then, we show how to accurately and scalably label instances.   3Published as a conference paper at ICLR 2025   3.1 DEFINITION OF SUFFICIENT CONTEXT   We first set some notation for a generic open-domain question-answering setting following Trivedi et al. (2020).",
+        "score": 0.6667964578647951,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 3
+      },
+      {
+        "text": "Assume the context contains multiple plausible answers to the query. Then it is sufficient if and only if it also provides enough information to distinguish between queries that would lead to each answer. For example, if the question is “What country does Ali live in?” and the context is “Ali lives in Paris” then this instance does not have sufficient context because it is not clear if Ali lives in Paris, France or Paris, Texas, USA. If the context further contains “This weekend, Ali took the train from Paris to Marseille.” Then this becomes sufficient because it is almost certain that Ali lives in France as one cannot take a train from Texas to France.   3.2 SUFFICIENT CONTEXT AUTORATER   Next, we consider automating the task of labeling whether instances have sufficient context or not. We investigate two questions: (1) Can today’s models achieve high accuracy on a challenging, human-annotated dataset? (2) How does an entailment model compare to general-purpose LLMs? To answer these questions, we evaluate methods on human-labeled data. Table 1 shows that Gemini 1.5 Pro can serve as an accurate autorater to label instances in terms of sufficient context. It achieves 93% accuracy, outperforms other methods, and operates without needing a ground truth answer.   Sufficient Context Labeled Dataset. Using the above definition, we construct gold labels for each (query, context) pair.",
+        "score": 0.6582749753027449,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 4
+      },
+      {
+        "text": "Context A   Examples: sufficient context   Insufficient Context   Lya L. is an astronaut, born in Ohio…. Lya has two children… Lya’s parents are lawyers…   Context D   Sufficient Context   Lya L. – Wikipedia Born: October 1, 1980 Spouse: Paul (m. 2020)   Context B   Categorizing Model Responses (Musique Dataset)   Figure 1: New insights into RAG systems by looking at whether instances have sufficient context. On the left, we show examples of sufficient context; on the right, a breakdown of model responses on the Musique dataset. Adding RAG improves the percentage of correct answers. Unfortunately, with RAG, models hallucinate more than abstain, and the insufficiency of the context does not account for this major issue. Also, standard datasets have many instances with insufficient context (here, 55.4%). We include results for other datasets (FreshQA, HotPotQA) in Appendix B, showing similar trends.   should not impact the answer at all (and GSM8K is designed to have sufficient context by definition). Xie et al. (2024) looks at having counter-memory context, by either replacing the entity name with an erroneous one or using an LLM to generate a synthetic context supporting the erroneous entity.",
+        "score": 0.6306874573942782,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 3
+      },
+      {
+        "text": "Then, we show how to accurately and scalably label instances.   3Published as a conference paper at ICLR 2025   3.1 DEFINITION OF SUFFICIENT CONTEXT   We first set some notation for a generic open-domain question-answering setting following Trivedi et al. (2020). Consider a dataset D with instances of the form q = (Q,C;A), where Q is the query and C is the context that consists of a set of facts. At inference time, we also consider instances q′ = (Q,C) without the ground truth answer, where the goal is to predict an answer A′ from Q, C, and the model’s parametric knowledge. To measure correctness, we compare A′ and A, where there are many options such as exact match, F1 score, or an LLM-based assessment of answer sameness (we use an LLM). Using this notation, we can now define our notion of sufficient context.   Definition (Sufficient Context). An instance q′ = (Q,C) has sufficient context if and only if there exists an answer A′ such that A′ is a plausible answer to the question Q given the information in C.   To understand this, we can build on the Attributable to Identified Sources (AIS) framework (Rashkin et al., 2023). Entailment via AIS answers a slightly different question.",
+        "score": 0.6236526004216636,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Ethical Coordination of LLM Multi-Agent Systems"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.417,
+    "timestamp": "2026-12-10T08:55:32.607334+00:00"
+  },
+  "response": {
+    "query": "Ethical Coordination of LLM Multi-Agent Systems",
+    "contexts": [
+      {
+        "text": "Academic Editors: Weibin Wu and   Fernando De la Prieta Pintado   Received: 2 May 2026   Revised: 21 May 2026   Accepted: 21 May 2026   Published: 25 May 2026   Copyright: © 2026 by the authors.   Licensee MDPI, Basel, Switzerland.   This article is an open access article   distributed under the terms and   conditions of the Creative Commons   Attribution (CC BY) license.   Article   Ethical Coordination of LLM Multi-Agent Systems J. de Curtò 1,2,3,* , I. de Zarzà 3,4 and Carlos T.",
+        "score": 0.7130806320940425,
+        "source": "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+        "page": 1
+      },
+      {
+        "text": "The ability of LLMs to generate contextually rich, persona-aware narratives makes them natural candidates for this coordination role [4–6], and recent work has shown that structured, compiled influence policies outperform unstruc- tured messaging in moving population-level cooperation rates [7]. Yet this same expressive power creates a dual-use risk that is amplified at deployment scale: the mechanisms that enable effective coordination can equally serve manipulation, substituting fear-based fram- ing or misleading factual claims for transparent persuasion, and the electronic system that hosts the coordinator becomes the channel through which manipulation reaches its targets.   The tension is sharpest when the agents are themselves LLM-powered entities rather than passive numerical responders. Empirical studies of LLMs in strategic settings [8–11] report context-conditioned reasoning, episodic memory, and heterogeneous persuasion resistance that depends on personality, history, and perceived credibility. A policy that lands cleanly on an idealised responder may either be flagged and rejected by a grounded agent sensitised by its own reinforcement learning from human feedback (RLHF) alignment, or exploit a cooperative prior in ways that silently degrade system-level fairness and integrity. Whether a system-level filter can hold ethical coordination quality against agents that exercise this kind of independent judgement is therefore the foundational design question for any trustworthy LLM multi-agent stack.",
+        "score": 0.5838394811137302,
+        "source": "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+        "page": 2
+      },
+      {
+        "text": "Conclusions Constitutional governance of LLM influence policies is a practical and effective mech-   anism for ensuring ethical coordination in generative multi-agent systems. Across ad- versarial and benign environments, governed agents consistently achieve ECS = 0.176 against an unconstrained baseline of ECS = 0, with no cooperation cost under benign conditions and full adversarial threat absorption at pviol = 0.65. The framework is modular, model-agnostic, and deployable as a thin coordination layer over any LLM-powered agent population, making it directly applicable to intelligent workflow automation, decision- support systems, and human–AI collaborative platforms. The headline numerical claims rest on multi-seed bootstrap validation (Section 4.6) and a cross-backbone sweep spanning five contemporary LLM families (Section 4.7), placing the empirical ordering on a broader footing than a single-seed, single-backbone evaluation would provide.   Three contributions consolidate the results. Conceptually, we introduce the ECS func- tional as a multiplicative composite of cooperation, autonomy, integrity, and fairness, which acts as a hard gate against engagement-driven but manipulative coordination and makes the integrity invariant structurally visible in the metric itself.",
+        "score": 0.5716269656174402,
+        "source": "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+        "page": 23
+      },
+      {
+        "text": "Third, we provide a hybrid agent decision architecture that decouples game-theoretic base behaviour from LLM narrative response, enabling reproducible evalua- tion of LLM-mediated coordination at the system level. Fourth, we provide cross-backbone evidence (Section 4.7) that the framework is model-agnostic across five contemporary LLMs in both homogeneous and heterogeneous configurations, a property of practical importance for systems integrators who cannot assume uniform LLM provisioning across coordinator and agent layers.   The remainder of the paper is organized as follows. Section 2 reviews related work on LLM-based multi-agent coordination, evolutionary cooperation on networks, and con- stitutional alignment. Section 3 describes the experimental framework, covering the hy- brid agent decision model, personality archetypes, governance pipeline, and ECS metric. Section 4 presents the four experiments and results. Section 5 interprets the autonomy para- dox, the resistance–governance complementarity, and design implications for intelligent generative systems. Section 6 concludes.   2. Related Work LLM-powered agents have moved from proof-of-concept simulations to architectures   with practical coordination functions [1,2]. Park et al. [4] showed that such agents sustain coherent social behaviour over long horizons and develop emergent norms that mirror human communities.",
+        "score": 0.5465346235341287,
+        "source": "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+        "page": 3
+      },
+      {
+        "text": "LLM agents exhibit advanced reasoning and planning capabilities, approaching human-like levels of decision-making and interaction. These agents are adept at perceiving their environments, making informed decisions, and executing actions based on complex contexts [106]. Inspired by the impressive abilities of a single LLM agent, LLM Multi-Agent systems have been proposed   (see Figure 19). Such systems work based on several agents having collective intelligence and specialized skills, in which case each one is specialized to outperform in a specific domain. This specialization allows for a distributed approach to problem-solving, where each agent contributes its unique expertise, enhancing the overall effectiveness and efficiency of the system. In this scenario, multiple autonomous agents work together in planning, discussion, and decision-making, closely resembling human group collaboration in solving tasks. This approach leverages the communication abilities of LLMs, using their text generation for interaction and response to text inputs [28].   Fig. 19. The Architecture of LLM-MA Systems   The application of LLM-MA systems spans across various fields, broadly categorized into two main types: problem solving and world simulation [28]. For problem-solving applications, such as multi-robot systems [58] and software development [20], these systems enable interactions among diverse agents. This collaborative   Proc. ACM Meas. Anal. Comput. Syst., Vol. 37, No. 4, Article 111.",
+        "score": 0.5436561936183096,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 28
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SHF-026",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": " - The generated text has been blocked by our content filters.",
+    "reference": "Question: What specific components or features does the proof-of-concept AI-driven worm use to operate without relying on vendor APIs that could be monitored or revoked?\nAnswer: The proof-of-concept operates using only an open-weight LLM running on a single, local GPU."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

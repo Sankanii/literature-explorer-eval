@@ -1,0 +1,16 @@
+{
+  "id": "SHC-011",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "When the required action does not already exist in the personal API library in the LARP framework, the system completes the corresponding prompt with the entire action space and interior content to generate the structured code using a fine-tuned LLM. Upon the successful execution and verification of the generated code blocks, they are stored as a new interface in the personal API library in the form of (Task, API) for future use. If verification fails, the reflection unit is activated to generate new code blocks.",
+    "reference": "Question: In the LARP framework, how does the system handle a task goal when the required action does not already exist in the personal API library?\nAnswer: The system completes a prompt using the entire action space and interior content to generate structured code via a fine-tuned LLM. Once the code is successfully executed and verified, it is stored in the personal API library as a new (Task, API) pair for future use."
+  },
+  "score": 0.8,
+  "tries": [
+    0.8,
+    0.8,
+    0.8
+  ]
+}

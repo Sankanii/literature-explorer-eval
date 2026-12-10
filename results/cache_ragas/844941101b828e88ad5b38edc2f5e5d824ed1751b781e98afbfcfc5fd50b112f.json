@@ -1,0 +1,16 @@
+{
+  "id": "SHF-013",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The three pillars that compose the music AI agent architecture described in the text are:\n\n1. **Content-based Retrieval-Augmented Generation (RAG)**: This involves indexing and parsing musical components, which aligns with Music Information Retrieval (MIR) techniques.\n\n2. **Generative Models**: These form the core of the pipeline, enabling the creation of new musical content based on the indexed and parsed components.\n\n3. **Agent-based Orchestration**: This layer manages user interaction, resource retrieval, and tool execution within an iterative, human-in-the-loop process, ensuring that attribution and compensation are embedded directly into the creative workflow.",
+    "reference": "Question: What are the three pillars that compose the music AI agent architecture described in the text?\nAnswer: The architecture is composed of three pillars: a BlockDB of artist-contributed media, an interactive Music AI Agent with a versatile toolset, and a real-time Attribution Layer."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

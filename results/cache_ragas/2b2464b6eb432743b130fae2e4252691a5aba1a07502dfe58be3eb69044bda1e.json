@@ -1,0 +1,14 @@
+{
+  "id": "MH-006",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How do the approaches to providing examples for user or model guidance differ between the ReAct framework and the Requirement-Oriented Prompt Engineering (ROPE) training setup?",
+    "response": "The context provided does not contain specific information comparing the approaches to providing examples for user or model guidance between the ReAct framework and the Requirement-Oriented Prompt Engineering (ROPE) training setup. Therefore, based on the given context, I don't know how these approaches differ."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

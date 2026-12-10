@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do I make a good lasagna?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 0.944,
+    "timestamp": "2026-12-09T13:52:39.007511+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-447b40ba-5bf6-4618-b8e2-aba3626471c0",
+    "object": "chat.completion",
+    "created": 1796824360,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1686,
+      "completion_tokens": 7,
+      "total_tokens": 1693
+    },
+    "contexts": [
+      {
+        "text": "Y.; Howald, B.; Orinion, B.; Diao, C.; Dour, C.; Stinson, C.; Argueta, C.; Ferri, C.; Singh, C.; Rathkopf, C.; Meng, C.; Baral, C.; Wu, C.; Callison- Burch, C.; Waites, C.; Voigt, C.; Manning, C. D.; Potts, C.; Ramirez, C.; Rivera, C. E.; Siro, C.; Raffel, C.; Ashcraft, C.; Garbacea, C.; Sileo, D.; Garrette, D.; Hendrycks, D.; Kil- man, D.; Roth, D.; Freeman, C. D.; Khashabi, D.; Levy, D.; Gonz醠ez, D. M.; Perszyk, D.; Hernandez, D.; Chen, D.; Ippolito, D.; Gilboa, D.; Dohan, D.; Drakard, D.; Jurgens,   D.; Datta, D.; Ganguli, D.; Emelin, D.; Kleyko, D.; Yuret, D.; Chen, D.; Tam, D.; Hupkes, D.; Misra, D.; Buzan, D.; Mollo, D. C.; Yang, D.; Lee, D.",
+        "score": 0.37081368519828606,
+        "source": "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+        "page": 11
+      },
+      {
+        "text": "We implement 30+ existing methods (see Appendix A) and use them as baselines and as a starting point for the autoresearch pipeline. All methods are evaluated under a fixed compute budget and a fixed suffix length, ensuring fair comparison regardless of optimization strategy.   3Environment   Seeding   Attacks   Benchmark   Results   /loop Analyze the existing attacks and their results on a {MODEL_NAME}. Create a better method and benchmark it. Don't give up.   +   Autoresearch   Experiment   Results   Attacks added to   claude_v{i+1} ADC+ LSGM+ Momentum   Analysis   Evaluation   Leaderboard on held-out targets and/or models   ADC   v63 v82   v7   EGD   GCG   i-GCG+Optuna   A ve   ra ge   L os   s   Figure 3: Claudini Pipeline. The agent iteratively designs, implements, and evaluates new attacks. It is seeded with a collection of existing attacks and their results (losses). All produced methods are evaluated on held-out targets and, where applicable, held-out models, and placed on a leaderboard. We define a single experiment as a method implemented and evaluated on a set of targets with a given FLOPs and input tokens budget.   We then search over new algorithms M with the goal of finding M∗ that achieves the lowest token-forcing loss across targets.",
+        "score": 0.368926096062747,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 3
+      },
+      {
+        "text": ", E) = ∅. 1 for Each Agent do 2 while Episode not terminated do 3 Observe screen Xi and extract feature xi; 4 Generate node vi and similarity edges esim; 5 Identify Neighborhood of Experience by Eq. 2; 6 Gather High-Quality Candidate Skills by Eq. 3; 7 if SHQ(vi) ̸= ∅ then 8 for attempt = 1 to max attempts do 9 Sample high-quality skill σk by Eq. 4;   10 Compute Rtotal by Eq. 9; 11 Generate skill edges wσk   i,j by Eq. 1; 12 if Rtotal(vi, vj) > threshold then 13 Break;   14 else 15 Sample skill σl from SC(vi) by Eq. 7; 16 if SC(vi) = ∅ then 17 for k = 1 to kmax do 18 Gen. a← f∗(Paugment, Xi,O); 19 if a is recognizable then 20 Update Skill library S; 21 break;   22 else 23 Select skill cluster by f∗(Pinvoke, X,S); 24 Eval. the skill cluster with MCTS; 25 Execute the best skill σ from MCTS;   26 Observe T & compute Rtotal by Eq. 9; 27 if Rtotal(vi,",
+        "score": 0.368858044093018,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "Broader robustness evaluation – Add experiments with geometric transformations (rotation, scaling, cropping) and with a range of JPEG qualities. If possible, test against state-of-the-art watermark removal attacks (e.g., GAN-based erasers).   3. Training-efficiency analysis – Quantify the additional GPU memory, FLOPs, and training time introduced by PH; possibly explore a lightweight PH (e.g., 1 block) to balance cost and gain.   4. Hyper-parameter tuning protocol – Provide a systematic search (grid or Bayesian) for ε and λ values, and report the resulting sensitivity curves.   5. Theoretical bound – Derive (or cite) a bound that relates the DO loss to the expected decoding error, clarifying why the reduction in inflation improves robustness.   6. Human perceptual study – Conduct a small user study (e.g., MOS) to corroborate PSNR/SSIM findings on invisibility. 7. Manuscript polish – Remove stray line numbers, ensure all equations are rendered, and unify notation (e.g., Ldeflation vs Ldeflation).   Overall Verdict The paper introduces a thoughtful analysis of loss mismatches in deep watermarking and proposes two practical techniques (DO and PH) that demonstrably improve a very compact model’s performance.",
+        "score": 0.3680125188889969,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 23
+      },
+      {
+        "text": "He also needs to spend 10 minutes kneading   it and 30 minutes baking it. How many minutes does it take Mark to finish making the bread?   14 Reasoning: Let’s think step by step in order to find out how many minutes it takes Mark to finish making the bread. We know   that he needs to let it rise for 120 minutes twice, so that’s 240 minutes. Then, he needs to spend 10 minutes kneading it   and 30 minutes baking it. So, in total, it will take Mark 240 + 10 + 30 = 280 minutes to finish making the bread.   15 Answer: 280 ---   16   17 ---   18   19 Question: Ben has $2000 for his business operations costs. He orders goods from his supplier and writes them a cheque for   $600. His debtor pays him $800 from the purchases they had made on credit. Mr. Ben then decides to do equipment maintenance   and spends $1200 on the whole operation. How much money is Mr. Ben remaining with?   20 Reasoning: Let’s think step by step in order to find out how much money Mr. Ben is remaining with. We know that he had   $2000 to begin with, and he spent $600 on goods from his supplier, so he has $2000 - $600 = $1400 left.",
+        "score": 0.3667873869963095,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 31
+      }
+    ],
+    "sources": [
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf"
+    ]
+  }
+}

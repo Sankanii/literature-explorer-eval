@@ -1,0 +1,16 @@
+{
+  "id": "SHF-008",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The three design goals (DG1, DG2, and DG3) proposed for a system that can support unfamiliar decision-making are:\n\n1. **DG1. Provide diverse opinions and perspectives in the domain through experiences.** This goal aims to offer a wide range of information, including broad, relevant, and fresh information with equal focus. It helps participants discover increased firsthand information and diverse perspectives with value judgments.\n\n2. **DG2. Provide options to explore broad and contextually relevant domain information.** This goal emphasizes the need for simultaneous exploration of broad and relevant domain information to expand the depth and width of users' domain knowledge. It also supports users in seamlessly switching between different types of information when needed.\n\n3. **DG3. Allow for direct exchanges of information needs through conversational interactions.** This goal focuses on enabling users to directly communicate their information needs through conversational interactions, facilitating a more interactive and personalized decision-making process.",
+    "reference": "Question: What are the three design goals (DG1, DG2, and DG3) proposed for a system that can support unfamiliar decision-making?\nAnswer: The design goals are: DG1. Provide diverse opinions and perspectives in the domain through experiences; DG2. Provide options to explore broad and contextually relevant domain information; and DG3. Allow for direct exchanges of information needs through conversational interactions."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.5,
+    0.0
+  ]
+}

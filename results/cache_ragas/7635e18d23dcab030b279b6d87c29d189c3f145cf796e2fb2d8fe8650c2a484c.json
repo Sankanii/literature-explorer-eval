@@ -1,0 +1,16 @@
+{
+  "id": "RB-03",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The WOLF benchmark shows that deception detection has a precision of approximately 72% and a recall of approximately 48%. This means that while models are moderately good at detecting deception, they still have a significant number of false positives and missed detections.",
+    "reference": "Question: wolf benchmark deception detection precision recall\nAnswer: Detection precision was about 72% and recall about 48%."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.8,
+    0.67
+  ]
+}

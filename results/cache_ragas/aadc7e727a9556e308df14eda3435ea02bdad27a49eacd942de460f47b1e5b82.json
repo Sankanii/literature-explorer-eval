@@ -1,0 +1,16 @@
+{
+  "id": "SHC-008",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The system can use exploration history as a starting point to surface preference candidates, and have the users confirm or revise them. To reduce the risk of filter bubbles, the system should also surface contrasting opinions alongside emerging preferences. Identified aspects could then function as evidence for the user to evaluate later discovered information and gradually clarify their preferences over the decision-making period.",
+    "reference": "Question: In the ChoiceMates system, how can the system help users build preferences relative to a domain without requiring them to form standards from scratch?\nAnswer: ChoiceMates can use the user's exploration history as a starting point to surface preference candidates, which the users can then confirm or revise. To avoid filter bubbles, the system should also surface contrasting opinions alongside these emerging preferences."
+  },
+  "score": 0.67,
+  "tries": [
+    0.57,
+    0.67,
+    0.8
+  ]
+}

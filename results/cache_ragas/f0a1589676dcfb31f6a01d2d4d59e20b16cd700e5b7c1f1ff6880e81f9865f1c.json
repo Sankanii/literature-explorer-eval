@@ -1,0 +1,16 @@
+{
+  "id": "SHC-023",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "Benchmarks like MMLU or GSM8K are considered poor proxies for measuring agent capabilities because they are designed to be solved in a single iteration, with no tool calls, and do not account for an agent system's ability to reason over multiple steps or access outside information. They measure the abilities of base language models but are not good proxies for agent capabilities.",
+    "reference": "Question: Why are benchmarks like MMLU or GSM8K considered poor proxies for measuring agent capabilities?\nAnswer: They are not good proxies because they involve a single iteration with no tool calls and do not account for an agent system's ability to access outside information or reason over multiple steps."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.67,
+    0.67
+  ]
+}

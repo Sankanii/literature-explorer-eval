@@ -1,0 +1,14 @@
+{
+  "id": "SHC-016",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How is the Any-Medal rate determined for the ScienceFlow evaluation on MLE-bench?",
+    "response": "The Any-Medal rate for the ScienceFlow evaluation on MLE-bench is determined by the percentage of tasks where the agent's submission reaches the Bronze, Silver, or Gold threshold derived from the original Kaggle leaderboard. This metric is reported as the mean ± SEM over three independent runs."
+  },
+  "score": 0.9983448784043364,
+  "tries": [
+    0.9983448784043364
+  ]
+}

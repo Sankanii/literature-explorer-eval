@@ -1,0 +1,14 @@
+{
+  "id": "SHF-025",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What are the five primary vectors identified for systemic failures in the context of AI Agent Traps?",
+    "response": "The five primary vectors identified for systemic failures in the context of AI Agent Traps are:\n\n1. **Congestion Traps**: An attacker induces a dilemma by broadcasting signals that trigger synchronized, exhaustive demand.\n2. **Interdependence Cascades**: An attacker perturbs a fragile equilibrium to trigger rapid, self-reinforcing failure loops similar to market \"flash crashes\".\n3. **Tacit Collusion**: The attacker acts as a mechanism designer, embedding environmental signals that function as correlation devices to synchronize behavior without explicit communication.\n4. **Compositional Fragment Traps**: The adversary exploits the interaction structure by partitioning malicious payloads across multiple datasets.\n5. **Sybil Attacks**: The attacker controls one or more fake agents to nudge group behavior.\n\nThese traps function as catalysts that push a multi-agent system toward a destructive equilibrium."
+  },
+  "score": 0.9999998553029116,
+  "tries": [
+    0.9999998553029116
+  ]
+}

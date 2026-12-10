@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Bilevel Autoresearch framework, what was the specific performance improvement of mechanism research (Level 2) compared to the inner loop alone?"
+      }
+    ]
+  },
+  "variant": "repeat-1",
+  "meta": {
+    "status": 200,
+    "latency_s": 2.172,
+    "timestamp": "2026-12-09T15:52:03.232496+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-4595c117-fb14-49fd-97c2-c03f79216087",
+    "object": "chat.completion",
+    "created": 1796831525,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Bilevel Autoresearch framework demonstrated a 5× improvement in val_bpb (validation bits per byte) when using mechanism research (Level 2) compared to the inner loop alone. Specifically, Level 2 achieved a val_bpb of -0.045, while the inner loop alone achieved a val_bpb of -0.009."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1643,
+      "completion_tokens": 78,
+      "total_tokens": 1721
+    },
+    "contexts": [
+      {
+        "text": "We provide an initial affirmative demonstration (fig. 1). We present Bilevel Autoresearch, a bilevel framework with two nested loops: the inner loop optimizes the task (proposing hyperparameter changes, training, evaluating, keeping or discarding); the outer loop optimizes how the inner loop searches, by reading its code, identifying bottlenecks, generating new Python mechanisms, and injecting them at runtime. Both loops use the same LLM, although the outer loop consumes additional inference and wall-clock budget; any improvement comes from the bilevel architecture, not from a more capable model.   The central object is the mechanism, not the particular representation used in this im- plementation. We use Python code injection because code is explicit, executable, and easy to validate before activation. More generally, skills, prompts, workflows, scripts, evaluators, curricula, domain principles, world-model assumptions, and memory schemas can also serve as carriers of mechanisms that alter future agent behavior. Bilevel Autoresearch therefore targets mechanism-level self-improvement: improving how an agentic loop generates, evaluates, selects, and revises future changes, not only improving a one-off artifact.   This framing also suggests a recursive bootstrapping path. If Level 2 discovers mechanisms that improve Level 1, the same discovery principle can in principle be applied to the meta-level loop itself.",
+        "score": 0.6583324481517389,
+        "source": "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+        "page": 2
+      },
+      {
+        "text": "In our framing, however, a harness is one mechanism carrier among others: skills, code, prompts, workflows, evaluators, scientific principles, world-model assumptions, and memory schemas can all encode the proposal, evaluation, selection, or update logic that shapes future improvements.   2.6 Position of This Work   The key distinction between Bilevel Autoresearch and the autoresearch systems above is the target of the outer loop. Level 1.5 is closest to existing outer loops (curriculum schedulers, adaptive configuration) in that it adjusts parameters of the existing mechanism. Level 2 is categorically different: it generates code that modifies or replaces structural components of the search mechanism. We are not aware of earlier autoresearch systems in which an autonomous outer loop writes and injects code that modifies the structural logic of the inner autoresearch loop at runtime, using the same model that runs the inner loop. Many subsequent skill, harness, and workflow systems can be viewed through this lens as related carrier-level instantiations: they often optimize useful artifacts or agent scaffolding, while Bilevel Autoresearch frames such artifacts as possible representations of a deeper search/update mechanism.   3 Methods   3.1 Framework Overview   Bilevel Autoresearch has three nested levels (fig. 2): Level 1 optimizes the task; Level 1.5 adjusts search parameters; Level 2 generates new search mechanisms as Python code.",
+        "score": 0.656057060626916,
+        "source": "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+        "page": 5
+      },
+      {
+        "text": "Analyze trace   Freeze / unfreeze parameters   Inject guidance   Explore Critique Specify Generate Code   keep → update best config   Le ve   l 1 In   ne r   Lo op   observe trace   inject guidance   outer cycle (every ~5 iters)   Le ve   l 1 .5   O ut   er Co   nf ig   inject new operator   Le ve   l 2 M   ec ha   ni sm   Re se   ar ch   Figure 2: Bilevel Autoresearch architecture. Level 1 (blue) runs the standard propose–train– evaluate loop. Level 1.5 (amber) adjusts search parameters every 5 iterations. Level 2 (green) generates new Python mechanisms via a 4-round research session and injects them at runtime.   6• Unfreeze parameters that were frozen but have not been explored since the search moved to a new region.   • Inject a guidance string instructing the inner loop to prioritize under-explored parameters.   Level 1.5 can redirect search diversity but cannot change the proposal generation logic, the acceptance criterion, or the loop structure. These structural changes require Level 2.   3.4 Level 2: Mechanism Research and Code Injection   Level 2 executes every 2 outer cycles. It conducts a 4-round structured dialogue, each round making a single LLM call:   1. Explore.",
+        "score": 0.6517452072268239,
+        "source": "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+        "page": 6
+      },
+      {
+        "text": "Runtime mechanism injection can improve search behavior, but it can also produce brittle patches, evaluator overfitting, or unsafe self-modification. The present system relies on import validation and revert-on-failure, not on a formal convergence or stability guarantee.   5.5 Future Work   Key directions include scaling to n ≥ 10 repeats with fixed random seeds for statistical power; evaluating on multiple benchmarks (different model sizes, tasks, budgets) to assess generalization; testing alternative mechanism carriers such as skills, prompts, workflows, evaluators, scientific principles, world-model assumptions, and memory schemas; measuring whether accepted mecha- nisms change the inner loop’s future search behavior across seeds and tasks; and investigating whether Level 2’s code generation quality improves with a richer interface specification or a test harness.   6 Conclusion Bilevel Autoresearch demonstrates that an LLM-driven outer loop can autonomously improve an autoresearch loop by generating and injecting new search mechanisms at runtime. On Karpathy’s GPT benchmark, Level 2 produces a 5× val_bpb improvement over the inner loop alone (−0.045 vs. −0.009), while parameter-level adjustment (Level 1.5) yields no reliable gain. The generated mechanisms—drawn from combinatorial optimization, online learning, and design of experiments—appear to improve performance by forcing exploration of directions the LLM’s default search path avoids.",
+        "score": 0.6453089600439775,
+        "source": "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+        "page": 14
+      },
+      {
+        "text": "Many subsequent skill, harness, and workflow systems can be viewed through this lens as related carrier-level instantiations: they often optimize useful artifacts or agent scaffolding, while Bilevel Autoresearch frames such artifacts as possible representations of a deeper search/update mechanism.   3 Methods   3.1 Framework Overview   Bilevel Autoresearch has three nested levels (fig. 2): Level 1 optimizes the task; Level 1.5 adjusts search parameters; Level 2 generates new search mechanisms as Python code. All levels use the same DeepSeek deepseek-chat model.   3.2 Level 1: Inner Autoresearch Loop   The inner loop implements the standard autoresearch cycle [Karpathy, 2026]. At each iteration t:   1. The LLM receives the current train.py (frozen at the best accepted configuration), the list of active editable parameters, any frozen parameters, and a strategic guidance string injected by Level 1.5.   2. The LLM proposes a change: a set of parameter name–value pairs and a one-sentence hypothesis.   3. The change is applied to a working copy of train.py and training runs for a fixed 300-second budget.   4. If the resulting val_bpb is lower than the current best, the change is kept (the best copy is updated); otherwise it is discarded.",
+        "score": 0.6166340791188271,
+        "source": "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+        "page": 5
+      }
+    ],
+    "sources": [
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf"
+    ]
+  }
+}

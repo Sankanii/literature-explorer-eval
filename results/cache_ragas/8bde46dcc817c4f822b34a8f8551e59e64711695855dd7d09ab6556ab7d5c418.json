@@ -1,0 +1,14 @@
+{
+  "id": "SHC-009",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the EduAgentQG framework, how does the Educator agent contribute to the question generation process?",
+    "response": "I don't know."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

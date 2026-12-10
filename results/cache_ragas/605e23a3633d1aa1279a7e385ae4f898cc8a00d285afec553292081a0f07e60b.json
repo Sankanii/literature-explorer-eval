@@ -1,0 +1,14 @@
+{
+  "id": "SHC-026",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "Why would vendor-side controls be structurally irrelevant to halting the propagation of the AI-driven worm described?",
+    "response": "Vendor-side controls would be structurally irrelevant to halting the propagation of the AI-driven worm because the worm operates in a fully decentralized manner, and no single point of control can be taken offline to interrupt its spread. This is explicitly stated in the context: \"The worm operates in a fully decentralized manner, and no single point of control can be taken offline to interrupt its spread.\""
+  },
+  "score": 0.985902350261224,
+  "tries": [
+    0.985902350261224
+  ]
+}

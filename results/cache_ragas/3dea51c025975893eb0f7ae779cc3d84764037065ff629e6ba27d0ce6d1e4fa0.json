@@ -1,0 +1,16 @@
+{
+  "id": "SHC-029",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "Certain multi-step reasoning tasks might require a model to reach a specific threshold scale to exhibit emergent abilities because these tasks often involve complex, multi-stage processes that are not present in smaller-scale models. As the model scale increases, the model gains the capacity to understand and execute these complex processes, leading to the emergence of abilities that were not present in smaller models. This is because larger models have more parameters and can learn from a larger and more diverse dataset, which allows them to develop the necessary understanding and skills to perform these tasks.",
+    "reference": "Question: Why might certain multi-step reasoning tasks require a model to reach a specific threshold scale to exhibit emergent abilities?\nAnswer: A multi-step reasoning task that requires l steps of sequential computation might require a model with a depth of at least O(l) layers."
+  },
+  "score": 0.4,
+  "tries": [
+    0.4,
+    0.67,
+    0.29
+  ]
+}

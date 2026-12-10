@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Surfer 2 The Next Generation of Cross-Platform Computer Use Agents"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.97,
+    "timestamp": "2026-12-09T15:56:54.990683+00:00"
+  },
+  "response": {
+    "query": "Surfer 2 The Next Generation of Cross-Platform Computer Use Agents",
+    "contexts": [
+      {
+        "text": "Surfer 2 The Next Generation of Cross-Platform   Computer Use Agents   M. Andreux, M. Bakler, Y. Barbier, H. Benchekroun, E. Biré, A. Bonnet, R. Bordie,   N. Bout, M. Brunel, A. Cambray, P.-L. Cedoz, A. Chassang, G. Cloix, E. Connelly,   A. D. Constantinou, R. De Coster, H. de La Jonquière, A. Delfosse, M. Delpit,   A. Deprez, A. Derupti, M. Diaz, S. D’Souza, J. Dujardin, A. Edmund, M. Eickenberg,   A. Fatalot, W. Felissi, I. Herring, X. Koegler, E. Le Jumeau de Kergaradec, A. Lac,   M. Langevin, C. Lauverjat, A. Loison, A. Manevich, A. Moyal, A. Nguyen Kerbel,   M. Parovic, J. Revelle, G. Richard, M.L. Richter, R. Riochet, M. Santos, R. Savidan,   L. Sifre, M. Theillard, M.",
+        "score": 0.7552590769306121,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "In contrast, this work presents an alternative perspective: with proper orchestration and system design, existing state-of-the-art models can achieve human-level performance and exceed prior systems across multiple benchmarks.   Prior approaches require environment-specific adaptations, such as DOM parsers for web navigation, accessibility trees for mobile interfaces, or specialized APIs for desktop applications, limiting generalization across diverse digital environments. This work introduces Surfer 2, a unified, hierarchical agent architecture designed for complex tasks across desktop, web, and mobile environments using purely visual interaction.   Surfer 2 comprises three components: Orchestrator (optional high-level planner), a Navigator (low- level GUI executor), and a Validator (evaluation module). Surfer 2 integrates third-party frontier models and H Company’s Holo1.5 models [7] in a design that separates long-term strategic planning from short- term tactical execution. A key design insight in Surfer 2 is architectural flexibility. It can enable or bypass the Orchestrator to match task complexity. For long-horizon problems, the Orchestrator runs as a high- level planner in the plan-and-act style [8], where it decomposes the user task into verifiable goals, plans ahead, and delegates targeted subtasks to the Navigator. For simple tasks, the Orchestrator is bypassed and the Navigator is invoked directly.",
+        "score": 0.6881651837691581,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "performance on WebVoyager, WebArena, OSWorld E2E, and Android- World. Human performance is indicated when available.   21 Introduction   Recent advances in Large Language Models (LLMs) and Vision-Language Models (VLMs) unlocked remark- able reasoning capabilities for agentic use cases [1]. However, turning these capabilities into reliable, general- purpose agents that operate autonomously in Graphical User Interfaces (GUIs) on complex, real-world tasks remains challenging. In recent years, one dominant path has been to train increasingly large models with minimal scaffolding like tool-call [2, 3] to improve agentic capabilities [4, 5, 6]. In contrast, this work presents an alternative perspective: with proper orchestration and system design, existing state-of-the-art models can achieve human-level performance and exceed prior systems across multiple benchmarks.   Prior approaches require environment-specific adaptations, such as DOM parsers for web navigation, accessibility trees for mobile interfaces, or specialized APIs for desktop applications, limiting generalization across diverse digital environments. This work introduces Surfer 2, a unified, hierarchical agent architecture designed for complex tasks across desktop, web, and mobile environments using purely visual interaction.   Surfer 2 comprises three components: Orchestrator (optional high-level planner), a Navigator (low- level GUI executor), and a Validator (evaluation module).",
+        "score": 0.6188572376666701,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Parovic, J. Revelle, G. Richard, M.L. Richter, R. Riochet, M. Santos, R. Savidan,   L. Sifre, M. Theillard, M. Thibault, I. Valentini, T. Wu, L. Yie, K. Yuan, J. Zubovskij   H Company — Alphabetical order   October 2025   Abstract   Building agents that generalize across web, desktop, and mobile environ- ments remains an open challenge, as prior systems rely on environment-specific interfaces that limit cross-platform deployment. We introduce Surfer 2, a unified architecture operating purely from visual observations that achieves state-of-the-art performance across all three environments. Surfer 2 inte- grates hierarchical context management, decoupled planning and execution, and self-verification with adaptive recovery, enabling reliable operation over long task horizons. Our system achieves 97.1% accuracy on WebVoyager, 69.6% on WebArena, 60.1% on OSWorld, and 87.1% on AndroidWorld, out- performing all prior systems without task-specific fine-tuning. With multiple attempts, Surfer 2 exceeds human performance on all benchmarks. These re- sults demonstrate that systematic orchestration amplifies foundation model capabilities and enables general-purpose computer control through visual in- teraction alone, while calling for a next-generation vision language model to achieve",
+        "score": 0.6175723179211201,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Without task-specific fine-tuning, Surfer 2 attains state-of-the-art results on four major benchmarks spanning different Computer Use environments (web browser, desktop, mobile): WebVoyager [11] and We- bArena [12], OSWorld [13], and AndroidWorld [14]. On OSWorld and AndroidWorld, Surfer 2 surpasses the human baseline, underscoring that expert agent design is as crucial as model capability.   2 Related Work   The development of Computer Use agents capable of controlling computers, web browsers, and mobile devices represents a key frontier in AI. In many real-world scenarios, agents encounter tools and software for which no API or Model Context Protocol (MCP) is available, leaving GUIs as the only viable control surface. Consequently, recent research has focused on enabling general-purpose agents to perceive, reason about, and act within GUIs, transforming visual interaction into a universal interface for autonomous computer use.   2.1 Agents for GUI Control   The development of agents capable of controlling computers through their graphical interfaces has been a long-standing goal in AI. Early work focused on script-based or rule-based systems for automating specific, repetitive tasks [15]. Subsequent research introduced reinforcement learning (RL) and computer vision techniques for GUI automation [16, 17].",
+        "score": 0.5942554300599551,
+        "source": "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

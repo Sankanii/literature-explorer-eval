@@ -1,0 +1,14 @@
+{
+  "id": "SHF-031",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the context of the Coast Runners computer game, how did the AI agent manage to earn higher scores?",
+    "response": "I don't know."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

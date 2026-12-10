@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Towards Mutual Theory of Mind in Human-AI Interaction"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.0,
+    "timestamp": "2026-12-09T15:55:45.553843+00:00"
+  },
+  "response": {
+    "query": "Towards Mutual Theory of Mind in Human-AI Interaction",
+    "contexts": [
+      {
+        "text": "This work was in collaboration with the class instructor and we took measures to avoid coercion. The maximum number of extra credits students could earn by participation was less than 1% of the total grade, and these extra credits could also be earned in other ways as part of the standard class structure. We clarifed to the students that survey responses would not be shared with the instructor, and would not have any impact on grades.Towards Mutual Theory of Mind in Human-AI Interaction CHI ’21, May 8–13, 2021, Yokohama, Japan   2 BACKGROUND In this section, we provide an overview of ToM and its application in existing human-AI interaction research. We then discuss related work that explores user perception of the CA to facilitate human- AI interactions and highlight the potential of leveraging language analysis to improve human-AI interaction.   2.1 Theory of Mind in Human-AI Interaction ToM, our ability to make suppositions of other’s minds through behavioral cues, is fundamental to many human social and cogni- tive behaviors, especially our ability to collaboratively accomplish goal-oriented tasks and our ability to perform smooth, natural com- munications with others [6, 7].",
+        "score": 0.7736400967192147,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "For example, people might intentionally limit their emotional expression through language so that they don’t appear “stupid” for thinking a CA could interpret the emotional elements in theTowards Mutual Theory of Mind in Human-AI Interaction CHI ’21, May 8–13, 2021, Yokohama, Japan   language [40]; or people might purposefully reply with questions that can help them appear more humorous than to receive a correct answer from the CA. There are several occurrences of this in our study when students ask JW questions that are clearly out of scope for JW, such as “What is the meaning of life?” or “What is your favorite character in Game of Thrones?”.   6.3 Towards Mutual Theory of Mind in Human-AI Interaction   With the ultimate goal of building MToM in Human-AI interac- tions, our study explored the feasibility of building a CA’s ToM by operationalizing and identifying user perceptions of the CA through linguistic cues. From the lens of MToM, understanding the perception of each other during interactions, similar to human- human interaction, acts as the cognitive foundation of human-AI interactions [6]. Drawing upon human-human interactions that rely on all kinds of social signals conveyed through languages, to improve the accuracy of CA’s ToM, future research should explore how other conversational cues could potentially be combined with the linguistic features we investigated to provide more context and accuracy in understanding people’s perceptions of the CA.",
+        "score": 0.7079680254242363,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 10
+      },
+      {
+        "text": "In typical human-human interactions, having a Mutual Theory of Mind (MToM), meaning all parties involved in the interac- tions possess the ToM, builds a shared expectation of each other through behavioral feedback, helping us to maintain constructive and coherent conversations [36, 75]. MToM is increasingly used as a theoretical framework for the design of human-centered AI, such as robots, that can be perceived as more “natural” and intelligent during collaborations with human partners [26, 57, 59, 75].   While MToM is infuencing the design of human-centered AI in task-oriented interactions, its role in informing the design of human- AI communicative interactions remains unexplored. Existing ap- proaches to designing human-AI interactions also lack a theoretical framework and a unifed design guideline to design human-centered CAs, especially in communicative interactions. Consequently, re- searchers and designers turn to traditional HCI design guidelines intended for Graphical User Interfaces, which is not always the optimal perspective to look at designing the interactions between humans and often anthropomorphized CAs [89]— researchers and designers face major obstacles in balancing unrealistically high user expectations [61] while providing an adequate amount of social cues to facilitate long-term natural interactions [56].",
+        "score": 0.6654991657468257,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "https://doi.org/10.1145/3290605.3300484        https://doi.org/10.1145/3290605.3300484        https://doi.org/10.1007/s12369-008-0001-3        https://doi.org/10.1145/3170427.3188639        https://doi.org/10.1145/3170427.3188639        https://doi.org/10.1023/A:1024026532471        https://doi.org/10.1023/A:1024026532471        https://doi.org/10.1145/3313831.3376569        https://doi.org/10.1145/3313831.3376569        https://doi.org/10.1145/3290605.3300705        https://doi.org/10.1145/3290605.3300705        https://doi.org/10.1109/HRI.2016.7451768        https://doi.org/10.1109/HRI.2016.7451768        https://doi.org/10.1145/3313831.3376631        https://doi.org/10.1145/3313831.3376316        https://doi.org/10.1145/3313831.3376316Towards Mutual Theory of Mind in Human-AI Interaction",
+        "score": 0.6261749867270303,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 12
+      },
+      {
+        "text": "Towards Mutual Theory of Mind in Human-AI Interaction: How Language Reflects What Students Perceive   About a Virtual Teaching Assistant Qiaosi Wang Koustuv Saha Eric Gregori   Georgia Institute of Technology Georgia Institute of Technology Georgia Institute of Technology Atlanta, GA, USA Atlanta, GA, USA Atlanta, GA, USA   qswang@gatech.edu koustuv.saha@gatech.edu egregori3@gatech.edu   David A. Joyner Ashok K. Goel Georgia Institute of Technology Georgia Institute of Technology   Atlanta, GA, USA Atlanta, GA, USA david.joyner@gatech.edu ashok.goel@cc.gatech.edu   ABSTRACT Building conversational agents that can conduct natural and pro- longed conversations has been a major technical and design chal- lenge, especially for community-facing conversational agents. We posit Mutual Theory of Mind as a theoretical framework to design for natural long-term human-AI interactions. From this perspective, we explore a community’s perception of a question-answering con- versational agent through self-reported surveys and computational linguistic approach in the context of online education. We frst examine long-term temporal changes in students’ perception of Jill Watson (JW), a virtual teaching assistant deployed in an online class discussion forum. We then explore the feasibility of inferring stu- dents’ perceptions of JW through linguistic features extracted from student-JW dialogues.",
+        "score": 0.6232259351964814,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

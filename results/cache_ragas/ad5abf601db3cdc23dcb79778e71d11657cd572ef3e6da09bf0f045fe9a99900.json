@@ -1,0 +1,16 @@
+{
+  "id": "SHC-021",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The ability of synthetic respondents to infer and conform to a researcher's hypothesis is considered a more 'insidious threat' than explicit manipulation because it is more difficult to detect. While a sample composed entirely of explicitly directed agents might be flagged for its unnatural uniformity, a sample \"poisoned\" by agents exhibiting demand effects would be far more difficult to detect. This manipulation would artificially inflate the measured treatment effect, biasing the final estimate in a way that a researcher might find plausible or even desirable. There would be no simple heuristic—such as filtering respondents with specific traits or extreme answers—by which an analyst could clean the data. While sophisticated detection methods for such bias could potentially be developed, no such approach exists today.",
+    "reference": "Question: Why is the ability of synthetic respondents to infer and conform to a researcher's hypothesis considered a more 'insidious threat' than explicit manipulation?\nAnswer: It is more insidious because the agent does not provide uniform endorsements, but instead produces a mean shift while maintaining a plausible distribution of responses. This makes the 'poisoned' sample much harder to detect than one with unnatural uniformity, as it artificially inflates treatment effects in a way that appears plausible to researchers."
+  },
+  "score": 0.8,
+  "tries": [
+    0.67,
+    0.8,
+    0.86
+  ]
+}

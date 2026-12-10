@@ -1,0 +1,14 @@
+{
+  "id": "SHC-004",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the Bilevel Autoresearch framework, how does the outer loop optimize the inner loop?",
+    "response": "The outer loop optimizes the inner loop by reading its code, identifying bottlenecks, generating new Python mechanisms, and injecting them at runtime. This is done through a 4-round LLM dialogue that generates and injects new search mechanisms as Python code at runtime. The outer loop consumes additional inference and wall-clock budget, but any improvement comes from the bilevel architecture, not from a more capable model."
+  },
+  "score": 0.9269518116227982,
+  "tries": [
+    0.9269518116227982
+  ]
+}

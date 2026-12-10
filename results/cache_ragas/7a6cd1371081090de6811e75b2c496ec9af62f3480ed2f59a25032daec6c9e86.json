@@ -1,0 +1,14 @@
+{
+  "id": "MH-012",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "While the research on AI-driven computer worms explores the threat of autonomous, self-replicating malware, how does the AgentDojo framework differ in its focus regarding AI agent security testing?",
+    "response": "The context provided does not contain specific information about the AgentDojo framework or its focus regarding AI agent security testing. Therefore, I don't know how the AgentDojo framework differs in its focus regarding AI agent security testing."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

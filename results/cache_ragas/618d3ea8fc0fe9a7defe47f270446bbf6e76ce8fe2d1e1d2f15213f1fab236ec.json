@@ -1,0 +1,16 @@
+{
+  "id": "SHF-011",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The four major modules that comprise the cognitive architecture of LARP are long-term memory, working memory, memory processing, and decision-making.",
+    "reference": "Question: What are the four major modules that comprise the cognitive architecture of LARP?\nAnswer: The cognitive architecture comprises four major modules: long-term memory, working memory, memory processing, and decision-making."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

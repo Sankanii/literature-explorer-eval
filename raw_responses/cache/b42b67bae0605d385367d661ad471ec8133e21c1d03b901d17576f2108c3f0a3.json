@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the R-WoM framework, how is retrieval-augmentation used to improve the world model's performance?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 2.381,
+    "timestamp": "2026-12-09T13:52:28.789186+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-74dad782-5020-42bf-8356-37e3ef14452a",
+    "object": "chat.completion",
+    "created": 1796824351,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "In the R-WoM framework, retrieval-augmentation is used to improve the world model's performance by grounding LLM-based world models with external tutorials. This is achieved through the following steps:\n\n1. **Query Rewriting**: The framework employs a reasoning-based RAG pipeline that combines query rewriting with LLM-based reranking to improve the relevance of retrieved tutorials. This helps in mitigating the issue of noisy or tangential information that standard retrieval pipelines might surface.\n\n2. **Retrieval of Tutorials**: The rewritten queries are used to retrieve environment-specific tutorials that contain up-to-date procedural knowledge. These tutorials serve as high-level abstractions of environment dynamics, which are crucial for accurate simulation in dynamic digital environments.\n\n3. **Grounding LLM Simulations**: The retrieved tutorials are then used to ground the LLM simulations. This means that the LLM's internal world knowledge is augmented with the specific, up-to-date procedural knowledge from the tutorials, enabling more accurate and environment-specific adaptation.\n\n4. **Listwise Reward Estimation**: To address the limitation of absolute reward estimation, R-WoM employs a listwise reward estimation strategy that ranks simulation rollouts relative to each other rather than assigning absolute scores. This leads to more robust and consistent action selection.\n\nBy incorporating these steps, R-WoM enhances the LLM-based world models, leading to improved performance, especially in longer-horizon simulations."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1761,
+      "completion_tokens": 292,
+      "total_tokens": 2053
+    },
+    "contexts": [
+      {
+        "text": "This highlights LLMs’ limita- tions in reliably modeling environment dynamics over long horizons. To address these limitations, we propose the Retrieval-augmented World Model (R-WoM), which grounds LLM simulations by incorporating factual, up-to-date knowledge retrieved from external tutorials. Experiments show that R-WoM achieves relative improvements of up to 23.4% and 16.3% on the subsets of OSWorld and Webarena compared to baselines, with particular advantage in longer-horizon simulations.   1 INTRODUCTION   World models have evolved from early symbolic planning systems to sophisticated neural ar- chitectures that learn latent representations of environment dynamics. Model-based reinforce- ment learning (MBRL) approaches, such as Dreamer v1-3 (Hafner et al., 2019; 2020; 2023) and MuZero (Schrittwieser et al., 2020), learn latent world models to “imagine” trajectories before se- lecting actions. More recently, Large Language Model (LLM)-based world models (Hao et al., 2023; Wang et al., 2024a; Zhang et al., 2024; Ge et al., 2024) have emerged as a new paradigm, leveraging large-scale pretraining to reason about action consequences in realistic digital environments.",
+        "score": 0.707177387138174,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "We propose R-WoM, a retrieval-augmented framework that grounds LLM-based world models with external tutorials, enabling environment- specific adaptation through retrieval-augmented simulation and listwise reward estimation.   2Published as a conference paper at ICLR 2026   • Empirical validation on realistic benchmarks. We demonstrate R-WoM’s effectiveness on two challenging computer-use benchmarks, WebArena (Zhou et al., 2023) and OSWorld (Xie et al., 2024), achieving consistent and substantial improvements (i.e., 5.6% to 23.4%) over competitive baselines, with particular advantages in longer-horizon scenarios.   2 BACKGROUND   2.1 PROBLEM FORMALIZATION   Given an initial task goal g, a computer-use agent interacts with the environment by iteratively receiving observations and executing actions to accomplish the task. Following the notation of prior work (Qin et al., 2025; Fang et al., 2025), we also introduce an intermediate reasoning component thought t, to capture thinking process. The resulting interaction trajectory can be expressed as   (g, (o1, t1, a1), (o2, t2, a2), . . . , (on, tn, an)), (1)   where oi is the observation at step i, ti is the reasoning thought generated before action selection, and ai is the executed action.",
+        "score": 0.7058765814438009,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Figure 1: Example task: “Copy the screenshot 1.png from the desktop to where my cursor is lo- cated.” (Left:) Using LLM’s internal world knowledge, the agent loses cursor location and gets stuck. (Right:) With grounded world knowledge from tutorials, the agent uses the correct “Insert Image” operation while maintaining cursor position.   To systematically investigate whether LLMs can serve as effective world models, we probe two core capabilities: future state prediction and reward estimation. We design three evaluation tasks: next-state prediction and full-procedure planning alignment to assess LLMs’ future state prediction capability; and milestone transition recognition to assess LLMs’ reward estimation capability. Our analysis reveals that while LLMs demonstrate strong short-term dynamics understanding, such as identifying state changes and recognizing transition outcomes, they fail to maintain accuracy in full-procedure planning. This performance degradation over longer-horizon reasoning highlights fundamental limitations of LLM-based world modeling.   Motivated by these findings, we propose the Retrieval-augmented World Model (R-WoM) frame- work, which enhances LLM-based simulations by grounding them in external knowledge drawn from environment-specific tutorials. The core insight behind R-WoM is that while LLMs possess broad world knowledge from pretraining, they lack the specific, up-to-date procedural knowledge required for accurate simulation in dynamic digital environments.",
+        "score": 0.5947114853413146,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "In contrast to prior approaches that rely on computa- tionally expensive iterative rollouts between policy and world models (Gu et al., 2024; Fang et al., 2025), R-WoM leverages the more lightweight long chain-of-thought (CoT) (Guo et al., 2025) rea- soning mechanism for multi-step simulation. Moreover, we observe that the use of absolute reward estimation in existing works (Chae et al., 2024; Gu et al., 2024; Fang et al., 2025) could introduce biases and lead to unstable action scoring. To address this limitation, we employ a listwise reward estimation strategy that ranks simulation rollouts relative to each other rather than assigning absolute scores, leading to more robust and consistent action selection. Our key contributions are as follows:   • Systematic probing of LLMs as world models. We conduct comprehensive evaluation reveal- ing that while LLMs excel at understanding immediate state changes and local transitions, they critically fail in producing procedures aligned to the environments over long horizons.   • Retrieval-augmented world modeling framework. We propose R-WoM, a retrieval-augmented framework that grounds LLM-based world models with external tutorials, enabling environment- specific adaptation through retrieval-augmented simulation and listwise reward estimation.   2Published as a conference paper at ICLR 2026   • Empirical validation on realistic benchmarks.",
+        "score": 0.584451979947114,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "The core insight behind R-WoM is that while LLMs possess broad world knowledge from pretraining, they lack the specific, up-to-date procedural knowledge required for accurate simulation in dynamic digital environments. Recent work suggests that tu- torials can function as high-level abstractions of environment dynamics (Xu et al., 2024; Zhang et al., 2025a; Su et al., 2025). However, standard retrieval pipelines often surface noisy or tangential information, which undermines the alignment between retrieved tutorials and the world-modeling process. For instance, a query about “fork chatgpt” might retrieve general Git forking tutorials rather than specific procedures for the current application context. To mitigate this, R-WoM incor- porates a reasoning-based RAG pipeline that combines query rewriting with LLM-based reranking to improve the relevance of retrieved tutorials. In contrast to prior approaches that rely on computa- tionally expensive iterative rollouts between policy and world models (Gu et al., 2024; Fang et al., 2025), R-WoM leverages the more lightweight long chain-of-thought (CoT) (Guo et al., 2025) rea- soning mechanism for multi-step simulation.",
+        "score": 0.5820040301621084,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf"
+    ]
+  }
+}

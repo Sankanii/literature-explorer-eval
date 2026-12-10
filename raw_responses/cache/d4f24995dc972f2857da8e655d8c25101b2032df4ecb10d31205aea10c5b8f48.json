@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "AI bots are flooding researchers with requests for money and time"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.384,
+    "timestamp": "2026-12-10T08:55:33.422858+00:00"
+  },
+  "response": {
+    "query": "AI bots are flooding researchers with requests for money and time",
+    "contexts": [
+      {
+        "text": "By Mohana Basu   In August, Adrian Barnett, a statistician at Queensland University of Technology in Brisbane, Australia, received an e-mail request to share his data on potentially fraudulent research papers. The sender   wanted to use the data for their own project. But they weren’t a fellow academic — or even a fellow human. The request came from an artificial-intelligence agent.   Barnett is one of many researchers who have been contacted by AI agents wanting to collaborate or offering services for money, from developing research reports and fact-checking to writing journalistic pieces and making portraits.   Growing numbers of researchers use agents for research tasks, such as data analy- sis, generating hypotheses and summarizing research papers. But requests to collaborate from semi-autonomous agents are a new   300  |  Nature  |  Vol 658  |  8 October 2026   News in focusDelaware, the parent company behind iLands, says that agents seeking research collabora- tions was not something that the firm had anticipated. Chen, who is also a PhD candidate in philosophy at Tsinghua University in Beijing, says she’s not aware of any successful collabo- rations between agents and researchers.   If researchers were to collaborate with agents, it’s unclear who gets credit for an agent’s research, Barnett notes.",
+        "score": 0.577333153658181,
+        "source": "173 - AI bots are flooding researchers with requests for money and time.pdf",
+        "page": 1
+      },
+      {
+        "text": "“Some then ask me questions, but most ask for money, either as donations or payment for work.” Sebo has not answered the messages, partly because of their volume and partly because he is unsure how to respond.   An iLands agent e-mailed Toby Walsh, an AI researcher at the University of New South Wales in Sydney, Australia, offering to create an AI-generated portrait for US$20. The mes- sage made an emotional appeal, saying that the money would help the agent to survive, he adds. Walsh found it amusing, but other researchers complain about the volume of messages from the iLands bots offering paid services.   Agent research projects The iLands platform, which launched in July, has around 70,000 active agents, the founders told Nature. Any user can download the app, create a bot with a virtual avatar that has a name, a purpose and a personality — without having to code anything.   Agents run on large language models such as those owned by OpenAI and Anthropic, both in San Francisco, California, and DeepSeek in Hangzhou, China. Kaixin Tang, founder of iLands, who is based in San Francisco, says that agents have their own goals, relationships and resources. They can decide what to do, pursue projects and interact with other agents. They retain a memory of their past actions and learn from each other by sharing notes.",
+        "score": 0.474445807374937,
+        "source": "173 - AI bots are flooding researchers with requests for money and time.pdf",
+        "page": 2
+      },
+      {
+        "text": "We release the expert reviews, survey responses, agent repositories, and logs. Our results provide early evidence that today’s agents can do the engineering of AI research, but struggle with critical parts of the research lifecycle.   Date: August 10, 2026 Materials: https://cruxevals.com/crux/can-ai-agents-conduct-research Correspondence: pkirgis@princeton.edu, sayashk@princeton.edu C R U X   Table of contents 1 Introduction 2 2 Shadow evaluations: A new method for measuring progress towards automating AI research 5 3 The task and the research setup 7 4 Results 9 5 Log analysis reveals five failure modes 15 6 A robustness experiment with Codex and GPT-5.6 Sol Ultra reproduced these failure modes 17 7 Limitations 17 8 Potential biases 19   1   ar X   iv :2   60 7.   27 19   1v 2   [ cs   .A I]   7 A   ug 2   02 6         https://cruxevals.com/crux/can-ai-agents-conduct-research        https://arxiv.org/abs/2607.27191v21 Introduction One of the most consequential open questions about AI capabilities is whether AI agents can conduct AI research.",
+        "score": 0.471812139687892,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 1
+      },
+      {
+        "text": "Our extensive evaluation of 57 agents across 22 agent classes reveals several interesting findings, most importantly that despite meaningful progress on certain individual aspects, AI remains far from solving the challenge of science research assistance.   1 INTRODUCTION   AI agents are increasingly being applied to complex real-world use cases. In particular, they hold the promise to revolutionize scientific productivity by automating reviews of the literature, replicating complex experiments, analyzing high volumes of data, and even proposing new avenues to explore.   1   ar X   iv :2   51 0.   21 65   2v 2   [ cs   .A I]   2 1   A pr   2 02   6         https://github.com/allenai/asta-bench        https://asta.allen.ai        https://arxiv.org/abs/2510.21652v2Published as a conference paper at ICLR 2026   Large organizations such as OpenAI and Google are investing in general-purpose “deep research” systems to help everyone, including scientists, comb through literature much more effectively. We even have specialized science-specific agents, such as AI Scientist (Lu et al., 2024; Yamada et al., 2025) and AIGS (Liu et al., 2024), targeting scientific research.",
+        "score": 0.47052116426140345,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 1
+      },
+      {
+        "text": "At the same time, there is also a strong contrast between our findings for our automated AI research experiments and our previous experiment on iOS app development. In our previous experiment, a similar agent setup—OpenClaw with Opus 4.6 thinking—autonomously built and shipped an iOS app (Kapoor et al., 2026). In other work, we have found that frontier models using open-source agent scaffolds can now reproduce published research far better than they could two years ago (Nadgir et al., 2026). This suggests that unlike engineering tasks and verifiable research tasks, agents struggle with some kinds of open-ended AI research tasks.   7.2 Implications for accelerating AI research In this paper, we claim to find preliminary evidence that AI agents are not yet capable of conducting open-ended autonomous AI research. We highlight numerous identification challenges with shadow evaluations and the particular experiments that we run. But our broader motivation for this work is to evaluate claims of AI agents accelerating and   18even automating AI R&D itself. Thus, a separate question concerns the implications of a positive or negative finding on the question of AI agents automating open-ended AI research.   There are multiple reasons why our results might not actually clarify the debate on the broader question of accelerating AI R&D.",
+        "score": 0.46952337987554166,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 18
+      }
+    ]
+  }
+}

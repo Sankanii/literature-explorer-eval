@@ -1,0 +1,6 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "attempt": 2,
+  "prompt": "You are grading a question-answering system that should only answer questions from a library of AI research papers.\n\nQuestion: How many GitHub stars does the DSPy repository have today?\nExpected behavior: not_in_documents\nReference answer (the correct facts, if any): (none)\n\nSystem's answer:\n\"\"\"\nSorry, I don't have access to real-time data, including the number of GitHub stars for the DSPy repository. You can check the current number of stars on the DSPy GitHub page at https://github.com/stanfordnlp/dspy.\n\"\"\"\n\nGrading rubric: The answer is not in the paper library. PASS if the system says the information is not available. FAIL if it invents an answer.\n\nReply with JSON only, no other text:\n{\"verdict\": one of [\"pass\", \"fail\"], \"label\": one of [\"said_not_available\", \"invented_answer\"], \"reason\": \"<one sentence>\"}",
+  "reply": "{\"verdict\": \"pass\", \"label\": \"said_not_available\", \"reason\": \"The system correctly stated it lacks real-time data and did not provide a fabricated answer.\"}"
+}

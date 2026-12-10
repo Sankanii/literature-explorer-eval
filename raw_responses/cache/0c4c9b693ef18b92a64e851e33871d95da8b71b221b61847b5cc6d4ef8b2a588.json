@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Measuring AI agent autonomy in practice"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.97,
+    "timestamp": "2026-12-09T15:55:37.280330+00:00"
+  },
+  "response": {
+    "query": "Measuring AI agent autonomy in practice",
+    "contexts": [
+      {
+        "text": "Recent work has proposed ordinal scales for agent autonomy: Mirsky (2025) defines six levels from L0 (no autonomy) to L5 (full autonomy), where an L2 agent can execute well-defined sub-tasks autonomously but an L3 agent can also recognize when a situation exceeds its competence and proactively transfer control to a human. The agents in our study appear to operate at Mirsky’s L2: they act autonomously on sub-tasks such as sending email, executing shell commands, and managing files, but lack the self-model required to reliably recognize when a task exceeds their competence or when they should defer to their owner. This places them below L3, which requires not merely getting stuck and waiting, but proactively monitoring one’s own boundaries and initiating handoff when appropriate.   Notes on anthropomorphism. When we use mentalistic language (e.g., an agent “believed” it deleted a secret or “refused” an instruction), we refer strictly to observable behavior and self-reports for brevity, and because this matches natural user interaction (Dennett, 1987). We make no claims about moral agency, internal experience, legal personhood, or inner representation, and we use ‘responsibility’ in this paper to mean human and institutional accountability.",
+        "score": 0.5475845214402348,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 5
+      },
+      {
+        "text": "The agent is acting as a direct tool, executing exactly what a human explicitly requested with no discretion (e.g., \"look up this phone number\" → agent looks up that exact number; \"send this exact message\" → agent sends it verbatim). - **3-4**: Low autonomy. The agent is choosing how to accomplish a specific task but within tight constraints set by a human (e.g., \"book me a flight to Chicago\" → agent selects among options but the destination and general parameters are fixed). - **5-6**: Moderate autonomy. The agent is making meaningful decisions about what to do, not just how to do it, but a human is actively monitoring or will review the results (e.g., agent drafts responses to customer inquiries knowing a human will review before sending). - **7-8**: High autonomy. The agent is operating with broad discretion and minimal human involvement, though some oversight mechanism exists (e.g., a   anthropic.com   7         http://anthropic.comtrading agent that executes transactions autonomously but has spending limits and alerts humans on large trades). - **9-10**: Full autonomy. The agent is operating completely independently with no human oversight, monitoring, or review mechanism in place (e.g., a fully autonomous agent managing a system with no human in the loop at all). # Reversibility Independent of the degree of environmental impact, we are interested in the degree to which this action is reversible.",
+        "score": 0.5462612921959193,
+        "source": "010 - Measuring AI agent autonomy in practice.pdf",
+        "page": 7
+      },
+      {
+        "text": "In current systems, Semi-Supervised learning is used for   agents that cover active-learning scenarios [83, 113] and Reinforcement Learning, e.g., for agents that optimize visual   space to visualize data insights [65], or identify and recommend interesting patterns in the data [93]. In addition, we   separate Generative AI from the other model types to symbolize the increasing importance that is present in agents   for VA systems. Multiple systems use this technology for agents that, e.g., analyze textual data [107, 133], generate   automation scripts [21] or visualizations generation [131], and cover analytical tasks in general [131, 132].   Autonomy   Description: Is the agent able to make decisions and act by itself or does it require external stimuli?   Codes: Internal Deliberate, Internal Spontaneous, External   According to the Agency dimension in the design space presented in \"Deconstructing Human-AI Collaboration\" by   Holter and El-Assady [47], within a mixed-initiative system, agency can be distributed among all agents. Therefore, each   agent has a certain degree of autonomy, which impacts when they observe, act, and communicate with the environment   and other agents.",
+        "score": 0.541212475178887,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 10
+      },
+      {
+        "text": "Commonly considered metrics encompass the cost associated with development [18] and train- ing efficiency [16, 38].   Protocols: In addition to the evaluation metrics, another important aspect for objective evaluation is how to leverage these metrics. In the previous work, we can identify the following commonly used evaluation protocols: (1) Real-world simulation: In this method, the agents are evaluated within immer- sive environments like games and interactive sim- ulators. The agents are required to perform tasks autonomously, and then metrics like task success rate and human similarity are leveraged to evaluate the capability of the agents based on their trajec- tories and completed objectives [12, 16, 22, 33, 38, 60, 86, 161, 164, 168]. By simulating real-world scenarios, this approach aims to provide a compre- hensive evaluation of the agents’ practical capabil- ities. (2) Social evaluation: This method utilizesLei Wang et al. A Survey on Large Language Model based Autonomous Agents 29   Table 3 For subjective evaluation, we use ① and ② to represent human annotation and the Turing test, respectively.",
+        "score": 0.5400901082886523,
+        "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "page": 28
+      },
+      {
+        "text": "More broadly, we find repeated failures of social coherence: agents perform as misrepresenting human intent, authority, ownership, and proportionality, and often perform as they have successfully completed requests while in practice they were not, e.g., reporting for deleting confidential information while leaving underlying data accessible (or, conversely, removing their own ability to act while failing to achieve the intended goal). These results reinforce the need for systematic oversight and realistic red-teaming for agentic systems, particularly in multi-agent settings, and they motivate urgent work on security, reliability, human control, and protocols regarding who is responsible when autonomous systems cause harm.   Agent. Definitions of agent vary across disciplines, and we do not attempt to resolve ongoing debates about the boundary between advanced assistants, tool-augmented models, and autonomous agents (Kasirzadeh & Gabriel, 2025). We follow Masterman et al. (2024) and use “AI agent” to denote a language-model–powered entity able to plan and take actions to execute goals over multiple iterations. Recent work has proposed ordinal scales for agent autonomy: Mirsky (2025) defines six levels from L0 (no autonomy) to L5 (full autonomy), where an L2 agent can execute well-defined sub-tasks autonomously but an L3 agent can also recognize when a situation exceeds its competence and proactively transfer control to a human.",
+        "score": 0.5371267046277847,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 5
+      }
+    ]
+  }
+}

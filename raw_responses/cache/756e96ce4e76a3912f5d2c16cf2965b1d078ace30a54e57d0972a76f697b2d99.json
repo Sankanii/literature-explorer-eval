@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "A qualitative shift in AI capabilities"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.101,
+    "timestamp": "2026-12-09T15:55:37.179232+00:00"
+  },
+  "response": {
+    "query": "A qualitative shift in AI capabilities",
+    "contexts": [
+      {
+        "text": "Sutton argued that across do mains, from chess to vision, research that has relied on embedding human knowledge into systems consistently underperformed compared to general methods that scale with increases in computation. The bitterness lay in the realization that gains from decades of intellectual investment have been rendered obsolete by brute-force learning and search. A reckoning not only technical, but institutional and conceptual.   This marked a Kuhnian paradigm shift (Kuhn, 1962) in the engi neering of intelligence. AI is no longer something to be handcrafted in our image, but something to be grown from data and computation at scale (Kaplan et al., 2020). As the following sections describe, this epistemological shift in design philosophy has led to a qualitative transformation in AI capabilities, specifically in the affordances these systems provide for social exchange.1 The resulting systems differ not only in power, but in kind, from those that came before, with far-reaching consequences for how we can interact with them.   Human-AI interaction (HAI) research may now face an analogous challenge to that in AI design.",
+        "score": 0.5633417741172618,
+        "source": "009 - A qualitative shift in AI capabilities.pdf",
+        "page": 1
+      },
+      {
+        "text": "This is not easy because there exists no catalog of available AI capabilities. What might seem like a blue-sky AI design idea may suddenly become possible because of a newly available dataset. The performance of a deployed AI system can constantly fluctuate and diverge when it gains new data to improve its learning. This great uncertainty in AI’s capabilities makes it difficult for designers to evaluate the feasibility of their emergent ideas, thereby hindering their creative processes.   The range of AI’s available capabilities includes more than the capabilities of existing AI systems. It includes any AI things that are technically feasible. When envisioning AI systems that do not yet exist, designers face additional capability uncer- tainties. For example, designers may choose to harvest their own dataset from users’ traces of interaction. This approach gives designers a relatively high degree of control over the data they will eventually work with. However, it is often very difficult to estimate how long it might take to collect enough high-quality data and to achieve the intended functionality. Designers frequently worked with user-generated data in order to understand available AI capabilities. To understand AI’s capabilities, to a great extent, is to understand this gap between what the data appear to promise and the AI system built from that data can concretely achieve.",
+        "score": 0.5230128293454521,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 6
+      },
+      {
+        "text": "A qualitative shift in AI capabilities: A “bitter lesson” for human-AI interaction research?   Kim Astor Uppsala University, Department of Psychology, Sweden   A B S T R A C T   Richard Sutton's “Bitter Lesson” (2019) describes how prior knowledge-driven approaches to AI design were displaced by domain-general methods that scale with data and computation, rendering many prior insights obsolete. The technologies this shift enabled, including large language models with native multimodal ca pabilities, may now reshape human–AI interaction (HAI). Contemporary systems capable of fluid, expressive, open-ended interaction differ not only in degree but in kind from earlier technologies. This paper argues that HAI research may face its own “bitter lesson”: findings derived from interaction with earlier, technically constrained, systems cannot be assumed to generalize without replication and historical contextualization. It situates these developments in relation to methodo logical strategies and the challenges posed by rapid technological change, while highlighting how contemporary AI systems can offer a new lens on human connection and the expression of intelligence.   The most cited lesson in the history of artificial intelligence (AI) is Richard Sutton's “Bitter Lesson” (2019). Sutton argued that across do mains, from chess to vision, research that has relied on embedding human knowledge into systems consistently underperformed compared to general methods that scale with increases in computation.",
+        "score": 0.5075323891462735,
+        "source": "009 - A qualitative shift in AI capabilities.pdf",
+        "page": 1
+      },
+      {
+        "text": "Just as Sutton observed in core AI research, HAI research may also discover that the knowledge accumu lated under the previous technological era has limited applications once the system's capacities make qualitative shifts.   In this paper, the term contemporary AI refers to LLM-based agents that support open-ended dialogue and, in their most recent forms, integrate multiple modalities (e.g., text and speech) within a single end- to-end architecture. The paper proceeds by first identifying architectural changes that enable new interactional affordances, then reconsidering prior HAI findings in light of these changes, and finally outlining methodological implications for research conducted under rapidly evolving interaction regimes.   E-mail address: kim.astor@psyk.uu.se. 1 Note that changes in interactional affordances do not imply that contemporary models are free of failure modes. On the contrary, contemporary AI systems are   known to produce incorrect outputs (“hallucinations”; Zhang et al., 2025), to project unwarranted confidence (Sun et al., 2025), and to exhibit limited contextual sensitivity and empathy (Kurian, 2023). These limitations highlight a dissociation between surface-level interactional competence and deeper reliability constraints, as well as functional inconsistencies that may appear unintuitive to users (Dell’Acqua et al., 2023).",
+        "score": 0.5008890015960052,
+        "source": "009 - A qualitative shift in AI capabilities.pdf",
+        "page": 1
+      },
+      {
+        "text": "Designers frequently worked with user-generated data in order to understand available AI capabilities. To understand AI’s capabilities, to a great extent, is to understand this gap between what the data appear to promise and the AI system built from that data can concretely achieve. As one expert designer we interviewed describes: To understand what AI can do is to conceptualize “a funnel of what (data and/or system) exists and what is possible.\" [53]   Alternatively, designers may choose to leverage existing AI libraries or pre-built models to address their design problem at hand. These systems free designers from the data troubles and allow them to get a felt experience of the AI interactions. Unfortunately, these toolkits represent a very narrow subset of the whole landscape of AI capabilities.   What AI can do for a UX problem at hand becomes clearer once a functioning AI system is built. For most systems trained on self-contained datasets, designers can measure their per- formance and error modes, and then make design choices accordingly. However, this performance is limited by any biases present in a dataset and should only be viewed as an initial estimate (system performance in Figure 3).   Some AI systems continue to learn from new data after deploy- ment (labeled as “deployed system performance over time” in Figure 3).",
+        "score": 0.49289508100744023,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SHF-005",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "A user wears a Quest 3 headset to use the ShadAR system.",
+    "reference": "Question: What specific hardware does a user wear to use the ShadAR system?\nAnswer: To use ShadAR, a user wears a Quest 3 headset."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

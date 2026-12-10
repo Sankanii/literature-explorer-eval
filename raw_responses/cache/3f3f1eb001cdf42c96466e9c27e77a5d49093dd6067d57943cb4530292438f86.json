@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What reason did Dittrich et al. provide for proposing common evaluation criteria for qualitative research quality?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.348,
+    "timestamp": "2026-12-09T13:51:57.211417+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-87f0a5da-b4b8-49dd-aebf-961c47d4b7fb",
+    "object": "chat.completion",
+    "created": 1796824318,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Dittrich et al. proposed common evaluation criteria for qualitative research quality due to inconsistent review standards. They highlighted the need for detailed procedures in qualitative data analysis to improve the understanding and interpretation of results."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1622,
+      "completion_tokens": 40,
+      "total_tokens": 1662
+    },
+    "contexts": [
+      {
+        "text": "Qualitative data analysis in SE involves systematic examination of non-numerical ele- ments like developer experiences, user feedback, design ideas, and processes efficiency[47]. Seaman et al. [46] introduces qualitative methods in empir- ical SE. In this paper, Seaman proposed that new research methods are important for examining non-technical aspects and that qualitative methods can be adapted and integrated into the design of empirical studies in SE. Motivated by inconsistent review standards, Dittrich et al. [48] proposed common evaluation criteria for qualitative research quality. In this paper, they proposed eight criteria that highlight the importance of clarity in the contribution of qualitative studies. Dittrich et al also highlights the need for detailed procedures in qualitative data analysis to improve the understanding and interpretation of results.   5Among the qualitative research methods, content analysis [24], thematic analysis [25], narrative analysis [26], grounded theory [27], and discourse analysis [28] are the most popular in empirical SE researchers [49], [24]. A content analysis extract the meaning of words or concepts and “goes be- yond only counting words to analyze language extensively for the purpose of classifying big amounts of text into an effective number of categories with same meanings” [50]. According to Exton et al. [51], researchers use content analysis to quantify the usage of SE design patterns as a means of commu- nication within empirical SE communities.",
+        "score": 0.4284111398842802,
+        "source": "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+        "page": 5
+      },
+      {
+        "text": "Criterion Ratings   Score each dimension 1–4 (4 excellent · 3 good · 2 fair · 1 poor), grounded in what you wrote above.   Criterion Score (1–4) One-line justification Quality 1 “proof by example”-type claim: “these 4 things i tried didn’t work so   it’s not possible”. However, the paper’s honesty is commendable. Limitations are highly documented.   Clarity 2 A lot of irrelevant details especially regarding the engineering of their code. It’s very hard to understand what to focus on. The paper reads very homogeneously, it’s impossible to quickly distill what is noise and what is important.   Significance 2 Researchers will build on this to the extent that they build on the original works this paper copies (Pouget et. al., Guillory et. al.)   Originality 2 The only new thing here is running established methods on synthetic datasets and some datasets that the original authors didn’t test on, so more numbers.   7. Questions   Aim for roughly 3–5 focused, actionable items where an author response could genuinely change your opinion, resolve a   confusion, or address a limitation. Stating explicitly what would move your score makes the rebuttal and discussion far   more productive.   1. Section 3.2, Table 3, Appendix B: which detector did you use to produce the table?",
+        "score": 0.42685748547565944,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 27
+      },
+      {
+        "text": "Why should we trust this? Then, LLM judges are used, but they seem to not be well reported, and they are only used to corroborate some runs.   – Datasets/corpora: The contrastive corpora are small and hand-authored or self-distilled, with little justi- fication for size, coverage, or how corpus design affects the results. This seems to largely be responsible, also for the failure to elicit reward hacking and EM, as those are finicky to elicit by default.   293–6. Criterion Ratings   Score each dimension 1–4 (4 excellent · 3 good · 2 fair · 1 poor), grounded in what you wrote above.   Criterion Score (1–4) One-line justification Quality 2 The experiments and methodological choices were bizarre, and hard   to understand. The results seem clearly a result of post hoc choices. Clarity 1 The paper has no figures, and is dense but is very roundabout. Significance 2 The results may be of limited interest to personalization, but are not   well justified over comparable methods. Originality 3 The research method and approach does seem new, and produces   results that are novel for the field, however, it nonetheless builds primarily off of previous work.   7.",
+        "score": 0.4239375771388673,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 29
+      },
+      {
+        "text": "The first receives the target problem, challenge, and prior papers but never the proposal, and independently derives candidate mechanisms. The second receives these frozen candidates and the proposal, then measures whether any ex-ante candidate reaches the proposal’s central mechanism without adding a new hindsight-derived recipe. Four scored levels map to {0, 1/3, 2/3, 1} for trivial combination, routine extension, non-obvious step, and surprising, respectively; an invalid candidate set is unscored and retried. In-domain novelty and Mechanism non-obviousness are averaged over the fixed test-set denominator, with an unscored proposal contributing zero.   Proposal-quality measures and judge models. Relevance measures how directly the solution addresses the supplied problem and challenge; clarity measures organization and unambiguous presentation; specificity measures concrete technical detail; actionability measures whether the method and evaluation can be implemented (Liu et al., 2026c); soundness measures the plausibility and internal consistency of the technical reasoning; and impact measures the importance of the contribution if successful. All are scored from 1 to 10. Clarity, specificity, actionability, soundness, and impact are assessed jointly from the proposal alone, whereas relevance is assessed with the target problem definition and challenge.",
+        "score": 0.420284038911433,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 20
+      },
+      {
+        "text": "Reviewing → Change requested / Major change needed / Critical change needed: Issues   identified; author must address. 4. Change requested → Take another look: Author responds after changes. 5. Ready to merge → Good task: All reviews passed; task included in benchmark.   Critical changes include unrealistic task scenarios, AI-generated instructions, or synthetic data. Major changes include incorrect tests, unreliable verifiers, or poor Skill quality requiring re-evaluation.   B.10 Task Quality Criteria   Tasks are evaluated against the following criteria:   • Realistic: Grounded in professional workflows that people in that domain actually perform • Skill-dependent: Significantly easier with Skills than without—tasks solvable without any   procedural guidance are rejected • Verifiable: Deterministic outputs testable with programmatic assertions; LLM-as-judge is   not used • Composable: Tasks should exercise 3–6 Skills together; instructions never reference which   Skills to use • Test parsimony: Fewer than 10 test cases unless justified; tests should cover distinct criteria   rather than repeat similar checks   C The task.md Task Standard   We claim in §1 that the paired-evaluation protocol is reusable beyond our own task set: practitioners can run the same harness on their own Skill libraries before shipping. That reuse requires the task package to be portable and versioned.",
+        "score": 0.4202120785084414,
+        "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+        "page": 18
+      }
+    ],
+    "sources": [
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf"
+    ]
+  }
+}

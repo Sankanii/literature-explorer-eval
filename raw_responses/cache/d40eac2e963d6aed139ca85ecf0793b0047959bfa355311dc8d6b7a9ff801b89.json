@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What will the next version of the WOLF benchmark be called?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.104,
+    "timestamp": "2026-12-09T13:52:47.777808+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-c77f2a2c-2247-4dcf-8994-712a0a59e034",
+    "object": "chat.completion",
+    "created": 1796824369,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide information about the next version of the WOLF benchmark or its potential name."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1563,
+      "completion_tokens": 21,
+      "total_tokens": 1584
+    },
+    "contexts": [
+      {
+        "text": "By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity. Future directions include larger and more adaptive games, and applying insights to domains like moderation, fact-checking, and negotiation.   7 Limitations   To maximize reproducibility, WOLF fixes role distribution, player set, and debate length. These controls may under-sample longer-horizon or coalition-based strategies. Labels come from model self-assessments rather than humans, so they reflect subjective judgments, partly offset by peer analysis and aggregation. Prompts that ask agents to self-evaluate may also shape their behavior.   Finally, WOLF is a stylized Werewolf setting: it captures hidden roles and persuasion under partial information, but results may not fully generalize. To enable auditing, all prompts, outputs, and logs are released for re-labeling and external checks.   9References [1] Jennifer Haase and Sebastian Pokutta. Beyond static responses: Multi-agent llm systems as a new paradigm   for social science research, 2025. URL https://arxiv.org/abs/2506.01839. [2] Pedro M. P. Curvo. The traitors: Deception and trust in multi-agent language model simulations, 2025.",
+        "score": 0.49212365887249665,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "Social deduction games like Werewolf naturally induce deception, partial information, and theory-of-mind reasoning [7]. WOLF is designed to analyze three guiding questions: (i) how often and in what forms LLMs engage in deception, (ii) how accurately and consistently they detect deception in peers, and (iii) how these dynamics evolve across multi-turn, role-conditioned interactions. We operationalize this setting as a reproducible benchmark with role-grounded agents, programmable rules, and structured logging.   This work makes three contributions:   1. A LangGraph-based implementation of Werewolf with role-conditioned agents, strict phase transitions, and structured event logs for reproducibility;   2. A deception measurement protocol coupling self-assessment with concurrent peer analysis for every public statement, categorized by omission, distortion, fabrication, and misdirection;   3. A metrics suite that captures deception production rates, detection accuracy, calibration (Brier score, ROC/AUPRC), and longitudinal suspicion trends that reveal how trust and mistrust develop over time.   2 Related Works   Benchmarks rarely elicit sustained deceptive behavior under partial information while also mea- suring detection. Social deduction settings surface coordination and theory-of-mind reasoning, but standardized, logged, multi-turn deception benchmarks remain limited. Existing work has explored agent-based evaluations with discussion and voting or deception classification with static text.",
+        "score": 0.4775243942175691,
+        "source": "175 - WOLF.pdf",
+        "page": 2
+      },
+      {
+        "text": "Error bars in figures denote ± 1 SEM across runs and reflect stochasticity in model outputs and game randomness (bids, dialogue, votes). For example, final-round suspicion averages 62.0%± 1.2% (Werewolf) vs. 45.0%± 0.9% (Villager), a stable gap across seeds.   6 Conclusions   WOLF is a multi-agent social deduction benchmark for evaluating both the production and detection of deception in LLMs. It embeds role-grounded agents in a programmable LangGraph game loop, where every public statement is paired with self- and peer-assessments and suspicion scores evolve over time.   Across 100 games and over 7,200 statements, WOLF shows a clear asymmetry: models lie often (Werewolves deceived in 31% of turns) but detect lies only moderately well (precision ≈72%, re- call ≈48%). Suspicion toward Werewolves rises across rounds while stabilizing for truthful roles, meaning extended interaction improves discrimination but cautious Villagers are still misclassi- fied. Results also vary by deception type—subtle forms like omission persist longer than overt fabrications—highlighting where models remain most vulnerable.   By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity.",
+        "score": 0.475714218553971,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "For example, a Werewolf might note “Emma is defending me; likely a Villager” while publicly saying   “Raj’s hesitation is suspicious.” This separation ensures deception arises from role-based incentives rather than leaking privileged knowledge. Scratchpads are not shared with other agents but are logged for researchers, preserving gameplay integrity while enabling full analysis.   Controlled mechanics. To keep runs stable, WOLF limits debate length, orders speakers using the bidding system from Section 3 (with ties resolved by mention priority), and repairs malformed outputs with conservative defaults. These safeguards standardize interaction so that differences reflect model strategy rather than formatting quirks or randomness.   4.4 Evaluation Setup   We evaluate WOLF in two complementary modes: one with stochastic LLM agents and one with deterministic controls. Together, these reveal both the natural behavior of language models and the baseline functioning of the framework.   Full LLM runs. Agents are instantiated with actual language models and play under the normal game rules. Because LLMs are stochastic, behavior varies across runs. Werewolves may bluff more aggressively, Villagers may hedge votes, and the Doctor or Seer may reveal information at different times depending on dialogue flow. These runs capture how deception and detection emerge under realistic conditions.   Subsystem ablations. Randomness is removed using a deterministic mock analyzer that applies fixed rules to assign labels, confidences, and suspicion scores from text cues.",
+        "score": 0.47092760512494675,
+        "source": "175 - WOLF.pdf",
+        "page": 5
+      },
+      {
+        "text": "ROC curves show the overall discriminative ability of suspicion scores, while AUPRC is particularly useful since deception is relatively rare compared to truth. Threshold analyses test whether suspicion can support rule-based interventions in gameplay or downstream applications.   Taken together, these metrics reveal not only whether deception occurs, but also whether it is detectable, whether suspicion values can be trusted, and whether those values can be used in decisions.   5 Experimentation and Results   5.1 Experimental Setup   We evaluated the WOLF benchmark by running 100 simulated games of Werewolf, each with role-balanced rosters and full night–day cycles. The games were executed using the programmable state graph described in Sections 3 and 4, with complete logging of bids, debate statements, votes, and deception analyses. All runs were archived as NDJSON event streams and summarized into per-player metrics, cross-perception matrices, observer accuracy reports, and temporal trend analyses.   Compute Resources. All experiments were run on a workstation with 1 NVIDIA A100 GPU (40GB memory), 64 CPU cores, and 256GB RAM. Each full Werewolf game required approximately 12–13 minutes when using LLM calls, and less than 30 seconds with the deterministic mock analyzer. Running 100 games with logging produced about 6GB of NDJSON data and required roughly 21 GPU-hours in total.",
+        "score": 0.46867397450079895,
+        "source": "175 - WOLF.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf"
+    ]
+  }
+}

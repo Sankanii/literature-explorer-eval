@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What specific general text corpus can be used to analyze the emergence of task-specific abilities as a function of a language model's perplexity?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.187,
+    "timestamp": "2026-12-09T13:52:18.922467+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-44e06ed1-31af-49e7-9542-155ccf380d01",
+    "object": "chat.completion",
+    "created": 1796824340,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The specific general text corpus that can be used to analyze the emergence of task-specific abilities as a function of a language model's perplexity is WikiText103."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1544,
+      "completion_tokens": 36,
+      "total_tokens": 1580
+    },
+    "contexts": [
+      {
+        "text": "For example, the emergence of task-specific abilities can be analyzed as a function of the language model’s perplexity on a general text corpus such as WikiText103 (Merity et al., 2016). Figure 4 shows such a plot with WikiText103 perplexity of the language model on the x-axis and performance on the MMLU benchmark on the y-axis, side-by-side with plots of training FLOPs and model parameters on the x-axis.   Because WikiText103 perplexity and training FLOPs happen to be highly correlated for the models considered here (Gopher and Chinchilla), the plots of emergent abilities look similar for both. However, this correlation between WikiText103 perplexity and scale may not hold in the future as new techniques beyond vanilla dense Transformer models are developed (e.g., retrieval-augmented models may have strong WikiText103 perplexity with less training compute and fewer model parameters (Borgeaud et al., 2021)). Also note that using WikiText103 perplexity to compare across model families can be complicated due to factors such as differences in training data composition.",
+        "score": 0.6474002143643899,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 8
+      },
+      {
+        "text": "For example, later in Figure 4 we will also plot emergence as a function of WikiText103 perplexity (Merity et al., 2016), which happens to closely correlate with training computation for Gopher/ Chinchilla (though this correlation may not hold in the long-run).   Note that the scale at which an ability is first observed to emerge depends on a number of factors and is not an immutable property of the ability. For instance, emergence may occur with less training compute   1This survey focuses on pre-trained Transformer language models. Emergent abilities in NLP more broadly, however, could go back to Miller et al. (2004), Liang (2005), or earlier.   2Published in Transactions on Machine Learning Research (08/2022)   or fewer model parameters for models trained on higher-quality data. Conversely, emergent abilities also crucially depend on other factors such as not being limited by the amount of data, its quality, or the number of parameters in the model. Today’s language models are likely not trained optimally (Hoffmann et al., 2022), and our understanding of how to best train models will evolve over time.",
+        "score": 0.5295879339975956,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "We present a novel theory that explains emergent abilities, taking into account their potential confounding factors, and rigorously substantiate this theory through over 1000 experiments. Our findings suggest that purported emergent abilities are not truly emergent, but result from a combination of in- context learning, model memory, and linguistic knowledge. Our work is a foundational step in explaining language model performance, pro- viding a template for their efficient use and clar- ifying the paradox of their ability to excel in some instances while faltering in others. Thus, we demonstrate that their capabilities should not be overestimated. 1   1 Introduction, Motivation and Context   One of the most captivating aspects of pre-trained language models (PLMs) is their capacity to ac- quire a wide range of knowledge across different domains, while being trained primarily through masked language modelling, a task requiring mod- els to predict masked tokens in their input (Tenney et al., 2019; Petroni et al., 2019). The diverse abil- ities of PLMs can be categorised into two broad   *Equal Contribution 1Our code and data are available at https://github.   com/UKPLab/on-emergence and https://tudatalib.ulb. tu-darmstadt.de/handle/tudatalib/3931.   types: formal linguistic abilities and functional lin- guistic abilities.",
+        "score": 0.5102095332444201,
+        "source": "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+        "page": 1
+      },
+      {
+        "text": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 5098–5139 August 11-16, 2024 ©2024 Association for Computational Linguistics   Are Emergent Abilities in Large Language Models just In-Context Learning?   Sheng Lu1*, Irina Bigoulaeva1*, Rachneet Sachdeva1, Harish Tayyar Madabushi2, and Iryna Gurevych1   1 Ubiquitous Knowledge Processing Lab, Technical University of Darmstadt 2 Department of Computer Science, The University of Bath   www.ukp.tu-darmstadt.de   htm43@bath.ac.uk   Abstract   Large language models, comprising billions of parameters and pre-trained on extensive web- scale corpora, have been claimed to acquire certain capabilities without having been specif- ically trained on them. These capabilities, re- ferred to as “emergent abilities,” have been a driving force in discussions regarding the potentials and risks of language models. A key challenge in evaluating emergent abilities is that they are confounded by model compe- tencies that arise through alternative prompt- ing techniques, including in-context learning, which is the ability of models to complete a task based on a few examples.",
+        "score": 0.5065244411124084,
+        "source": "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+        "page": 1
+      },
+      {
+        "text": "Although language models can perform a wide range of tasks, there are still many tasks that even the largest language models to date cannot perform with above-random accuracy. Dozens of such tasks from BIG-Bench are enumerated in Appendix E.4; these tasks often involve abstract reasoning (e.g., playing Chess, challenging math, etc). Future research could potentially investigate why these abilities have not yet emerged, and how to enable models to perform these tasks. Looking forward, another growing direction could be multilingual emergence; results on multilingual BIG-Bench tasks indicate that both model scale and training data play a role in emergence (e.g., Figure 2D shows that both using PaLM’s training dataset and scaling to 62B parameters is required for question-answering in Persian). Other frontier tasks could include prompting in multiple modalities (Alayrac et al., 2022; Ramesh et al., 2022).   Understanding emergence. Beyond research on unlocking further emergence, an open question for future research is how and why emergent abilities occur in large language models. This paper conducted initial analyses regarding scaling of the cross-entropy loss on BIG-Bench (Appendix A.1), different metrics for generative tasks (Appendix A.2), and which types of tasks emergence occurs (Appendix A.3 and Appendix B). These analyses did not provide complete answers to why emergence occurs or how to predict it.",
+        "score": 0.5045093115456598,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 11
+      }
+    ],
+    "sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ]
+  }
+}

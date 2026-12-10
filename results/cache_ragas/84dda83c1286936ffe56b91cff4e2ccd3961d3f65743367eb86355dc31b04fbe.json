@@ -1,0 +1,16 @@
+{
+  "id": "RB-01",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "In a WOLF game, there are 8 players with the following roles: 4 Villagers, 2 Werewolves, 1 Seer, and 1 Doctor.",
+    "reference": "Question: how many playrs are in a WOLF game and wat roles do thay have?\nAnswer: Eight: four Villagers, two Werewolves, one Seer and one Doctor."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

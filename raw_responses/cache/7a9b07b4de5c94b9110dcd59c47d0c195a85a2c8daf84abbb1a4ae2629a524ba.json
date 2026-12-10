@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Agentic Context Engineering Evolving Contexts for Self-Improving Language Models"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.442,
+    "timestamp": "2026-12-09T15:55:58.157863+00:00"
+  },
+  "response": {
+    "query": "Agentic Context Engineering Evolving Contexts for Self-Improving Language Models",
+    "contexts": [
+      {
+        "text": "Published as a conference paper at ICLR 2026   AGENTIC CONTEXT ENGINEERING: EVOLVING CON- TEXTS FOR SELF-IMPROVING LANGUAGE MODELS   Qizheng Zhang1∗, Changran Hu2∗, Shubhangi Upasani2, Boyuan Ma2, Fenglu Hong2, Vamsidhar Kamanuru2, Jay Rainton2, Chen Wu2, Mengmeng Ji2, Hanchen Li3, Urmish Thakker2, James Zou1, Kunle Olukotun1   1Stanford University 2SambaNova Systems, Inc. 3UC Berkeley   {qizhengz,kunle}@stanford.edu changran_hu@berkeley.edu   § ace-agent/ace � ace-agent.github.io ∗Equal contribution.   ABSTRACT   Large language model (LLM) applications such as agents and domain-specific reasoning increasingly rely on context adaptation: modifying inputs with instruc- tions, strategies, or evidence, rather than weight updates. Prior approaches im- prove usability but often suffer from brevity bias, which drops domain insights for concise summaries, and from context collapse, where iterative rewriting erodes details over time.",
+        "score": 0.7590978529779366,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Glm-5.1, April 2026. URL https://huggingface.co/zai-org/GLM-5.1.   [45] Qizheng Zhang, Changran Hu, Shubhangi Upasani, Boyuan Ma, Fenglu Hong, Vamsidhar Kamanuru, Jay Rainton, Chen Wu, Mengmeng Ji, Hanchen Li, Urmish Thakker, James Zou, and Kunle Olukotun. Agentic context engineering: Evolving contexts for self-improving language models. In The Fourteenth International Conference on Learning Representations, 2026. URL https://openreview.net/forum?id=eC4ygDs02R.",
+        "score": 0.6373995739123999,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 12
+      },
+      {
+        "text": "We introduce ACE (Agentic Context Engineering), a frame- work that treats contexts as evolving playbooks that accumulate, refine, and orga- nize strategies through a modular process of generation, reflection, and curation. ACE prevents collapse with structured, incremental updates that preserve detailed knowledge and scale with long-context models. Across agent and domain-specific benchmarks, ACE optimizes contexts both offline (e.g., system prompts) and on- line (e.g., agent memory), consistently outperforming strong baselines: +10.6% on agents and +8.6% on finance, while significantly reducing adaptation latency and rollout cost. Notably, ACE could adapt effectively without labeled supervision and instead by leveraging natural execution feedback. On the AppWorld leader- board, ACE matches the top-ranked production-level agent on the overall average and surpasses it on the harder test-challenge split, despite using a smaller open- source model.",
+        "score": 0.5860811552479543,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Thus, instead of compressing away domain-specific heuristics and tactics, contexts should preserve them, allowing the model to decide what matters during inference time.   To address these limitations, we introduce ACE (Agentic Context Engineering), a framework for comprehensive context adaptation in both offline settings (e.g., system prompt optimization) and online settings (e.g., test-time memory adaptation). Rather than compressing contexts into distilled summaries, ACE treats them as evolving playbooks that accumulate and organize strategies over time. By design, ACE incorporates a modular workflow of generation, reflection, and curation, while adding structured, incremental updates guided by a grow-and-refine principle. This design preserves detailed, domain-specific knowledge, prevents context collapse, and yields contexts that remain comprehensive and scalable throughout adaptation.   We evaluate ACE on two categories of LLM applications that most benefit from comprehensive, evolving contexts: (1) agents (Trivedi et al., 2024), which require multi-turn reasoning, tool use, and environment interaction, where accumulated strategies can be reused across episodes; and (2) domain-specific benchmarks, which demand specialized tactics and knowledge, like financial anal- ysis (Loukas et al., 2022; Wang et al., 2025a). Our key findings are:   • ACE consistently outperforms strong baselines, yielding average gains of 10.6% on agents and 8.6% on domain-specific benchmarks, across both offline and online adaptation settings.",
+        "score": 0.5630314050155898,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": ".   • ACE is able to construct effective contexts without labeled supervision, instead leveraging execu- tion feedback and environment signals, key ingredients for self-improving LLMs and agents.   • On the AppWorld benchmark leaderboard (AppWorld), ACE surpasses the top-1-ranked production-level agent IBM-CUGA (Marreed et al., 2025) (powered by GPT-4.1) while using an open-source model (DeepSeek-V3.1).   2Published as a conference paper at ICLR 2026   • ACE requires significantly fewer rollouts and achieves lower adaptation latency than existing adaptive methods, demonstrating that scalable self-improvement can be achieved with both higher accuracy and lower cost.   2 BACKGROUND AND MOTIVATION   2.1 CONTEXT ADAPTATION   Context adaptation (or context engineering) refers to methods that improve model behavior by con- structing or modifying inputs to an LLM, rather than altering its weights. The current state of the art leverages natural language feedback (Shinn et al., 2023; Yuksekgonul et al., 2025; Agrawal et al., 2025). In this paradigm, a language model inspects the current context along with signals such as execution traces, reasoning steps, or validation results, and generates natural language feedback on how the context should be revised.",
+        "score": 0.5520859593715114,
+        "source": "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+        "page": 2
+      }
+    ]
+  }
+}

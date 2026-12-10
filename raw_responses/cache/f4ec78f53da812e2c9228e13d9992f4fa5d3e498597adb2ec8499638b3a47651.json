@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many more unique items does it obtain than prior methods?"
+      }
+    ]
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.597,
+    "timestamp": "2026-12-09T15:51:38.706171+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-b83424eb-88e6-4001-8a28-9db928e06c2d",
+    "object": "chat.completion",
+    "created": 1796831500,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide specific information on how many more unique items the method obtains compared to prior methods. However, it does mention that the system generated about 5,000 unique scientific ideas, which is a significant number compared to prior methods."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 52,
+      "total_tokens": 1675
+    },
+    "contexts": [
+      {
+        "text": "Its key decision rules follow from the structure of the problem, making the underlying assumptions and expected effects easier to test. In comparison, baseline methods introduce plausible control rules with weaker justification for why those rules address the failure.   5.3 Q2: HowMuch Does Each Element Contribute?   Sub-agent contributions. We first measure how much each sub-agent contributes to novelty. Figure 3(a–b) compares three configurations: the Report Writer alone (the minimal setup that can write a proposal), the Report Writer with the Gap Finder, and the full pipeline, which adds the Innovator. Each added sub-agent raises both All and Cutoff novelty scores, and the weaker backbone (Gemma-4-31B) benefits more from the pipeline. Identifying research gaps first and then innovating on them helps the system reach ideas that are hard to derive from the problem statement alone.   Innovator retrieval scope. We next vary the Innovator’s retrieval scope, comparing same-domain retrieval with cross-domain retrieval. As in Table 1, we measure novelty against three scopes of literature. We add a fourth, stricter measure, Mechanism non-obviousness: we prompt Qwen3.6-27B to independently derive candidate solutions from close prior work and score the proposal’s novelty against these derived solutions. As Figure 3(c) shows, cross-domain retrieval improves every novelty measure: All (+5.3%), Cutoff (+3.7%), and   8All",
+        "score": 0.4406979544439182,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 8
+      },
+      {
+        "text": "Discovery techniques rely on high-temperature sampling over uncertain LLM token distributions to open-ended queries, which drives the apparent creativity of LLMs. Given that LLM variance forms a basis of many discovery techniques, some variance between independent runs can be hard to avoid. To achieve a stable estimate of some discovery techniques e.g. vanilla autoresearch (Karpathy, 2026), a researcher might have to run it over 5 times for some tasks. Even more so, we have have observed that the number of independent runs needed to achieve a stable estimate can be task-specific. However, running discovery techniques multiple times is infeasibly expensive when using frontier models, which are important to use since they discover better solutions than cheaper models and they exhibit unique behaviors a technique might rely on. For instance, just one run of all three approaches on our 15 task benchmark cost ∼$1700 worth of Opus 4.6 credits.   In light of the costliness of these techniques, the number of independent runs should be part of the recommended use of a discovery technique. This recommendation is crucial for both users and researchers to know how to allocate their budget to independent runs when using and reproducing a technique. For example, given a $50 budget of frontier model credits per task, a technique should inform users whether splitting it into 3 runs of $17 or doing 1 long $50 run will achieve the most representative results.",
+        "score": 0.43839925630131044,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 15
+      },
+      {
+        "text": "Consuming over 20,000 GPU hours, the system generated about 5,000 unique scientific ideas and experimentally validated approximately 1100 of them, ultimately surpassing human-designed state-of-the-art (SOTA) methods on three frontier AI tasks by 183.7%, 1.9%, and 7.9%. This work provides the first large-scale evidence of an AI achieving discoveries that progressively surpass hu- man SOTA on scientific tasks, producing valuable findings that genuinely push the frontier of scientific discovery.   2019 2020 2021 2022 2023 2024 2025 1 5 10 15 0.61   0.65   0.70   0.75   0.80   0.85   0.90   RA ID   d at   as et   P er   fo rm   an ce   ( AU   RO C   Sc or   e)   RoBERTa-base   RADAR NeurIPS 2023   Log-Perplexity ACL 2019   Log-Rank ACL 2020   LRR EMNLP 2023   Fast-Detect ICLR 2024   Binoculars ICML 2024   Glimpse ICLR 2025   T-Detect   TDT PA-Detect   3 days: Optimized 2-year-old baseline, approaching Zero-shot SoTA   11",
+        "score": 0.4380069538223858,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 1
+      },
+      {
+        "text": "Claw ResearchAgent CycleResearcher SciAgents AI-Researcher DeepScientist IdeaScientist-Base IdeaScientist-Trained   (a) Novelty across research domains   0 50 100 Paired win rate (%)   IdeaScientist-Base   AutoResearchClaw   Dr. Claw   ResearchAgent   CycleResearcher   SciAgents   AI-Researcher   DeepScientist   C om   pa ris   on sy   st em   57   92   81   92   75   88   75   43   (b) IdeaScientist-Trained vs. each system   Figure 2 Proposal-level results. (a) Proposal novelty across research domains for different systems on Qwen3.6-27B; the number of test papers per domain is given in parentheses. (b) Human paired win rate of IdeaScientist-Trained against each system on matched papers. Quality averages all seven dimensions, and error bars show bootstrap 95% confidence intervals.   On that backbone, the gain holds against all literature (+8.4%), against pre-cutoff literature (+8.6%), and most strongly against same-domain literature (+48.0%). Being novel relative to a proposal’s own research area requires thinking outside that area’s established approaches; this is arguably the hardest form of novelty, and it is where our method stands strongest.",
+        "score": 0.42775328114183286,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 8
+      },
+      {
+        "text": "The autonomous research process is characterized by a vast ex- ploratory funnel where promising ideas are exceptionally rare. Across the three tasks, DeepScientist generate over 5,000 unique ideas, yet only about 1,100 are deemed worthy of experimental valida- tion by the system’s selection mechanism, and a mere 21 ultimately result in scientific progress. An ablation study underscores the criticality of this selection process: without it, randomly sampling 100 ideas for each task and testing them yields a success rate of effectively zero. With our selection strategy, the success rate rises to approximately 1-3%, demonstrating that while still low, intelligent filtering is essential. The low success rate is not merely a matter of failed hypotheses; analysis by human experts on a sample of failed trials reveals that approximately 60% were terminated prema- turely due to implementation errors, while the vast majority of the remaining 40% simply offered no performance improvement or caused a regression.",
+        "score": 0.4241930057625487,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 8
+      }
+    ],
+    "sources": [
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ]
+  }
+}

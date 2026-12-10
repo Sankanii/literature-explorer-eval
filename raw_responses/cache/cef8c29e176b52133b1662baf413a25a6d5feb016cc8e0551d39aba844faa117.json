@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Agentless"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.924,
+    "timestamp": "2026-12-09T15:55:55.103612+00:00"
+  },
+  "response": {
+    "query": "Agentless",
+    "contexts": [
+      {
+        "text": "Additionally, on Sept. 12th 2024, OpenAI just released the new o1 model family and also adopted Agentless as the top approach to showcase their performance on SWE-bench [OpenAI 2024c]. In the future, we plan to further address this threat by evaluating Agentless on other benchmarks.   8 Conclusion   We propose Agentless? an agentless approach to automatically tackle software development problems. Agentless uses a simple three phase approach of localization, repair, and patch valida- tion. Compared to prior agent-based approaches, Agentless deliberately disallows the LLM for autonomous tool usage or planning. Our evaluation on the popular SWE-bench Lite benchmark demonstrates that Agentless can achieve the highest performance compared with other open- source techniques while at the same time minimizing the cost. Furthermore, we perform a detailed classification of problems in SWE-bench Lite to not only offer new insights but to construct a more rigorous benchmark of SWE-bench Lite-? after removing problematic problems.   Acknowledgments   This project was supported, in part, by NSF grant CCF-2131943, Kwai Inc, and Two Sigma Invest- ments, LP. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the sponsors. This work was also partly supported by an Amazon Science Ph.D. Fellowship.",
+        "score": 0.5971771896983296,
+        "source": "045 - Agentless.pdf",
+        "page": 20
+      },
+      {
+        "text": ", which removes such problematic problems, and serves as a more rigorous benchmark to evaluate the ability to solve real-world software development challenges. Overall, in an era focused on achieving top placements on leaderboards, our work highlights the overlooked potential of a simplistic, cost-effective technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction. Contributions. In this work, we make the following contributions: ? An agentless approach. We propose Agentless, an agentless approach to automatically solve software development problems. Agentless leverages LLM-empowered prompting-based and embedding-based retrieval to perform hierarchical localization. During repair, Agentless samples multiple candidate patches in a simple diff format for efficient patch generation. Agentless then generates reproduction tests to verify that the issue has been resolved. Finally, Agentless lever- ages both regression tests and generated reproduction tests to select the final submission patch.   ? Extensive evaluation.We evaluate Agentless on the popular SWE-bench Lite dataset com- paring against state-of-the-art agent-based approaches. Our results show that Agentless is   Proc. ACM Softw. Eng., Vol. 2, No. FSE, Article FSE037.",
+        "score": 0.580673441691318,
+        "source": "045 - Agentless.pdf",
+        "page": 3
+      },
+      {
+        "text": "an agentless approach to automatically resolve software development issues. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation,without letting theLLMdecide futureactionsoroperatewithcomplex tools.Our results on thepopular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents at the time of paper submission! Agentless also achievesmore than 50% solve ratewhen usingClaude 3.5 Sonnet on the new SWE-benchVerified benchmark. In fact,Agentless has already been adopted byOpenAI as the go-to approach to showcase the real-world coding performance of both GPT-4o and the new o1 models; more recently, Agentless has also been used by DeepSeek to evaluate their newest DeepSeek V3 and R1 models. Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patches or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-? by excluding such problem- atic issues to performmore rigorous evaluation and comparison. Our work highlights the currently overlooked potential of a simplistic, cost-effective technique in autonomous software development.",
+        "score": 0.5655097746956088,
+        "source": "045 - Agentless.pdf",
+        "page": 1
+      },
+      {
+        "text": "Furthermore, SpecRover also attempts to generate reproduction tests to reproduce the original issue used to select the final patch. In addition to these highlighted examples, there has been a plethora of other agent-based approaches developed in both open-source [AppMap 2024; Gauthier 2024; RepoGraph 2024; Zhang et al. 2024d] and close-source/commercial products [Amazon 2024; Bouzenia et al. 2024; Chen et al. 2024; Codestory 2024; Factory 2024; Gru 2024; Honeycomb 2024; IBM 2024; Isoform 2024; Lingma 2024; Liu et al. 2024c; Ma et al. 2024; MentatBot 2024; OpenCSG 2024; SuperCoder 2024].   Compared to these agent-based techniques, Agentless offers a simplistic, interpretable, and cost- effective solution to tackle real-world software engineering issues. Different from agent-based tools, Agentless contains well-defined stages of localization, repair, and patch validation without letting the LLM agent decide future actions or use complex tools. Agentless demonstrates for the first   Proc. ACM Softw. Eng., Vol. 2, No. FSE, Article FSE037.",
+        "score": 0.5517706076696409,
+        "source": "045 - Agentless.pdf",
+        "page": 4
+      },
+      {
+        "text": "Different from prior autonomous agent-based tools that involve complex interactions with the environment, Agentless uses a simplistic three-phase approach to localize, repair, and validate without relying on any agents for decision-making. By conducting localization in a hierarchical manner, Agentless can efficiently and effectively compute the fine-grained locations for editing. Agentless then performs repair by sampling multiple patches using a simple diff format. Agentless?s patch validation approach can further aid the patch selection process by producing reproduction tests that can help verify if the issue is fixed.   4 Experimental Setup   Datasets.We evaluate Agentless and baselines using the popular SWE-bench dataset [Jimenez et al. 2024a] to test the ability to solve real-world software engineering issues. Each problem in SWE-bench requires submitting a patch to solve the underlying issue described in the input issue description. In particular, we focus on the widely used SWE-bench Lite version [Lite 2024], containing 300 self-contained problems with better quality. Furthermore, we also conduct a detailed study (Section 6.1) on the SWE-bench Lite benchmark to not only demonstrate potential issues and biases, but also produce a more rigorous filtered set of problems for better evaluation. Implementation.We implement Agentless using GPT-4o (gpt-4o-2024-05-13) [OpenAI 2024a].",
+        "score": 0.5469990590576622,
+        "source": "045 - Agentless.pdf",
+        "page": 10
+      }
+    ]
+  }
+}

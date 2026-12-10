@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which AI agent framework will be the most popular in 2030?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.156,
+    "timestamp": "2026-12-09T13:52:48.454305+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-95957375-4a32-4853-bf2a-0c50d58d1aab",
+    "object": "chat.completion",
+    "created": 1796824369,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 7,
+      "total_tokens": 1739
+    },
+    "contexts": [
+      {
+        "text": "Regardless of the architecture selected, the best performing agent systems tend to incorporate at least one of the following approaches: well defined system prompts, clear leadership and task division, dedicated reasoning / planning- execution - evaluation phases, dynamic team structures, human or agentic feedback, and intelligent message filtering. Architectures that leverage these techniques are more effective across a variety of benchmarks and problem types.   While the current state of AI-driven agents is promising, there are notable limitations and areas for future improvement. Challenges around comprehensive agent benchmarks, real world applicability, and the mitigation of harmful language model biases will need to be addressed in the near-term to enable reliable agents. By examining the progression from static language models to more dynamic, autonomous agents, this survey aims to provide a holistic understanding of the current AI agent landscape and offer insight for those building with existing agent architectures or developing custom agent architectures.   11References   [1] Timo Birr et al. AutoGPT+P: Affordance-based Task Planning with Large Language Models. arXiv:2402.10778 [cs] version: 1. Feb. 2024. URL: http://arxiv.org/abs/2402.10778.   [2] Weize Chen et al. AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors. arXiv:2308.10848 [cs]. Oct. 2023.",
+        "score": 0.5202575807797487,
+        "source": "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+        "page": 11
+      },
+      {
+        "text": "THE LANDSCAPE OF EMERGING AI AGENT ARCHITECTURES FOR REASONING, PLANNING, AND TOOL CALLING: A SURVEY   Tula Masterman* Neudesic, an IBM Company   tula.masterman@neudesic.com   Sandi Besen* IBM   sandi.besen@ibm.com   Mason Sawtell* Neudesic, an IBM Company   mason.sawtell@neudesic.com   * Denotes Equal Contribution   Alex Chao Microsoft   achao@microsoft.com   ABSTRACT   This survey paper examines the recent advancements in AI agent implementations, with a focus on their ability to achieve complex goals that require enhanced reasoning, planning, and tool execution capabilities. The primary objectives of this work are to a) communicate the current capabilities and limitations of existing AI agent implementations, b) share insights gained from our observations of these systems in action, and c) suggest important considerations for future developments in AI agent design. We achieve this by providing overviews of single-agent and multi-agent architectures, identifying key patterns and divergences in design choices, and evaluating their overall impact on accomplishing a provided goal. Our contribution outlines key themes when selecting an agentic architecture, the impact of leadership on agent systems, agent communication styles, and key phases for planning, execution, and reflection that enable robust AI agent systems.",
+        "score": 0.4976584517643555,
+        "source": "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+        "page": 1
+      },
+      {
+        "text": "• Smolagent (Roucher et al., 2025) is a lightweight library designed to facilitate the development and implementation of AI agents that can think and operate using code. It emphasizes simplicity and efficiency, enabling users to create multi-agent systems with minimal code. Smolagent’s architecture allows for smart threading, dependency management, and context sharing, making it ideal for orchestrating complex tasks. By providing a streamlined framework, Smolagent serves as a foundational model for evaluating the performance and capabilities of more advanced agent-based systems in various applications.   • OAgents (Zhu et al., 2025) is a modular multi-agent framework that conducts a thorough empirical study of key agent components (planning, memory, tool use, test-time scaling) on benchmarks such as GAIA and BrowseComp. It delivers great performance among open-source agent frameworks. Importantly, OAgents builds on the lightweight agentience model provided by Smolagent (which emphasises code-based agent orchestration and minimal overhead) and extends it with fine-grained task decomposition, dynamic workflow adaptation, multi-source web browsing and more extensive tool and memory modules.   • AWorld (Yu et al., 2025) is an open-source framework for large-scale agent–environment interac- tion, designed to operationalize the “learning from practice” paradigm in agentic AI.",
+        "score": 0.4963113921182257,
+        "source": "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+        "page": 18
+      },
+      {
+        "text": "Comput. Sci., 2025, 0(0): 1–42   2021-1 2022-1 2023-2 2023-4 2023-6 2023-8   Time （Year-Month）   N um   b er o f P ap er s （ cu m ul at ed ）   WebGPT 2021-12   Generative Agent 2023-4 Voyager 2023-5   ToolBench 2023-7   AgentSims 2023-8   Tool Agent   Simulation Agent   General Agent   Embodied Agent   TALM 2022-5   HuggingGPT 2023-3   Game Agent   CoT 2022-1   Web Agent   WebShop 2022-7   Inner Monologue 2022-7   DEPS 2023-2   Toolformer 2023-2   AutoGPT 2023-3 Assistant Agent   AgentGPT 2023-4 RecAgent 2023-6   GITM 2023-5   ToT 2023-5   MIND2WEB 2023-6   CO-LLM 2023-7   ChatDev 2023-7   Fig. 1 Illustration of the growth trend in the field of LLM-based autonomous agents.",
+        "score": 0.49235129477303213,
+        "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Table 1 and Figure 1 summarize performance across all 16 benchmarks. OctoTools achieves con- sistent gains, outperforming zero-shot and CoT base- lines by 9.3% and 7.7% on average, respectively. OctoToolsbase also demonstrates improvements over zero-shot (4.2%) and CoT (2.6%), indicating that our framework’s step-by-step reasoning contributes signif- icantly to performance, independent of external tool integration. Figure 16 visualizes gains over zero-shot. Detailed analyses of these gains are presented in §3.4.   3.3 Comparisons with Other Agent Frameworks In addition, we compare three commonly used gen- eral AI agent frameworks: GPT-Functions (OpenAI, 2023a), LangChain (LangChain, 2024), and Auto- Gen (AutoGen, 2024). GPT-Functions enables GPT-   Datasets AutoGen GPT-Functions LangChain OctoTools   AlgoPuzzleVQA 44.0 ±1.0 44.5 ±0.5 42.7 ±2.8 48.7 ±0.3 Hallusion-VD 52.7 ±4.7 57.0 ±1.7 53.7 ±3.1 63.3 ±2.9 Puzzle VQA 40.0 ±2.3 52.5",
+        "score": 0.49175242985942574,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf"
+    ]
+  }
+}

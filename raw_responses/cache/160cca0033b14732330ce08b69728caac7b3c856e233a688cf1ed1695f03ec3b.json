@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Kimi K2.5 Visual Agentic Intelligence"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.951,
+    "timestamp": "2026-12-09T15:55:39.587782+00:00"
+  },
+  "response": {
+    "query": "Kimi K2.5 Visual Agentic Intelligence",
+    "contexts": [
+      {
+        "text": "KIMI K2.5: VISUAL AGENTIC INTELLIGENCE   TECHNICAL REPORT OF KIMI K2.5   Kimi Team   ABSTRACT   We introduce Kimi K2.5, an open-source multimodal agentic model designed to advance general agentic intelligence. K2.5 emphasizes the joint optimization of text and vision so that two modali- ties enhance each other. This includes a series of techniques such as joint text-vision pre-training, zero-vision SFT, and joint text-vision reinforcement learning. Building on this multimodal foun- dation, K2.5 introduces Agent Swarm, a self-directed parallel agent orchestration framework that dynamically decomposes complex tasks into heterogeneous sub-problems and executes them con- currently. Extensive evaluations show that Kimi K2.5 achieves state-of-the-art results across various domains including coding, vision, reasoning, and agentic tasks. Agent Swarm also reduces latency by up to 4.5× over single-agent baselines. We release the post-trained Kimi K2.5 model checkpoint1 to facilitate future research and real-world applications of agentic intelligence.   Figure 1: Kimi K2.5 main results.   1 Introduction   Large Language Models (LLMs) are rapidly evolving toward agentic intelligence.",
+        "score": 0.745605232155246,
+        "source": "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "page": 1
+      },
+      {
+        "text": "Figure 1: Kimi K2.5 main results.   1 Introduction   Large Language Models (LLMs) are rapidly evolving toward agentic intelligence. Recent advances, such as GPT- 5.2 [41], Claude Opus 4.5 [6], Gemini 3 Pro [20], and Kimi K2-Thinking [1], demonstrate substantial progress in agentic capabilities, particularly in tool calling and reasoning. These models increasingly exhibit the ability to decom- pose complex problems into multi-step plans and to execute long sequences of interleaved reasoning and actions.   1https://huggingface.co/moonshotai/Kimi-K2.5   ar X   iv :2   60 2.   02 27   6v 2   [ cs   .C L   ] 7   A ug   2 02   6         https://huggingface.co/moonshotai/Kimi-K2.5        https://arxiv.org/abs/2602.02276v2Kimi K2.5 TECHNICAL REPORT   In this report, we introduce the training methods and evaluation results of Kimi K2.5. Concretely, we improve the training of K2.5 over previous models in the following two key aspects.   Joint Optimization of Text and Vision.",
+        "score": 0.6069626697620387,
+        "source": "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "page": 1
+      },
+      {
+        "text": "On basic visual perception benchmarks BLINK (78.9%) and MMVP (87.0%), we also observe competitive performance of Kimi K2.5, demonstrating its robust real-world visual perceptions.   Video Understanding Kimi K2.5 achieves state-of-the-art performance across diverse video understanding tasks. It attains 86.6% on VideoMMMU and 80.4% on MMVU, rivaling frontier leaderships. With the context-compression and dense temporal understanding abilities of MoonViT-3D, Kimi K2.5 also establishes new global SOTA records in long-video comprehension with 75.9% on LVBench and 79.8% on LongVideoBench by feeding over 2,000 frames, while demonstrating robust dense-motion understanding at 70.4% on the highly-dimensional MotionBench.   Computer-Use Capability Kimi K2.5 demonstrates state-of-the-art computer-use capability on real-world tasks. On the computer-use benchmark OSWorld-Verified [72, 73], it achieves a 63.3% success rate relying solely on GUI actions without external tools.",
+        "score": 0.5986745259008058,
+        "source": "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "page": 13
+      },
+      {
+        "text": "It achieves strong performance across a broad range of agentic and frontier benchmarks, including state-of-the-art results in visual-to-code generation (image/video-to-code) and real- world software engineering in our internal evaluations, while scaling both the diversity of specialized agents and the degree of parallelism. To accelerate community progress toward General Agentic Intelligence, we open-source our post-trained checkpoints of Kimi K2.5, enabling researchers and developers to explore, refine, and deploy scalable agentic intelligence.   2 Joint Optimization of Text and Vision   Kimi K2.5 is a native multimodal model built upon Kimi K2 through large-scale joint pre-training on approximately 15 trillion mixed visual and text tokens. Unlike vision-adapted models that compromise either linguistic or visual capabilities, our joint pre-training paradigm enhances both modalities simultaneously. This section describes the multimodal joint optimization methodology that extends Kimi K2 to Kimi K2.5.   2.1 Native Multimodal Pre-Training   A key design question for multimodal pre-training is: Given a fixed vision-text token budget, what is the optimal vision-text joint-training strategy.",
+        "score": 0.5877782035225108,
+        "source": "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "page": 2
+      },
+      {
+        "text": "On LiveCodeBench v6, Kimi K2.5 reaches 85.0%, surpassing DeepSeek-V3.2 (83.3%) and Claude Opus 4.5 (82.2%), highlighting its robustness on live, continuously updated coding challenges. On TerminalBench 2.0, PaperBench, and SciCode, it scores 50.8%, 63.5%, and 48.7% respectively, demonstrating stable competition-level performance in automated software engineering and problem solving across diverse domains. In addition, K2.5 attains a score of 41.3 on CyberGym, on the task of finding previously discovered vulnerabilities in real open-source software projects given only a high-level description of the weakness, further underscoring its effectiveness in security-oriented software analysis.   Agentic Capabilities Kimi K2.5 establishes new state-of-the-art performance on complex agentic search and brows- ing tasks. On BrowseComp, K2.5 achieves 60.6% without context management techniques, 74.9% with Discard-all context management [14] — substantially outperforming GPT-5.2’s reported 65.8%, Claude Opus 4.5 (37.0%) and Gemini 3 Pro (37.8%). Similarly, WideSearch reaches 72.7% on item-f1.",
+        "score": 0.5684498953461877,
+        "source": "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "page": 11
+      }
+    ]
+  }
+}

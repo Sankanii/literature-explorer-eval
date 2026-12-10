@@ -1,0 +1,145 @@
+69 questions eligible (expected_behavior=answer, with reference)
+Judge: azsydsttjnlbfjbgqnwd  Embeddings: sxnzyzvwqxurdogkfxoe  Workers: 4
+
+  SHC-035  faithfulness         0.667
+  SHC-035  answer_relevancy     0.910
+  SHC-035  context_precision    1.000
+  SHC-035  context_recall       1.000
+  SHF-033  factual_correctness  0.000  tries [0.67, 0.0, 0.0]
+  SHC-036  faithfulness         0.625
+  SHC-032  factual_correctness  0.220  tries [0.55, 0.22, 0.0]
+  SHC-036  answer_relevancy     0.983
+  SHC-036  context_recall       1.000
+  SHC-036  context_precision    0.887
+  SHC-034  factual_correctness  0.460  tries [0.4, 0.67, 0.46]
+  SHC-037  answer_relevancy     0.986
+  SHC-035  factual_correctness  0.670  tries [0.8, 0.67, 0.67]
+  SHC-037  context_recall       1.000
+  SHC-037  context_precision    1.000
+  SHC-037  faithfulness         0.778
+  SHF-038  answer_relevancy     0.982
+  SHF-038  faithfulness         1.000
+  SHF-038  context_recall       1.000
+  SHF-038  context_precision    0.500
+  SHC-036  factual_correctness  0.670  tries [0.67, 0.67, 0.8]
+  SHC-038  answer_relevancy     0.979
+  SHC-038  faithfulness         1.000
+  SHC-038  context_recall       1.000
+  SHC-038  context_precision    1.000
+  SHF-038  factual_correctness  0.800  tries [0.67, 1.0, 0.8]
+  SHC-039  answer_relevancy     0.948
+  SHC-037  factual_correctness  0.800  tries [0.57, 0.8, 0.86]
+  SHC-039  context_precision    1.000
+  SHC-039  context_recall       1.000
+  SHC-039  faithfulness         1.000
+  SHF-040  faithfulness         1.000
+  SHF-040  answer_relevancy     0.000
+  SHF-040  context_recall       0.000
+  SHF-040  context_precision    0.000
+  SHC-038  factual_correctness  0.400  tries [0.4, 0.4, 0.4]
+  SHC-040  faithfulness         1.000
+  SHC-040  answer_relevancy     0.000
+  SHC-040  context_recall       0.000
+  SHF-040  factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  SHC-040  context_precision    0.250
+  MH-001   answer_relevancy     0.972
+  MH-001   context_precision    0.250
+  SHC-040  factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  MH-001   context_recall       0.500
+  SHC-039  factual_correctness  0.400  tries [0.43, 0.4, 0.29]
+  MH-004   faithfulness         0.000
+  MH-004   answer_relevancy     0.000
+  MH-001   faithfulness         0.722
+  MH-004   context_recall       0.333
+  MH-004   context_precision    1.000
+  MH-006   faithfulness         1.000
+  MH-006   answer_relevancy     0.000
+  MH-006   context_recall       0.000
+  MH-004   factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  MH-006   context_precision    0.000
+  MH-007   answer_relevancy     0.897
+  MH-007   context_precision    0.333
+  MH-007   context_recall       0.500
+  MH-007   faithfulness         0.900
+  MH-006   factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  MH-009   answer_relevancy     0.987
+  MH-001   factual_correctness  0.470  tries [0.44, 0.47, 0.55]
+  MH-009   context_recall       0.500
+  MH-009   context_precision    0.000
+  MH-009   faithfulness         0.875
+  MH-011   faithfulness         0.625
+  MH-011   answer_relevancy     0.955
+  MH-011   context_recall       1.000
+  MH-007   factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  MH-011   context_precision    0.887
+  MH-012   faithfulness         0.500
+  MH-012   answer_relevancy     0.000
+  MH-012   context_recall       0.500
+  MH-012   context_precision    0.000
+  MH-009   factual_correctness  0.220  tries [0.18, 0.22, 0.25]
+  MH-015   answer_relevancy     0.960
+  MH-012   factual_correctness  0.000  tries [0.0, 0.0, 0.0]
+  MH-015   faithfulness         0.870
+  MH-015   context_recall       0.500
+  MH-015   context_precision    0.250
+  RB-01    faithfulness         1.000
+  MH-011   factual_correctness  0.750  tries [0.67, 0.75, 0.8]
+  RB-01    answer_relevancy     0.955
+  RB-01    context_recall       1.000
+  RB-01    context_precision    1.000
+  RB-02    faithfulness         0.200
+  RB-02    answer_relevancy     0.953
+  RB-02    context_recall       1.000
+  RB-02    context_precision    0.700
+  RB-01    factual_correctness  1.000  tries [1.0, 1.0, 1.0]
+  RB-03    faithfulness         0.500
+  RB-03    answer_relevancy     0.918
+  RB-03    context_recall       1.000
+  RB-03    context_precision    0.333
+  RB-02    factual_correctness  1.000  tries [1.0, 1.0, 1.0]
+  RB-05    faithfulness         1.000
+  RB-05    answer_relevancy     0.878
+  RB-05    context_recall       1.000
+  RB-05    context_precision    1.000
+  RB-06    faithfulness         1.000
+  RB-03    factual_correctness  0.670  tries [0.67, 0.8, 0.67]
+  RB-06    answer_relevancy     0.956
+  RB-06    context_recall       0.500
+  MH-015   factual_correctness  0.190  tries [0.22, 0.19, 0.13]
+  RB-10    faithfulness         1.000
+  RB-06    context_precision    0.833
+  RB-10    answer_relevancy     0.954
+  RB-10    context_recall       1.000
+  RB-10    context_precision    0.500
+  RB-05    factual_correctness  0.400  tries [0.4, 0.29, 0.4]
+  RB-06    factual_correctness  0.500  tries [0.5, 0.5, 0.5]
+  RB-10    factual_correctness  1.000  tries [1.0, 1.0, 0.67]
+
+=== Average per metric (NaN excluded) ===
+faithfulness           0.820
+answer_relevancy       0.838
+context_precision      0.691
+context_recall         0.809
+factual_correctness    0.518
+source_hit             0.942
+
+=== Average per question_type ===
+                        n  faithfulness  answer_relevancy  context_precision  context_recall  factual_correctness  source_hit
+question_type                                                                                                                
+multi_hop               8         0.686             0.596              0.340           0.479                0.204       1.000
+robustness              6         0.783             0.936              0.728           0.917                0.762       1.000
+single_hop_conceptual  30         0.848             0.867              0.768           0.817                0.507       0.933
+single_hop_factual     25         0.838             0.858              0.703           0.880                0.575       0.920
+
+=== FactualCorrectness judge noise (3 tries per question) ===
+  average spread (max - min): 0.147
+  questions where all tries agreed: 32/69
+
+=== NaN (failed) scores per metric ===
+faithfulness           0
+answer_relevancy       0
+context_precision      0
+context_recall         0
+factual_correctness    0
+
+Saved to C:\Users\<user>\AIengineeringprojects\literature-explorer-eval\results\ragas_scores.csv

@@ -1,0 +1,16 @@
+{
+  "id": "SHC-003",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The core argument regarding the true expressive power of the emerging paradigm of in-context learning (ICL) is that it might share similarities with fine-tuning, allowing models to \"learn\" from the examples presented in their prompt. This is supported by the observation that ICL can implement gradient descent implicitly and construct a function at inference time on regression problems, which may be related to gradient-based meta-learning. However, there is ongoing debate about whether emergent abilities in large language models (LLMs) are truly emergent or simply a consequence of ICL and other prompting techniques. Some researchers argue that LLMs can perform well above random baseline on certain tasks, suggesting that these abilities are emergent and not just a result of ICL.",
+    "reference": "Question: What is the core argument regarding the true expressive power of the emerging paradigm of in-context learning?\nAnswer: The true expressive power lies in building sophisticated text transformation graphs where composable modules and optimizers (teleprompters) work together to use LMs in more systematic and reliable ways."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

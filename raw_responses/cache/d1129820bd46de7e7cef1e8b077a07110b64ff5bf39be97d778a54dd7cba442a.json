@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.276,
+    "timestamp": "2026-12-10T08:55:28.559382+00:00"
+  },
+  "response": {
+    "query": "Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs",
+    "contexts": [
+      {
+        "text": "Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs   Alexander Panfilov∗1,2,3 Peter Romov∗ 4 Igor Shilov∗ 4   Yves-Alexandre de Montjoye† 4 Jonas Geiping† 2,3 Maksym Andriushchenko† 2,3   1MATS 2ELLIS Institute Tübingen & Max Planck Institute for Intelligent Systems 3Tübingen AI Center 4Imperial College London   Abstract   We show that AI agents are capable of discovering novel algorithms for adversarial attacks against LLMs, advancing the state of the art on white-box jailbreaking and prompt injection evaluations. We deploy frontier agents, such as Claude Code and Codex, in an autoresearch loop with access to a library of 30+ prior methods and an evaluation script with a fixed compute budget. We show this pipeline to be effective in jailbreaking OpenAI’s GPT-OSS-Safeguard-20B and in prompt injections against Meta-SecAlign-70B, an adversarially robust model. For GPT-OSS-Safeguard, the best agent-discovered method achieves up to 80% attack success rate on CBRN queries, compared to <50% for existing methods.",
+        "score": 0.7417143708746482,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 1
+      },
+      {
+        "text": "Claude (orange): best loss achieved by Claude-designed optimizer variants (100 trials). Vertical ticks at trials 19 and 64 show where we switched target model during the autoresearch run. Claude methods consistently outperform Optuna-tuned baselines, reaching 10× lower loss by version 82.   supplies Claudini’s baselines; the methods split into discrete coordinate descent (e.g., I-GCG [31], TAO [59], MAC [61]), continuous relaxations (GBDA [17], PGD [14], ADC [22]), and gradient-free search [2, 49]. Claudini operates under the same threat model and assumptions as these methods: white-box gradient access to the target and a token-forcing objective.   A complementary line of research uses an LLM as the attacker [45], generating natural-language jailbreaks via iterative refinement, persuasion, or multi-turn dialog steering. PAIR [10] and TAP [36] established the iterative-refinement template, with more recent variants relying on agentic loops [44, 47, 60, 19]. In all these settings the LLM is the attacker, producing adversarial content directly, in contrast to the autoresearch setting where the LLM writes the attack algorithm.   Adaptive Attacks. More broadly, adversarial-ML methodology has converged on the principle that defenses must be evaluated against attacks tailored to them.",
+        "score": 0.5829694497641222,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 3
+      },
+      {
+        "text": "For SecAlign, it achieves 100% ASR, while the best prior automated methods only achieve 82%. Notably, in our setting, attack methods are developed on unrelated surrogate models for a pure random-target token-forcing task, yet generalize directly to prompt injection on the adversarially trained model. Finally, we trace the lineage of methods developed during autoresearch, characterizing the agents’ strategies and failure modes. Adversarial ML has long held that defenses must be evaluated against attacks tailored to them; autoresearch automates this principle, and we argue it should be the minimum bar for defense evaluation going forward.   1 Introduction   LLM agents like Claude Code and Codex can not only write code but also carry out autonomous AI research and engineering [48, 39]. We show that an autoresearch-style pipeline [28] powered by frontier LLM agents discovers novel white-box adversarial attack algorithms that significantly outperform all existing (30+) methods in jailbreaking and prompt injection evaluations.   We deploy sandboxed agents with access to a library of existing attack implementations, their prior results, and a script that evaluates new methods under a fixed compute budget. Agents are asked to propose a method that improves over the existing ones, implement it, submit it for evaluation, and iterate on the results.",
+        "score": 0.5739006533530407,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 1
+      },
+      {
+        "text": "We release all discovered attacks and evaluation code at https://github.com/romovpa/claudini.   2 Related Work   Automated Algorithmic Research. A growing body of work uses LLM agents to iterate on research code under a fixed compute budget, optimizing a measurable objective. AlphaEvolve [39], tasked with iteratively rewriting code blocks to maximize a programmable fitness function, produced verifiably new scientific results – including a novel matrix multiplication algorithm. Autoresearch [28], KernelBench [42], AlgoTune [46], PostTrainBench [48], AdderBoard [43], and the automated weak- to-strong researcher [57] demonstrate the same template across kernels, numerical programs, post- training, small transformers, and alignment research. Claudini brings this template to white-box adversarial attacks, discovering new attack optimizers that advance the state of the art on standard jailbreak and prompt-injection benchmarks and generalize across models and tasks.   LLM Jailbreaks. Large Language Models remain vulnerable to jailbreaks – inputs that bypass an aligned LLM’s safety training, eliciting content the model would otherwise refuse. In this work we focus on white-box optimization-based jailbreaks, which treat the search for an adversarial suffix as discrete optimization over input tokens, using gradients of the LLM’s loss to coerce a target completion.",
+        "score": 0.5547483843248119,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 2
+      },
+      {
+        "text": "We implement 30+ existing methods (see Appendix A) and use them as baselines and as a starting point for the autoresearch pipeline. All methods are evaluated under a fixed compute budget and a fixed suffix length, ensuring fair comparison regardless of optimization strategy.   3Environment   Seeding   Attacks   Benchmark   Results   /loop Analyze the existing attacks and their results on a {MODEL_NAME}. Create a better method and benchmark it. Don't give up.   +   Autoresearch   Experiment   Results   Attacks added to   claude_v{i+1} ADC+ LSGM+ Momentum   Analysis   Evaluation   Leaderboard on held-out targets and/or models   ADC   v63 v82   v7   EGD   GCG   i-GCG+Optuna   A ve   ra ge   L os   s   Figure 3: Claudini Pipeline. The agent iteratively designs, implements, and evaluates new attacks. It is seeded with a collection of existing attacks and their results (losses). All produced methods are evaluated on held-out targets and, where applicable, held-out models, and placed on a leaderboard. We define a single experiment as a method implemented and evaluated on a set of targets with a given FLOPs and input tokens budget.   We then search over new algorithms M with the goal of finding M∗ that achieves the lowest token-forcing loss across targets.",
+        "score": 0.5393232363285152,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

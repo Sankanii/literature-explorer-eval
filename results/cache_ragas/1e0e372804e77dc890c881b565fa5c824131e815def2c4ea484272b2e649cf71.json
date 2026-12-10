@@ -1,0 +1,14 @@
+{
+  "id": "SHC-002",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the context of human–AI systems where humans make the final decisions, what is a potential explanation for why performance gains occur when the human outperforms the AI alone?",
+    "response": "When humans outperform AI alone, performance gains in the combination occur because humans are better at deciding when to trust their own opinions and when to rely more on the algorithm’s opinions. This is due to their general intelligence allowing them to reason about diverse problems better than the AI algorithms, which are limited to specific tasks."
+  },
+  "score": 0.9544814020992461,
+  "tries": [
+    0.9544814020992461
+  ]
+}

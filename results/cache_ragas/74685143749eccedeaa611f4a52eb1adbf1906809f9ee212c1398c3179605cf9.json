@@ -1,0 +1,14 @@
+{
+  "id": "MH-004",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "How do the specific attack mechanisms described in 'AI Agent Traps', such as agents consuming malicious prompts from emails or web pages, relate to the architectural components and modeling limitations of the AgentHeLLM framework?",
+    "response": "I don't know."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "A model for types and levels of human interaction with automation"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.903,
+    "timestamp": "2026-12-09T15:55:44.590494+00:00"
+  },
+  "response": {
+    "query": "A model for types and levels of human interaction with automation",
+    "contexts": [
+      {
+        "text": "The economic benefits that automation can provide, or are perceived to offer, also tend to focus public attention on the technical capabilities of automation.   In contrast to the voluminous technical literature on automa- tion, there is a small but growing research base examining the humancapabilities involved in work with automated systems [1]–[8]. This work has shown clearly that automation does not simply supplant human activity but rather changes it, often in   1083-4427/00$10.00 © 2000 IEEE   Authorized licensed use limited to: Oulu University. Downloaded on October 15,2026 at 14:02:14 UTC from IEEE Xplore. Restrictions apply.PARASURAMAN et al.: TYPES AND LEVELS OF HUMAN INTERACTION WITH AUTOMATION 287   ways unintended and unanticipated by the designers of automa- tion [8], and as a result poses new coordination demands on the human operator [7]. Until recently, however, these findings have not had much visibility or impact in engineering and de- sign circles. Examination of human performance issues is es- pecially important because modern technical capabilities now force system designers to consider some hard choices regarding what to automate and to what extent, given that there is little that cannot be automated. In the present paper we propose a model for types and levels of automation that provides a framework and an objective basis for making such choices.",
+        "score": 0.7378705270061446,
+        "source": "023 - A model for types and levels of human interaction with automation.pdf",
+        "page": 1
+      },
+      {
+        "text": "286 IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS—PART A: SYSTEMS AND HUMANS, VOL. 30, NO. 3, MAY 2000   A Model for Types and Levels of Human Interaction with Automation   Raja Parasuraman, Thomas B. Sheridan, Fellow, IEEE, and Christopher D. Wickens   Abstract—Technical developments in computer hardware and software now make it possible to introduce automation into virtu- ally all aspects of human-machine systems. Given these technical capabilities, which system functions should be automated and to what extent? We outline a model for types and levels of automa- tion that provides a framework and an objective basis for making such choices. Appropriate selection is important because automa- tion does not merely supplant but changes human activity and can impose new coordination demands on the human operator. We pro- pose that automation can be applied to four broad classes of func- tions: 1) information acquisition; 2) information analysis; 3) de- cision and action selection; and 4) action implementation. Within each of these types, automation can be applied across a continuum of levels from low to high, i.e., from fully manual to fully automatic. A particular system can involve automation of all four types at dif- ferent levels. The human performance consequences of particular types and levels of automation constitute primary evaluative cri- teria for automation design using our model.",
+        "score": 0.7282886331699882,
+        "source": "023 - A model for types and levels of human interaction with automation.pdf",
+        "page": 1
+      },
+      {
+        "text": "Several computational models of human-automation interac- tion have been put forward very recently, including models based on expected value statistics [37], [78], task-load models [79], cognitive-system models [80], and a model based on state-transition networks [81] (for a recent review of these models, see [82]). As these and related models mature and are validated, it may be possible to improve automation design by supplementing the qualitative analysis presented here with quantitative modeling.   VI. CONCLUSIONS   Automation design is not an exact science. However, nei- ther does it belong in the realm of the creative arts, with suc- cessful design dependent upon the vision and brilliance of indi- vidual creative designers. (Although such qualities can certainly help the “look and feel” and marketability of the automated system—see [83]). Rather, automation design can be guided by the four-stage model of human-automation interaction we have proposed, along with the consideration of several evaluative cri- teria. We do not claim that our model offers comprehensive de- sign principles but a simple guide. The model can be used as a starting point for considering what types and levels of automa- tion should be implemented in a particular system. The model also provides a framework within which important issues rel- evant to automation design may be profitably explored.",
+        "score": 0.6416510010403126,
+        "source": "023 - A model for types and levels of human interaction with automation.pdf",
+        "page": 9
+      },
+      {
+        "text": "In the present paper we propose a model for types and levels of automation that provides a framework and an objective basis for making such choices. Our approach was guided by the concept of “human-centered automation” [9] and by a previous analysis of automation in air traffic control (ATC) [10].1   Let us begin by defining automation, because the term has been used many different ways. The Oxford English Dictionary (1989) defines automation as   1) Automatic control of the manufacture of a product through a number of successive stages;   2) the application of automatic control to any branch of in- dustry or science;   3) by extension, the use of electronic or mechanical devices to replace human labor.   The original use of the term implies automatic control (auto- matic having many alternative definitions suggesting reflexive action, spontaneity, and independence of outside sources). Au- tomatic control can be open loop as well as closed loop, and can refer to electronic as well as mechanical action. Automation does not simply refer to modernization or technological innova- tion. For example, updating a computer with a more powerful system does not necessarily constitute automation, nor does the replacement of electrical cables with fiber optics. The present paper is concerned with human performance in automated sys- tems.",
+        "score": 0.5747097268531675,
+        "source": "023 - A model for types and levels of human interaction with automation.pdf",
+        "page": 2
+      },
+      {
+        "text": "The present paper is concerned with human performance in automated sys- tems. We therefore use a definition that emphasizes human-ma- chine comparison and define automation as a device or system that accomplishes (partially or fully) a function that was previ- ously, or conceivably could be, carried out (partially or fully) by a human operator [8].   III. A M ODEL FORTYPES ANDLEVELS OFAUTOMATION   In our definition, automation refers to the full or partial re- placement of a function previously carried out by the human operator. This implies that automation is not all or none, but can vary across a continuum of levels, from the lowest level of fully manual performance to the highest level of full automation. Several levels between these two extremes have been proposed [11], [12]. Table I shows a 10-point scale, with higher levels rep- resenting increased autonomy of computer over human action [10], based on a previously proposed scale [11]. For example, at a low level 2, several options are provided to the human, but the system has no further say in which decision is chosen. At level 4, the computer suggests one decision alternative, but the human   1In principle, our approach does not exclude the possibility of full automation, without any human operator involvement. This might suggest that our model is not needed if total automation is technically feasible.",
+        "score": 0.5635180296409288,
+        "source": "023 - A model for types and levels of human interaction with automation.pdf",
+        "page": 2
+      }
+    ]
+  }
+}

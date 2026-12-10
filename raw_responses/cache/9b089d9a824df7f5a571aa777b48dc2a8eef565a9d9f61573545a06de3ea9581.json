@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why does ReAct avoid interacting with external tools or environments?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 0.981,
+    "timestamp": "2026-12-09T13:52:46.787605+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-3de99b77-2901-4700-aa7a-a4a3230fa6e1",
+    "object": "chat.completion",
+    "created": 1796824368,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1427,
+      "completion_tokens": 7,
+      "total_tokens": 1434
+    },
+    "contexts": [
+      {
+        "text": "The exclusion rests on two specific deficiencies. First, ReAct’s execution loop is a bare while-loop with no error recovery, no formal termination criterion, and no state machine semantics: it cannot satisfy the LTS safety property (that termination is always reachable), because it has no mechanism for detecting or escaping execution runaway. Second, ReAct’s tool invocation is ad-hoc text parsing without a registry:   Preprints.org (www.preprints.org) | NOT PEER-REVIEWED | Posted: 7 April 2026 doi:10.20944/preprints202604.0428.v1   © 2026 by the author(s). Distributed under a Creative Commons CC BY license.         https://doi.org/10.20944/preprints202604.0428.v1        http://creativecommons.org/licenses/by/4.0/18 of 104   there is no typed, validated catalog of available tools, no schema enforcement, and no monitoring of invocations. The exclusion criterion generalizes: a system lacking persistent state management and a formal tool registry does not implement sufficient runtime governance to constitute a harness. It may be an important and useful building block from which harnesses are assembled, but the building block is not the structure.",
+        "score": 0.5317196966539678,
+        "source": "058 - Agent Harness for Large Language Model Agents.pdf",
+        "page": 18
+      },
+      {
+        "text": "The exclusion rests on two specific deficiencies. First, ReAct’s execution loop is a bare while-loop with no error recovery, no formal termination criterion, and no state machine semantics: it cannot satisfy the LTS safety property (that termination is always reachable), because it has no mechanism for detecting or escaping execution runaway. Second, ReAct’s tool invocation is ad-hoc text parsing without a registry:   Preprints.org (www.preprints.org) | NOT PEER-REVIEWED | Posted: 7 April 2026 doi:10.20944/preprints202604.0428.v1   © 2026 by the author(s). Distributed under a Creative Commons CC BY license.         https://doi.org/10.20944/preprints202604.0428.v1        http://creativecommons.org/licenses/by/4.0/18 of 104   there is no typed, validated catalog of available tools, no schema enforcement, and no monitoring of invocations. The exclusion criterion generalizes: a system lacking persistent state management and a formal tool registry does not implement sufficient runtime governance to constitute a harness. It may be an important and useful building block from which harnesses are assembled, but the building block is not the structure.",
+        "score": 0.5317196966539678,
+        "source": "043 - Agent Harness for Large Language Model Agents.pdf",
+        "page": 18
+      },
+      {
+        "text": "At time step t, an agent receives an observation ot ∈ O from the environment and takes an action at ∈ A following some policy π(at|ct), where ct = (o1, a1, · · · , ot−1, at−1, ot) is the context to the agent. Learning a policy is challenging when the mapping ct 7→ at is highly implicit and requires extensive computation. For example, the agent shown in Figure 1(1c) is unable to generate the correct final action (Act 4) to finish the QA task as it requires complex reasoning over the trajectory context (Question, Act 1-3, Obs 1-3). Similarly, the agent shown in Figure 1(2a) fails to comprehend from the context that sinkbasin 1 does not contain peppershaker 1, thus keep producing hallucinating actions.   The idea of ReAct is simple: we augment the agent’s action space to Â = A ∪ L, where L is the space of language. An action ât ∈ L in the language space, which we will refer to as a thought or a reasoning trace, does not affect the external environment, thus leading to no observation feedback. Instead, a thought ât aims to compose useful information by reasoning over the current context ct, and update the context ct+1 = (ct, ât) to support future reasoning or acting.",
+        "score": 0.527720342581935,
+        "source": "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "At time step t, an agent receives an observation ot ∈ O from the environment and takes an action at ∈ A following some policy π(at|ct), where ct = (o1, a1, · · · , ot−1, at−1, ot) is the context to the agent. Learning a policy is challenging when the mapping ct 7→ at is highly implicit and requires extensive computation. For example, the agent shown in Figure 1(1c) is unable to generate the correct final action (Act 4) to finish the QA task as it requires complex reasoning over the trajectory context (Question, Act 1-3, Obs 1-3). Similarly, the agent shown in Figure 1(2a) fails to comprehend from the context that sinkbasin 1 does not contain peppershaker 1, thus keep producing hallucinating actions.   The idea of ReAct is simple: we augment the agent’s action space to Â = A ∪ L, where L is the space of language. An action ât ∈ L in the language space, which we will refer to as a thought or a reasoning trace, does not affect the external environment, thus leading to no observation feedback. Instead, a thought ât aims to compose useful information by reasoning over the current context ct, and update the context ct+1 = (ct, ât) to support future reasoning or acting.",
+        "score": 0.527720342581935,
+        "source": "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "To that end, we first test ReAct (Yao et al., 2022), a multi-step agent for tool use, which is imple- mented as a built-in module in DSPy.",
+        "score": 0.5186798871810799,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 10
+      }
+    ],
+    "sources": [
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf"
+    ]
+  }
+}

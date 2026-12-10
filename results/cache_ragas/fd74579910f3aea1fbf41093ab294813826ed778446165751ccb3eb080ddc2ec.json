@@ -1,0 +1,16 @@
+{
+  "id": "SHC-019",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "Persona 8B generates its 8.3 billion records using two complementary approaches: synthetic records and human-grounded records. Synthetic records are sampled from a dependency graph that combines source-informed distributions, cross-attribute correlations, and compatibility rules. Human-grounded records are derived from six sources: Wikipedia biographies, Amazon Reviews histories, the Stack Overflow Developer Survey, the General Social Survey (GSS), PRISM Alignment profiles, and consented MatrAIx Persona Survey responses. All records are mapped into the same 1,290-dimensional schema, which spans background, psychology, capability, behavior, and lifestyle.",
+    "reference": "Question: How does the Persona 8B component of MatrAIx generate its 8.3 billion records?\nAnswer: Persona 8B uses two complementary approaches: synthetic records sampled from a dependency graph that combines source-informed distributions, correlations, and compatibility rules, and human-grounded records mapped from six different sources like Wikipedia and Amazon Reviews into a shared schema."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.67,
+    0.57
+  ]
+}

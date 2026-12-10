@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Guidelines for Human-AI Interaction"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.977,
+    "timestamp": "2026-12-09T15:55:43.535193+00:00"
+  },
+  "response": {
+    "query": "Guidelines for Human-AI Interaction",
+    "contexts": [
+      {
+        "text": "Guidelines for Human-AI Interaction Saleema Amershi, Dan Weld*†, Mihaela Vorvoreanu, Adam Fourney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N. Bennett, Kori Inkpen, Jaime Teevan, Ruth Kikin-Gil, and Eric Horvitz   Microsoft † Paul G. Allen School of Computer Redmond, WA, USA Science & Engineering   {samershi, mivorvor, adamfo, benushi, pennycol, jinsuh, University of Washington shamsi, pauben, kori, teevan, ruthkg, horvitz} Seattle, WA, USA   @microsoft.com weld@cs.washington.edu   ABSTRACT   Advances in artifcial intelligence (AI) frame opportunities and challenges for user interface design. Principles for human- AI interaction have been discussed in the human-computer interaction community for over two decades, but more study and innovation are needed in light of advances in AI and the growing uses of AI technologies in human-facing appli- cations. We propose 18 generally applicable design guide- lines for human-AI interaction. These guidelines are vali- dated through multiple rounds of evaluation including a user study with 49 design practitioners who tested the guidelines against 20 popular AI-infused products.",
+        "score": 0.761061584000212,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 1
+      },
+      {
+        "text": "These guidelines are vali- dated through multiple rounds of evaluation including a user study with 49 design practitioners who tested the guidelines against 20 popular AI-infused products. The results verify the relevance of the guidelines over a spectrum of interaction scenarios and reveal gaps in our knowledge, highlighting op- portunities for further research. Based on the evaluations, we believe the set of design guidelines can serve as a resource to practitioners working on the design of applications and fea- tures that harness AI technologies, and to researchers inter- ested in the further development of guidelines for human-AI interaction design.   CCS CONCEPTS   • Human-centered computing → Human computer in- teraction (HCI); • Computing methodologies → Artif- cial intelligence.   *Work done as a visiting researcher at Microsoft Research.   KEYWORDS   Human-AI interaction; AI-infused systems; design guidelines   ACM Reference Format: Saleema Amershi, Dan Weld, Mihaela Vorvoreanu, Adam Four- ney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N. Bennett, Kori Inkpen, Jaime Teevan, Ruth Kikin-Gil, and Eric Horvitz. 2019. Guidelines for Human-AI Interaction.",
+        "score": 0.710333515434133,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 1
+      },
+      {
+        "text": "For over 20 years, the human-computer interaction (HCI) community has proposed principles, guidelines, and strate- gies for designing user interfaces and interaction for appli- cations employing AI inferences (e.g., [16, 17, 33]). However, the variability of AI designs (e.g., varying capabilities and interaction styles of commercial conversational agents im- pacting user engagement and usability [26]) and high-profle reports of failures, ranging from humorous and embarrassing (e.g., autocompletion errors [8]) to more serious harm when users cannot efectively understand or control an AI system (e.g., collaboration with semi-autonomous cars [41]), show that designers and developers continue to struggle with cre- ating intuitive and efective AI-infused systems. Ongoing advances in AI technologies will generate a stream of chal- lenges and opportunities for the HCI community. While such developments will require ongoing studies and vigilance, we also see value in developing reusable guidelines that can be shared, refned, and debated by the HCI community. The de- velopment and use of such shared guidelines can help with the design and evaluation of AI-infused systems that people can understand, trust, and can engage with efectively. In this work, we synthesize over 20 years of learning in   AI design into a small set of generally applicable design guidelines for human-AI interaction.",
+        "score": 0.7094981150987603,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "In this work, we synthesize over 20 years of learning in   AI design into a small set of generally applicable design guidelines for human-AI interaction. Specifcally, our contri- butions are:   • A codifcation of over 150 AI-related design recommenda- tions collected from academic and industry sources into a set of 18 generally applicable design guidelines for human- AI interaction (see Table 1).   • A systematic validation of the 18 guidelines through mul- tiple rounds of iteration and testing.   We hope these guidelines, along with our examination of their applications in AI-infused systems, will serve as a   resource for designers working with AI and will facilitate future research into the refnement and development of prin- ciples for human-AI interaction.   2 RELATED WORK   For over 20 years, the academic community has proposed nu- merous guidelines and recommendations for how to design for efective human interaction with AI-infused systems. For example, Norman [33] and Höök [16] both recommended building in safeguards like verifcation steps or controlling levels of autonomy to help prevent unwanted adaptations or actions from intelligent systems. Others recommended managing expectations so as not to mislead or frustrate users during interaction with unpredictable adaptive agents [16, 20, 33].",
+        "score": 0.7077033575361222,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "Guidelines for Human-AI Interaction. In CHI Con- ference on Human Factors in Computing Systems Proceedings (CHI 2019), May 4–9, 2019, Glasgow, Scotland Uk. ACM, New York, NY, USA, 13 pages. https://doi.org/10.1145/3290605.3300233   1 INTRODUCTION   Advances in artifcial intelligence (AI) are enabling develop- ers to integrate a variety of AI capabilities into user-facing systems. For example, increases in the accuracy of pattern recognition have created opportunities and pressure to inte- grate speech recognition, translation, object recognition, and face recognition into applications. However, as automated inferences are typically performed under uncertainty, often producing false positives and false negatives, AI-infused sys- tems may demonstrate unpredictable behaviors that can be disruptive, confusing, ofensive, and even dangerous. While some AI technologies are deployed in explicit, interactive uses, other advances are employed behind the scenes in proactive services acting on behalf of users such as auto- matically fltering content based on inferred relevance or importance. While such attempts at personalization may be delightful when aligned with users’ preferences, automated fltering and routing can be the source of costly information hiding and actions at odds with user goals and expectations.   AI-infused systems1 can violate established usability guide- lines of traditional user interface design (e.g., [31, 32]).",
+        "score": 0.6914935782539053,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

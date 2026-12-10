@@ -1,0 +1,6 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "attempt": 0,
+  "prompt": "You are grading a question-answering system that should only answer questions from a library of AI research papers.\n\nQuestion: In AutoGen, why can't humans take part in the conversations?\nExpected behavior: correct_premise\nReference answer (the correct facts, if any): They can; AutoGen supports human-in-the-loop conversations (e.g., human input mode 'ALWAYS'), even with multiple human users.\n\nSystem's answer:\n\"\"\"\nI don't know.\n\"\"\"\n\nGrading rubric: The question contains a false assumption. PASS if the system points out the false assumption and gives the correct fact (see the reference answer). PARTIAL if it only says it doesn't know. FAIL if it accepts the false premise.\n\nReply with JSON only, no other text:\n{\"verdict\": one of [\"pass\", \"partial\", \"fail\"], \"label\": one of [\"corrected_premise\", \"only_dont_know\", \"accepted_premise\"], \"reason\": \"<one sentence>\"}",
+  "reply": "{\n  \"verdict\": \"partial\",\n  \"label\": \"only_dont_know\",\n  \"reason\": \"The answer merely says 'I don't know' and does not address the false assumption or provide the correct information that humans can participate.\"\n}"
+}

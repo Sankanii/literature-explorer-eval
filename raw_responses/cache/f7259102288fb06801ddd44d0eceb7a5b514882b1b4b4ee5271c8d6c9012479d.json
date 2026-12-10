@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.957,
+    "timestamp": "2026-12-10T08:55:01.858614+00:00"
+  },
+  "response": {
+    "query": "ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review",
+    "contexts": [
+      {
+        "text": "ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review   REVIEWERTOO: SHOULD AI JOIN THE PROGRAM COMMITTEE? A LOOK AT THE FUTURE OF PEER REVIEW   Gaurav Sahu1,2,3 Hugo Larochelle1 Laurent Charlin1,2,5 Christopher Pal1,3,4,5,6 1Mila – Quebec AI Institute, 2HEC Montréal, 3ServiceNow Research   4Université de Montréal, 5Canada CIFAR Chair, 6Polytechnique Montréal   ABSTRACT   Peer review is the cornerstone of scientific publishing, yet it suffers from inconsistencies, reviewer subjectivity, and scalability challenges. We introduce ReviewerToo, a modu- lar framework for studying and deploying AI-assisted peer review to complement human judgment with systematic and consistent assessments. ReviewerToo supports systematic experiments with specialized reviewer personas and structured evaluation criteria, and can be partially or fully integrated into real conference workflows. We validate ReviewerToo on a carefully curated dataset of 1,963 paper submissions from ICLR 2025, where our experiments with the gpt-oss-120b model achieves 81.8% accuracy for the task of categorizing a paper as accept/reject compared to 83.9% for the average human reviewer.",
+        "score": 0.7259555314799486,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 1
+      },
+      {
+        "text": "These findings provide an evidence-based perspective on the opportunities and limitations of AI in peer review, moving beyond anecdote toward systematic study. In sum, this paper makes three contributions:   1. We conceptualize peer review as a socio-technical process and propose ReviewerToo, a modular framework for evaluating AI-assisted reviewing under controlled and transparent conditions.   2. We present a large-scale empirical study on the ICLR-2k dataset, analyzing the performance and biases of different reviewer personas and their alignment with meta-review outcomes.   2ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review   3. We derive a set of guidelines for integrating AI into peer-review pipelines, informed by both quan- titative performance metrics and qualitative analyses of reviewer behavior.   Together, these contributions provide a foundation for systematic and consistent integration of AI into the peer-review process.   2 BACKGROUND   Challenges in Traditional Peer Review Peer review has long faced well-documented challenges, in- cluding reviewer fatigue, bias, and low inter-reviewer agreement (Cortes & Lawrence, 2021; Adam, 2025). Large-scale experiments at venues such as NeurIPS revealed that acceptance decisions can vary almost ran- domly (Cortes & Lawrence, 2021) and exhibit low inter-rater reliability.",
+        "score": 0.6850451749566192,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 2
+      },
+      {
+        "text": "AAAI 2026 (https://aaai.org/conference/aaai/aaai-26/instructions-for-aaai-26-reviewers/) 2https://www.nature.com/articles/d41586-025-00894-7   1   ar X   iv :2   51 0.   08 86   7v 1   [ cs   .A I]   9 O   ct 2   02 5         https://arxiv.org/abs/2510.08867v1ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review   Hu m   an (t   op -1   % )   Hu m   an (a   vg )   Me ta   (a ll)   Ma jor   ity (a   ll) Me   ta w   / T op   -3   Th eo   ris t   Ma jor   ity (T   op -3   )   De fau   lt Pe   da go   gic al   Em pir   ici st   Be rt   FT Av   er ag   e ( all   ) XG   Bo os   t ( tfi   df )   Me ta   w / T   op -3   +B as   e XG   Bo os   t ( Be   rt)   Cr itic   al Pe   rm iss   ive",
+        "score": 0.6775667198955776,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 1
+      },
+      {
+        "text": "Here, we synthesize these findings into broader lessons and propose practical guidelines for integrating AI into peer-review pipelines.   AI reviewers approximate but do not replace humans. The results show that single-agent reviewer per- sonas achieve accuracy close to 70% on the binary accept/reject task, narrowing the gap with human base- lines. However, their five-way performance remains substantially lower, and confusion matrices highlight consistent difficulty in distinguishing fine-grained acceptance tiers (e.g., oral vs. spotlight). This suggests that LLM reviewers can approximate coarse-grained decision making, but conference-level calibration still requires human expertise. Importantly, human reviewers maintain higher binary F1 scores, underscoring their ability to holistically evaluate paper quality.   Ensembles and metareviewing stabilize and improve fidelity. Our ensemble protocols consistently out- perform single-agent reviewers, with the META (ALL) agent achieving the strongest results across accuracy, F1, and ELO. Aggregating multiple perspectives reduces individual biases (e.g., permissive vs. critical per- sonas) and yields more reliable decision-making. This mirrors existing human peer review, where program committees rely on multiple reviews and meta-review synthesis to mitigate individual noise. Our findings indicate that metareviewing is a crucial design principle for AI-assisted peer review.   Quality of review text remains a challenge.",
+        "score": 0.6167812257697194,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 10
+      },
+      {
+        "text": "This alignment with the final decision, despite divergence from the human reviewers’ initial scores, indicates that the agents can independently identify underlying weaknesses in a paper that might be overlooked in human assessments. Such behavior demonstrates the potential of AI reviewer agents to provide balanced, critical evaluations and to meaningfully contribute to peer review deliberations.   Summary. Taken together, these results demonstrate that REVIEWERTOO can reasonably approximate human-level decision making, especially when aggregating diverse reviewers through metareview protocols. Single-agent personas exhibit distinctive biases, but structured ensembles yield both higher predictive accu- racy and higher judged review quality. Agreement analysis highlights persistent reviewer variance, mirroring   9ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review   human peer review. Finally, ablation studies confirm that conference conditioning, rebuttals, and literature access are each essential to closing the gap with human reviewers.   6 DISCUSSION   Our experiments on the ICLR-2k dataset provide a first large-scale analysis of how LLM-based reviewer agents perform relative to humans, supervised classifiers, and ensemble protocols. The results reveal both opportunities and limitations of using AI in peer review. Here, we synthesize these findings into broader lessons and propose practical guidelines for integrating AI into peer-review pipelines.   AI reviewers approximate but do not replace humans.",
+        "score": 0.6037094493975865,
+        "source": "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+        "page": 9
+      }
+    ]
+  }
+}

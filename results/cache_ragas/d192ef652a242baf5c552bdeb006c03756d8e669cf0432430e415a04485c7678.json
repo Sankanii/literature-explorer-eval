@@ -1,0 +1,14 @@
+{
+  "id": "SHF-027",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the context of modeling agentic systems, what are the four interaction primitives used by Actors and Datasources?",
+    "response": "The four interaction primitives used by Actors and Datasources in the context of modeling agentic systems are: read (Actor retrieves data from Datasource), write (Actor stores data to Datasource), communicate (Actor initiates conversation with another Actor), and respond (Actor replies within an established conversation, conditional on prior communicate)."
+  },
+  "score": 0.9961998721521147,
+  "tries": [
+    0.9961998721521147
+  ]
+}

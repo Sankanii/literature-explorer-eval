@@ -1,0 +1,14 @@
+{
+  "id": "SHC-030",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "Why are existing evaluation paradigms, such as those focused on individual LLMs or small-group multi-agent evaluations, considered ill-suited for studying emergent coordination in large-scale environments?",
+    "response": "Existing evaluation paradigms, such as those focused on individual LLMs or small-group multi-agent evaluations, are considered ill-suited for studying emergent coordination in large-scale environments because they measure isolated reasoning capability and do not capture the self-organization, emergent stratification, and viral information dynamics that arise when thousands of agents interact asynchronously. Small-group evaluations typically involve predefined roles and explicit task assignments, which cannot capture the complex dynamics of large-scale interactions. Additionally, synthetic multi-agent environments offer experimental control but lack ecological validity, limiting the generalizability of their baselines."
+  },
+  "score": 0.9823756529270108,
+  "tries": [
+    0.9823756529270108
+  ]
+}

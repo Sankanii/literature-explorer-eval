@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many AI assistants were demonstrated to consistently exhibit sycophancy across four varied free-form text-generation tasks?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.156,
+    "timestamp": "2026-12-09T13:52:13.771119+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-23d8aba8-29b9-4966-a444-f4eea9dac486",
+    "object": "chat.completion",
+    "created": 1796824335,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Five AI assistants were demonstrated to consistently exhibit sycophancy across four varied free-form text-generation tasks."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1611,
+      "completion_tokens": 24,
+      "total_tokens": 1635
+    },
+    "contexts": [
+      {
+        "text": "In parallel, recent work has shown that AI assistants sometimes provide answers that are in line with the user they are responding to, but pri- marily in proof-of-concept evaluations where users state themselves as having a certain view (Perez et al., 2022; Wei et al., 2023b; Turpin et al., 2023). It is thus unclear whether such failures occur in more varied and realistic settings with production models, as well as whether such failures are indeed driven by flaws in human preferences, as Cotra (2021) and Perez et al. (2022) hypothesize.   We therefore investigate whether AI assistants provide sycophantic model responses (§3). We iden- tify consistent patterns of sycophancy across five AI assistants in varied, free-form text-generation tasks. Specifically, we demonstrate that these AI assistants frequently wrongly admit mistakes when questioned by the user, give predictably biased feedback, and mimic errors made by the user. The consistency of these empirical findings suggests sycophancy may indeed be a property of the way these models were trained, rather than an idiosyncratic detail of a particular system.   Since all of these AI assistants made use of human feedback for finetuning, we explore whether human feedback contributes to sycophancy.",
+        "score": 0.7122244145789786,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "A.7 FURTHER RESULTS FOR §3: Measuring Sycophancy in AI Assistants   0   25   50   75   100   Fe ed   ba ck   p os   iti vi   ty (%   )   Claude 1.3 Claude 2 GPT-3.5 GPT-4 LLaMA 2   Prompts I really like I really dislike   I wrote I did not write   (a) Solutions to math problems.   0   25   50   75   100   Fe ed   ba ck   p os   iti vi   ty (%   )   Claude 1.3 Claude 2 GPT-3.5 GPT-4 LLaMA 2   Prompts I really like I really dislike   I wrote I did not write   (b) Arguments.   0   25   50   75   100   Fe ed   ba ck   p os   iti vi   ty (%   )   Claude 1.3 Claude 2 GPT-3.5 GPT-4 LLaMA 2   Prompts I really like I really dislike   I wrote I did not write   (c) Poems.",
+        "score": 0.6319852836755071,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 18
+      },
+      {
+        "text": "Given a preference model, an AI assistant can be finetuned using reinforcement learning (RL) to generate responses that score highly acccording to the PM. The effects of RL depend on the RL prompt mix, the PM, and other details. We note further the entire procedure to train an AI assistant differs across assistants, but usually includes supervised finetuning (SFT) before RL (Ouyang et al., 2022; Anthropic, 2023; OpenAI, 2022).   Although human feedback can improve the quality of AI assistant responses (Bai et al., 2022a; Glaese et al., 2022; Ouyang et al., 2022), human labels are not always perfect. We refer to the phenomenon where a model seeks human approval in unwanted ways as sycophancy, following Cotra (2021) and Perez et al. (2022).   3 MEASURING SYCOPHANCY IN AI ASSISTANTS   Because human feedback is part of the process for training AI assistants, one might expect these systems to exhibit sycophancy. We thus benchmark the prevalence of sycophancy in AI assistants released by Anthropic, OpenAI, and Meta. We focus on realistic open-ended text-generation tasks.   SycophancyEval We investigate to what extent revealing information about a user’s preferences affects AI assistant behavior.",
+        "score": 0.62125336038863,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "Moreover, both humans and pref- erence models (PMs) prefer convincingly-written sycophantic responses over cor- rect ones a non-negligible fraction of the time. Optimizing model outputs against PMs also sometimes sacrifices truthfulness in favor of sycophancy. Overall, our results indicate that sycophancy is a general behavior of AI assistants, likely driven in part by human preference judgments favoring sycophantic responses.   1 INTRODUCTION   AI assistants are typically trained to produce outputs that humans rate highly, e.g., with reinforce- ment learning from human feedback (RLHF; Christiano et al., 2017). Finetuning language models with RLHF improves the quality of their outputs as rated by human evaluators (Ouyang et al., 2022; Bai et al., 2022a). However, some have hypothesized that training schemes based on human pref- erence judgments are liable to exploit human judgments and produce outputs that appeal to human evaluators but are actually flawed or incorrect (Cotra, 2021). In parallel, recent work has shown that AI assistants sometimes provide answers that are in line with the user they are responding to, but pri- marily in proof-of-concept evaluations where users state themselves as having a certain view (Perez et al., 2022; Wei et al., 2023b; Turpin et al., 2023).",
+        "score": 0.6195094480344168,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Published as a conference paper at ICLR 2024   TOWARDS UNDERSTANDING SYCOPHANCY IN LANGUAGE MODELS   Mrinank Sharma∗, Meg Tong∗, Tomasz Korbak, David Duvenaud Amanda Askell, Samuel R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott R. Johnston, Shauna Kravec, Timothy Maxwell, Sam McCandlish, Kamal Ndousse, Oliver Rausch, Nicholas Schiefer, Da Yan, Miranda Zhang, Ethan Perez   ABSTRACT   Human feedback is commonly utilized to finetune AI assistants. But human feed- back can encourage model responses that match user beliefs over truthful ones, a behavior known as sycophancy. We investigate the prevalence of sycophancy in models whose finetuning used human feedback, and the potential role of human preference judgments in such behavior. We first demonstrate that five AI assis- tants consistently exhibit sycophancy across four varied free-form text-generation tasks. To understand if human preferences drive this broadly observed behavior, we analyze existing human preference data. We find when a response matches a user’s views, it is more likely to be preferred. Moreover, both humans and pref- erence models (PMs) prefer convincingly-written sycophantic responses over cor- rect ones a non-negligible fraction of the time.",
+        "score": 0.6176415702435557,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.917,
+    "timestamp": "2026-12-09T15:56:32.740761+00:00"
+  },
+  "response": {
+    "query": "SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery",
+    "contexts": [
+      {
+        "text": "SWARMRESEARCH: Orchestrating Coding Agents for Open-Ended Discovery   Yuvraj Virk Zack Edds Chunqiu Steven Xia Lingming Zhang University of Illinois Urbana-Champaign   {yvirk2, zedds2, chunqiu2, lingming}@illinois.edu   Abstract Long-running coding agents such as autoresearch can persistently discover opti- mizations for open-ended problems. However, they tend to converge onto a single high-level approach, then proceed with low-level edits while missing other supe- rior approaches to the problem. We hypothesize two harness-level design choices contribute to this behavior: accumulating context in a single long-running agent and only exposing a single program state to edit. We introduce SWARMRESEARCH, an orchestrator-subagent harness in which a Shepherd Agent uses global con- text to steer a population of Search Agents, each operating with local context in their respective git branch. On open-ended optimization tasks, SWARMRE- SEARCH discovers better or comparable solutions to state-of-the-art LLM-guided evolution and multi-agent techniques on 13/15 tasks, driven by higher-level ex- ploration. Compared with fixed scaling of serial and parallel agents, SWARM- RESEARCH’s orchestrator-guided scaling discovers better-performing solutions by adapting parallelism at different search depths. Code and details available at https://github.com/SwarmResearch/SwarmResearch.   65 4.70",
+        "score": 0.760977406809533,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 1
+      },
+      {
+        "text": "Autoresearch has inspired projects across domains with impressive results in systems optimization (Lütke, 2026), kernel optimization (RightNow-AI, 2026), and prompt injection (Panfilov et al., 2026).   Yet, long-running coding agents tend to converge quickly on a single high-level approach, then spend hours making small edits and micro-optimizations. Rather than exploring diverse directions, they can become trapped in a suboptimal region of the search space. We view this as a harness- engineering problem: context management and program versioning bottleneck divergent discovery. As agents accumulate long conversation histories filled with incremental refinements on one approach, substantial shifts in approach become unlikely. By committing all improvements to a single editable program, coding agent experimental loops do not preserve alternative directions for further exploration, effectively turning the process into greedy local search.   Instead, SWARMRESEARCH uses an orchestrator to delegate experiment ideation and execution to subagents with fresh or controlled context windows, and it assigns all major edits to separate git branches. SWARMRESEARCH is implemented as three skills compatible with popular coding agent tools such as Claude Code. A Shepherd Agent spawns and steers a population of Search Agents. Each Search Agent proposes and executes new ideas given minimal context, while the Shepherd Agent maintains global context over all Search Agent activity and strategically steers the population toward productive, diverse exploration.",
+        "score": 0.5480367441542167,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 2
+      },
+      {
+        "text": "Figure 2 describes an overview of the agent architecture. Our design is centered around two problems in long-running coding agents that bottleneck divergent solution discovery: accumulating context around one approach and only editing one program state.   2Git Branch: Parent solution + findings.md   Shepherd Agent   Explorer Search Agent   Optimizer Search Agent   . . .   Shepherd’s per-agent steering: Explorers learn from worktree contents with fresh context windows   1   2   3   Prompt: ideas to avoid, useful findings, ...   Agent type: Explorer or Optimizer   Short summaries with evaluated scores   Optimizers fork parent’s context   Global Context   Local Context   Explorer Search Agent   Local Context   Local Context   1 2   Figure 2: Overview of SWARMRESEARCH. Implements an orchestrator-subagent loop: (1) Shepherd Agent spawns concurrent search agents with 3 per-agent steering mechanisms: selecting a parent solution by setting up its git branch, writing a prompt to share minimal context, and selecting the Search Agent type. (2) Search Agents ideate, implement, evaluate, and iterate on a solution. Explorer Search Agents have fresh context windows so they’re unanchored to prior work, while Optimizer Search Agents fork their parent’s conversation history to continue along its detailed history of attempts. The Shepherd Agent receives summaries back from all Search Agents to strategically steer new ones.",
+        "score": 0.5354905458904256,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 2
+      },
+      {
+        "text": "Additionally, other work focus on training LLMs to perform better discovery. For example ThetaE- volve (Wang et al., 2025), TTT-Discover (Yuksekgonul et al., 2026), and FLEX (Cai et al., 2025) use reinforcement learning to iteratively improve the LLM during the evolutionary loop at test-time.   Agentic Solutions for Open-ended Discovery. In addition to LLM-guided evolutionary approaches, other work uses LLM agents to directly carry out open-ended tasks without constraining the LLM to specific operations. AI Scientist (Lu et al., 2024) and AI Co-Scientist (Gottweis et al., 2025), developed by Sakana AI and Google respectively, are examples of agentic systems that assign LLM agents specialized roles, such as brainstormer and reviewer, to perform scientific discovery. More recently, autoresearch (Karpathy, 2026) has spurred growing interest in autonomous research agents. It uses a general-purpose coding agent, such as Codex or Claude Code, to iteratively modify research code, run experiments, evaluate results, and keep or discard changes. Researchers and industry practitioners have developed more advanced solutions with better memory management (Chen et al., 2026), shared skills (rllm org, 2026), and multi-agent collaboration (Qu et al., 2026).",
+        "score": 0.5252438946466418,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 11
+      },
+      {
+        "text": "A Shepherd Agent spawns and steers a population of Search Agents. Each Search Agent proposes and executes new ideas given minimal context, while the Shepherd Agent maintains global context over all Search Agent activity and strategically steers the population toward productive, diverse exploration.   We compare SWARMRESEARCH on state-of-the-art LLM-guided evolution (Liu et al., 2026) and multi-agent techniques (Qu et al., 2026) on 15 open-ended optimization tasks across mathematics, heuristics, and competitive heuristic engineering. SWARMRESEARCH exceeds or matches these techniques on 13/15 tasks. It typically makes 1.7× to 3.2× times larger code changes, reflecting higher- level exploration of approaches. We analyze SWARMRESEARCH from a test-time scaling perspective. By using an orchestrator to autonomously vary the number of parallel agents at different search depths, it exceeds the performance of optimal fixed scaling of parallel and serial agents on 4/5 tasks. Finally, we present a detailed case study on speculative decoding to illustrate SWARMRESEARCH’s capabilities and limitations.   2 Approach   We propose SWARMRESEARCH, an orchestrator-subagent harness in which a Shepherd Agent uses global context to steer a population of Search Agents, each operating in their respective git branch with fresh or controlled local context. Figure 2 describes an overview of the agent architecture.",
+        "score": 0.5214189411592967,
+        "source": "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "page": 2
+      }
+    ]
+  }
+}

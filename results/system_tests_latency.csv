@@ -1,0 +1,3 @@
+route,n,median,p95,min,max
+/v1/chat/completions,124,1.47,3.28,0.82,4.98
+/v1/context,183,1.14,2.32,0.76,2.96

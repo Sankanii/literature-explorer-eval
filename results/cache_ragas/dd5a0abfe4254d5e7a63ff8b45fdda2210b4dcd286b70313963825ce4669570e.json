@@ -1,0 +1,16 @@
+{
+  "id": "SHC-032",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The HAL harness addresses the challenge of varying dependencies and execution requirements across different agent scaffolds by providing a unified infrastructure that abstracts away the complexity of benchmark-specific execution environments. It achieves this through the following mechanisms:\n\n1. **Decoupling Agent Implementation from Evaluation Infrastructure**: The HAL harness enforces a clear separation between agents and benchmarks. This allows a single agent to be evaluated across a variety of different benchmarks, which is much more difficult to achieve in a traditional setup where each benchmark harness is individually implemented.\n\n2. **Cross-Model Compatibility**: The harness uses LiteLLM to keep agent code simple and comparable across providers. This allows users to easily run the same agent across multiple model providers, regardless of the varying dependencies and execution requirements.\n\n3. **Configurable Execution Environments**: The HAL harness orchestrates execution across configurable environments (local, Docker, or Azure VMs for parallel runs). This flexibility ensures that the harness can accommodate the specific dependencies and execution requirements of different agent scaffolds.\n\n4. **Isolated Execution Environments**: Each task runs in its own isolated environment, whether it is a Docker container or an Azure VM. This isolation ensures that the varying dependencies and execution requirements of different agent scaffolds do not interfere with each other.\n\n5. **Unified Cost Tracking**: The harness implements unified cost tracking that works regardless of the underlying provider. This ensures that the varying costs associated with different agent scaffolds are accurately tracked and managed.\n\nBy providing these mechanisms, the HAL harness enables researchers and developers to focus on agent development rather than setting up benchmark environments for evaluating their agents.",
+    "reference": "Question: How does the HAL harness address the challenge of varying dependencies and execution requirements across different agent scaffolds?\nAnswer: HAL implements a minimal Python interface where scaffolds only need to expose a run(input) → dict(responses) function. Additionally, scaffolds can be executed in isolated environments that are completely separate from the benchmark infrastructure."
+  },
+  "score": 0.22,
+  "tries": [
+    0.55,
+    0.22,
+    0.0
+  ]
+}

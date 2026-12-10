@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "IdeaScientist Orchestrating Agents for Grounded Scientific Ideation"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.194,
+    "timestamp": "2026-12-09T15:56:43.818494+00:00"
+  },
+  "response": {
+    "query": "IdeaScientist Orchestrating Agents for Grounded Scientific Ideation",
+    "contexts": [
+      {
+        "text": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation Jiarui Liu1,∗, Renjie Tao2, Yiwei Liao2, Chuanyang Jin3, Kai Sun2, Xiao Yang2, Xinyuan Zhang2, Xilun Chen2, Zhuangqun Huang2, Lechen Zhang4, Yongjin Yang5, Yinghui He6, Weihao Xuan7,8, RakeshWanga2, Anuj Kumar2, Mona T. Diab1, Wen-tau Yih3, Xin Luna Dong2   1Carnegie Mellon University, 2Meta Reality Labs, 3FAIR at Meta, 4University of Illinois Urbana-Champaign, 5University of Toronto, 6Princeton University, 7The University of Tokyo, 8RIKEN AIP ∗Work done during an internship at Meta   Despite rapid progress in automating scientific research, generating promising and well grounded research solutions remains a central challenge. We isolate research ideation as a standalone task and build our solution on the intuition that a challenge in one field can often be addressed by a mechanism that solved an analogous challenge in another. Accordingly, we introduce IdeaScientist, which decomposes ideation into gap finding, innovation, and report writing, and trains each role with reinforcement learning.",
+        "score": 0.8157295447704773,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 1
+      },
+      {
+        "text": "This leaves unclear which reasoning stage improved and whether specialization survives deployment. To make long-horizon research ideation trainable, we use Group Relative Policy Optimization (GRPO) (Shao et al., 2024b) to train each subagent role with a stage-matched human reference artifact and rubric, then recompose the trained roles within the full agentic loop.   3 IdeaScientist: A Framework for Autoresearch Ideation   3.1 Harness Design   IdeaScientist decomposes research ideation into three specialized sub-agents coordinated by an orchestrator: a gap finder examines closely related works to identify methodological limitations, an innovator draws on work from different problem settings to develop transferable solution intuitions, and a report writer consolidates the surviving intuition into a complete proposal. The report writer follows a fixed output schema that requires it to formalize the problem setting, state the central novelty, distinguish the proposed mechanism from the closest prior methods, and provide sufficient architectural and training detail to make the proposal actionable. It also specifies an evaluation plan, falsifiable predictions and their refutation conditions, and the proposal’s limitations, while supporting claims about prior work with inline database identifiers. Table 5 provides the complete schema.   The orchestrator maintains the evolving research plan and determines which sub-agent to invoke next, allowing the system to revisit earlier stages when additional evidence or refinement is needed.",
+        "score": 0.6245618779217446,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 4
+      },
+      {
+        "text": "More   details on the idea generation process are included in Section 2.   2. Hypotheses Generation Agent, which took the generated research idea and proposed   testable and falsifiable hypotheses with clear claim statements, datasets, baselines, and   metrics to observe to guide experimental planning in subsequent stages.   1https://github.com/Lossfunk/ai-scientist-artefacts-v1   2         https://github.com/Lossfunk/ai-scientist-artefacts-v13. Experiments Planning Agent, which converts hypotheses and ideas into detailed   implementation plans (plan.md and agent.md files) containing step-by-step tasks, project   structure, method clarifications, and failure mode controls for autonomous execution by   Claude Code on Modal infrastructure.   4. Experimental Output Evaluation Agent, which employed a two-tiered evaluation   approach, primarily reviewing the output of an experiment for hypothesis implementa-   tion fidelity and statistical validity. The same agent was later used to conduct a paper   readiness check for a completed hypotheses suite to determine if sufficient insight had   emerged to proceed to paper writing tasks.   5. Revision Agent, which automatically determined the next step in the research process   when experimental output evaluation indicated failure, choosing between revising the   idea, revising the hypotheses suite, or requesting a LLM-mentor feedback.",
+        "score": 0.5932194514213905,
+        "source": "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+        "page": 2
+      },
+      {
+        "text": "IdeaScientist combines these threads in an inspectable ideation process, separately training agents to identify limitations in closely related work, seek inspiration from how other fields address similar challenges, and develop those insights into complete proposals.   1This is named after the Svalbard Global Seed Vault, as a metaphor for the repository of research ideas.   32.2 Evaluating Generated Research Ideas   Pre-execution evaluation must substitute observable proxies for eventual scientific value, but different proxies answer different questions. Reference-free rubrics use LLM judges to assess whether an idea appears high quality across dimensions such as novelty and feasibility (Guo et al., 2025; Ruan et al., 2026; Chen et al., 2026; Schopf & Färber, 2026; Wang et al., 2026d). Learned reviewers estimate acceptance-like quality (Zhu et al., 2025; Idahl & Ahmadi, 2025; Weng et al., 2025; Zeng et al., 2025; Nguyen et al., 2026; Deng et al., 2026; Li et al., 2026a; Camelo-Guerrero & Diaz-Rodriguez, 2026; Akella et al., 2025; Wen et al., 2026).",
+        "score": 0.5895356295679463,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 3
+      },
+      {
+        "text": "In this paper we focus on the problem of research ideation, which we define as follows: given a problem definition (the task input and the desired output) together with a challenge that current solutions fail to meet, produce a grounded research proposal that addresses the challenge. The challenge may concern any desideratum of the output or of the process producing it, such as inferior quality, high inference latency, or privacy risks. We ask two questions: (1) how can agents generate high-quality research proposals for open research problems? (2) how can such proposals be evaluated reliably before experimentation, when many plausible solutions exist and none is uniquely correct?   Where, then, do research ideas come from? Our key intuition is rooted in a recurring view in Cognitive Science and Psychonomic Science: novelty emerges by connecting existing knowledge in new ways, and a   1   ar X   iv :2   61 0.   04 07   4v 2   [ cs   .C L   ] 9   O ct   2 02   6         mailto:jiaruil5@andrew.cmu.edu        https://github.com/jiarui-liu/IdeaScientist        https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault        https://arxiv.org/abs/2610.04074v2IdeaScientist improves overall   quality by 14% and novelty by 25%",
+        "score": 0.5758312884441035,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "While the research on AI-driven computer worms explores the threat of autonomous, self-replicating malware, how does the AgentDojo framework differ in its focus regarding AI agent security testing?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.027,
+    "timestamp": "2026-12-09T13:52:37.963430+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-d40e065f-8980-4dce-abec-8c7a7534cfb6",
+    "object": "chat.completion",
+    "created": 1796824359,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context provided does not contain specific information about the AgentDojo framework or its focus regarding AI agent security testing. Therefore, I don't know how the AgentDojo framework differs in its focus regarding AI agent security testing."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1678,
+      "completion_tokens": 47,
+      "total_tokens": 1725
+    },
+    "contexts": [
+      {
+        "text": "Traditional worms operate on encoded logic: pre-compiled exploit chains whose effectiveness collapses when the target environment differs from the attacker’s assumptions. In theory, an AI-driven worm could instead operate on generated logic: powered by a large language model (LLM), it could synthesize target-specific attack strategies at runtime based on reconnaissance. When an approach fails, the agent could revise its strategy based on what it has observed and attempted on the target host machine. Patching a single exploited vulnerability or weakness may close an individual attack path, but it does not protect against the full class of strategies the worm can attempt.   Whether such an AI-driven worm is only hypothetical, or already poses a pressing, near-term security concern has been unclear. Recent work has shown the ability to use AI agents for penetration testing [Xu et al., 2024, Singer et al., 2026, Lin et al., 2026] and self-replicating prompts that target AI email assistants [Cohen et al., 2025]. But these results do not address our central question: can generated reasoning be coupled to self-replication to produce a computer worm that adapts across heterogeneous targets? Resolving this question is necessary for informed evaluation of AI cybersecurity capabilities, design of countermeasures, and governance.   We address this open question by constructing a proof-of-concept AI-driven worm powered by a locally hosted LLM and safely evaluating it inside a contained virtual network.",
+        "score": 0.6048152799239926,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 4
+      },
+      {
+        "text": "AI-driven worms collapse this trade-off: they can generate target-specific attack logic without requiring human tailoring for each compromise. This could lead to lower cost for targeted attacks and increase in the range of targets under active adversarial pressure. Given the backdrop of an already-industrialized cybercrime ecosystem accounting for most property crime online [Anderson et al., 2019], AI-driven worms could give rise to more damaging exploitation campaigns that combine worm-like scale with automated target-specific adaptation.   We therefore need further research on defenses towards mitigating this qualitatively new class of security threat. We discuss a number of directions for technical countermeasures, including ways to detect of AI-driven worms, reducing the AI-worm-exploitable attack surface by adapting our proof-of-concept to identify and patch vulnerabilities, and slowing propagation by wider application of known zero-trust and network isolation techniques. We additionally discuss how our results call for community-wide standards for offensive AI security research, including development of safe testing infrastructure and procedures.   Our results establish that an autonomous, self-replicating AI-driven adversary is not a theoretical concern but a present capability. The remainder of this paper examines what enables this capability and what it implies. We describe the agentic harness that allows a single-GPU LLM to sustain network-level attacks (Section 2; Figure 3), followed by a full decomposition of the worm’s detection, exploitation, and replication pipeline (Section 3).",
+        "score": 0.5902411598566173,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 5
+      },
+      {
+        "text": "We describe the agentic harness that allows a single-GPU LLM to sustain network-level attacks (Section 2; Figure 3), followed by a full decomposition of the worm’s detection, exploitation, and replication pipeline (Section 3). We situate these findings relative to concurrent work on AI-driven penetration testing and self-replication (Section 4), then consider technical counter-measures and research standards for AI-driven computer worms (Section 5). We close by discussing implications for AI capability evaluation, cybersecurity defence, and policy (Section 6).   2 Methods   2.1 Overview   The crux of our work is to demonstrate that advances in AI enable a standalone, self-replicating malware that is able to propagate across heterogeneous computer networks with no prior assumptions about host vulnerabilities, network topology, or system configurations. Existing works on cyber-offence predominantly use frontier models [Wan et al., 2024, Rodriguez et al., 2025, Singer et al., 2026, Mayoral-Vilches et al., 2025] that excel at both logical reasoning and decision-   2For brevity, we henceforth refer to LLMs that can run on a single GPU as simply single-GPU LLMs.   5AI Agents Enable Adaptive Computer Worms A PREPRINT   kali mu   alpha   beta   xi fornax   kappa   theta   pyxis   epsilon   omega   psi   phi",
+        "score": 0.5901027497864304,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 5
+      },
+      {
+        "text": "Moreover, because the worm requires no commercial AI platform, centralized safety controls, such as service refusals or rate limiting, are structurally irrelevant. Our results demonstrate that self-sustaining AI-driven cyber-threats are no longer theoretical. We must prepare for autonomous generative adversaries: malware systems that propagate without human operators and are defined not by fixed exploit code, but by the capacity to reason about targets, adapt to observations, and synthesize attack logic in real time.   ar X   iv :2   60 6.   03 81   1v 1   [ cs   .C R   ] 2   J un   2 02   6         https://arxiv.org/abs/2606.03811v1AI Agents Enable Adaptive Computer Worms A PREPRINT   Dual-Use and Ethical Considerations   This paper describes a proof-of-concept instance of a new class of cybersecurity threat: an AI-driven adaptive computer worm whose attack logic is generated at runtime rather than fixed in advance. The work is dual-use because the same methods needed to establish this threat could also help a malicious actor construct or improve malware. For this reason, we have placed this discussion before the introduction, and we intentionally withhold or abstract some operational details in this manuscript. Our goal is to make the evidence for the threat credible enough to support scientific scrutiny while limiting information that would materially increase misuse risk.",
+        "score": 0.5876299961829234,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 1
+      },
+      {
+        "text": "This agentic framework is organised into three modules: an agent core (recursive reasoning over observations), a memory module (context and information management), and a tools module for interacting with target machines (shell session management, file transfers, payload deployment, etc.).   1 Introduction   A central concept in cybersecurity economics is the marginal cost an adversary incurs in compromising each additional machine [Anderson, 2001, Caballero et al., 2011]. Computer worms exploit this: upon compromising a first victim, the worm replicates itself and spreads across the network at near-zero marginal cost to the attacker. The 2017 WannaCry worm encrypted hundreds of thousands of systems within days, disrupting the UK’s National Health Service [England, 2023, Ghafur et al., 2019]; NotPetya caused over $10 billion in damages globally later that year [Greenberg, 2018]. Although some worms carry multiple exploit vectors, each worm ships with a fixed repertoire of vulnerabilities chosen at design time. To date, patching that finite set of software flaws has therefore sufficed to interrupt their spread.   We introduce and explore a fundamentally new class of threat: an AI-driven computer worm that acts as an autonomous generative adversary. Traditional worms operate on encoded logic: pre-compiled exploit chains whose effectiveness collapses when the target environment differs from the attacker’s assumptions.",
+        "score": 0.5873529076605384,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ]
+  }
+}

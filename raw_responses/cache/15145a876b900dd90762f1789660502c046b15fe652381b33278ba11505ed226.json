@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "ChatDev Communicative Agents for Software Development"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.135,
+    "timestamp": "2026-12-09T15:56:18.202684+00:00"
+  },
+  "response": {
+    "query": "ChatDev Communicative Agents for Software Development",
+    "contexts": [
+      {
+        "text": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 15174–15186 August 11-16, 2024 ©2024 Association for Computational Linguistics   ChatDev: Communicative Agents for Software Development   Chen Qian⋆ Wei Liu⋆ Hongzhang Liu♠ Nuo Chen⋆ Yufan Dang⋆   Jiahao Li⋆ Cheng Yang♣ Weize Chen⋆ Yusheng Su⋆ Xin Cong⋆   Juyuan Xu⋆ Dahai Li♦ Zhiyuan Liu⋆B Maosong Sun⋆B   ⋆Tsinghua University ♠The University of Sydney ♣BUPT ♦Modelbest Inc. qianc62@gmail.com liuzy@tsinghua.edu.cn sms@tsinghua.edu.cn   Abstract   Software development is a complex task that necessitates cooperation among multiple mem- bers with diverse skills. Numerous studies used deep learning to improve specific phases in a waterfall model, such as design, coding, and testing. However, the deep learning model in each phase requires unique designs, lead- ing to technical inconsistencies across various phases, which results in a fragmented and in- effective development process.",
+        "score": 0.7951407040162976,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 1
+      },
+      {
+        "text": "Motivated by the expert-like potential of au- tonomous agents, we aim to establish language as a unifying bridge—utilizing multiple LLM-powered agents with specialized roles for cooperative soft- ware development through language-based com- munication across different phases; solutions in different phases are derived from their multi-turn dialogues, whether dealing with text or code. Nev- ertheless, due to the tendency of LLM hallucina- tions (Dhuliawala et al., 2023; Zhang et al., 2023b), the strategy of generating software through com- municative agents could lead to the non-trivial chal- lenge of coding hallucinations, which involves the generation of source code that is incomplete, unex- ecutable, or inaccurate, ultimately failing to fulfill the intended requirements (Agnihotri and Chug, 2020). The frequent occurrence of coding halluci- nation in turn reflects the constrained autonomy of agents in task completion, inevitably demanding additional manual intervention and thereby hinder- ing the immediate usability and reliability of the generated software (Ji et al., 2023).   In this paper, we propose ChatDev (see Figure 1), a   ::: chat-powered software-   ::: development framework   integrating multiple \"software agents\" for active involvement in three core phases of the software lifecycle: design, coding, and testing.",
+        "score": 0.7165258514539358,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 2
+      },
+      {
+        "text": "cally shows a consistent decrease in errors, steadily moving towards successful software execution.   5 Conclusion   We have introduced ChatDev, an innovative multi- agent collaboration framework for software devel- opment that utilizes multiple LLM-powered agents to integrate fragmented phases of the waterfall model into a cohesive communication system. It features chat chain organizing communication tar- gets and dehallucination for resolving coding hal- lucinations. The results demonstrate its superiority and highlight the benefits of multi-turn communi- cations in software optimization. We aim for the insights to advance LLM agents towards increased autonomy and illuminate the profound effects of \"language\" and its empowering role across an even broader spectrum of applications.   6 Limitations   Our study explores the potential of cooperative autonomous agents in software development, but certain limitations and risks must be considered by researchers and practitioners. Firstly, the capabili- ties of autonomous agents in software production might be overestimated. While they enhance de- velopment quality, agents often implement simple logic, resulting in low information density. With- out clear, detailed requirements, agents struggle to grasp task ideas. For instance, vague guidelines in developing a Snake game lead to basic representa-   tions; in information management systems, agents might retrieve static key-value placeholders instead of external databases. Therefore, it is crucial to clearly define detailed software requirements.",
+        "score": 0.6942271331563009,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 9
+      },
+      {
+        "text": "Technically, ChatDev uses a chat chain to divide each phase into smaller subtasks further, enabling agents’ multi-turn communications to cooperatively pro- pose and develop solutions (e.g., creative ideas or source code). The chain-structured workflow guides agents on what to communicate, foster- ing cooperation and smoothly linking natural- and programming-language subtasks to propel problem- solving. Additionally, to minimize coding halluci- nations, ChatDev includes an communicative de- hallucination mechanism, enabling agents to ac- tively request more specific details before giving direct responses. The communication pattern in- structs agents on how to communicate, enabling precise information exchange for effective solu- tion optimization while reducing coding hallucina- tions. We built a comprehensive dataset containing   software requirement descriptions and conducted comprehensive analyses. The results indicate that ChatDev notably improves the quality of software, leading to improved completeness, executability, and better consistency with requirements. Further investigations reveal that natural-language com- munications contribute to comprehensive system design, while programming-language communica- tions drive software optimization.",
+        "score": 0.6342491891661184,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 2
+      },
+      {
+        "text": "In this paper, we introduce ChatDev, a chat-powered soft- ware development framework in which special- ized agents driven by large language models (LLMs) are guided in what to communicate (via chat chain) and how to communicate (via communicative dehallucination). These agents actively contribute to the design, coding, and testing phases through unified language-based communication, with solutions derived from their multi-turn dialogues. We found their uti- lization of natural language is advantageous for system design, and communicating in pro- gramming language proves helpful in debug- ging. This paradigm demonstrates how linguis- tic communication facilitates multi-agent col- laboration, establishing language as a unify- ing bridge for autonomous task-solving among LLM agents. The code and data are available at https://github.com/OpenBMB/ChatDev.   1 Introduction   Large language models (LLMs) have led to sub- stantial transformations due to their ability to ef- fortlessly integrate extensive knowledge expressed in language (Brown et al., 2020; Bubeck et al., 2023), combined with their strong capacity for role- playing within designated roles (Park et al., 2023; Hua et al., 2023; Chen et al., 2023b). This ad- vancement eliminates the need for model-specific designs and delivers impressive performance in   B: Corresponding Author.",
+        "score": 0.6329109454421719,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

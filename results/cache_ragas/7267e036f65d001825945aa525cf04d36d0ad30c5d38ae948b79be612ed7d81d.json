@@ -1,0 +1,16 @@
+{
+  "id": "SHC-034",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The primary differences between the Symbolic/Classical Paradigm and the Neural/Generative Paradigm regarding decision processes and verifiability in multi-agent coordination are:\n\n1. **Decision Processes**:\n   - **Symbolic/Classical Paradigm**: Decision processes are achieved through pre-defined, algorithmic protocols. These protocols are engineered to ensure predictable, verifiable, and fault-tolerant interactions. Examples include the Contract Net Protocol (CNP) and Blackboard Systems, where coordination is achieved through explicit algorithms.\n   - **Neural/Generative Paradigm**: Decision processes are emergent and stochastically-guided. These systems rely on neural networks and generative models that produce outputs based on learned patterns and probabilistic reasoning. This leads to more adaptable but less predictable decision-making.\n\n2. **Verifiability**:\n   - **Symbolic/Classical Paradigm**: Verifiability is inherently high. The reasoning trace is a sequence of logical steps or rule firings, making it straightforward to trace and verify the decision process. This is crucial for domains requiring absolute reliability and safety.\n   - **Neural/Generative Paradigm**: Verifiability is inherently low. The \"reasoning\" is an emergent property of model activations, and the \"how\" and \"why\" behind decisions are often unanswerable. This makes it challenging to trace and verify the decision process, leading to difficulties in accountability and liability.\n\nThese differences highlight the trade-offs between the reliability and verifiability of the Symbolic Paradigm and the adaptability and emergent behavior of the Neural Paradigm in multi-agent coordination.",
+    "reference": "Question: What are the primary differences between the Symbolic/Classical Paradigm and the Neural/Generative Paradigm regarding decision processes and verifiability in multi-agent coordination?\nAnswer: In the Symbolic/Classical Paradigm, the decision process is deterministic or probabilistic based on explicit rules and offers high verifiability through formally auditable logic. Conversely, the Neural/Generative Paradigm relies on the stochastic generation of the next action or response, resulting in low verifiability because the emergent coordination path is opaque and difficult to trace."
+  },
+  "score": 0.46,
+  "tries": [
+    0.4,
+    0.67,
+    0.46
+  ]
+}

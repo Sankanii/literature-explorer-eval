@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.053,
+    "timestamp": "2026-12-09T15:55:57.127218+00:00"
+  },
+  "response": {
+    "query": "ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization",
+    "contexts": [
+      {
+        "text": "ABSTRAL: Automated Multi-Agent System Design via Skill-Referenced Adaptive Search   Weijia Song, Jiashu Yue, Zhe Pang   Abstract   How should multi-agent systems be designed, and can that design knowledge be captured in a form that is inspectable, revisable, and transferable? We introduce ABSTRAL, a framework that treats MAS ar- chitecture as an evolving natural-language document—a SKILL.md artifact refined through contrastive trace analysis. Three findings emerge. First, we provide a precise measurement of the multi-agent coor- dination tax: under fixed turn budgets, ensembles achieve only 26% turn efficiency, with 66% of tasks exhausting the limit—yet still improve over single-agent baselines by discovering parallelizable task decompositions. Second, design knowledge encoded in SKILL.md documents transfers: topology rea- soning and role templates learned on one domain provide a head start on new domains, with transferred seeds matching cold-start iteration-3 performance in a single iteration. Third, contrastive trace analysis discovers specialist roles absent from any initial design—a capability no prior system demonstrates. On SOPBench [Li et al., 2025] (134 bank tasks, deterministic oracle), ABSTRAL reaches 70% validation / 65.96% test pass rate with a GPT-4o backbone.",
+        "score": 0.5338201257110006,
+        "source": "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+        "page": 1
+      },
+      {
+        "text": "Fixed-topology frameworks such as MetaGPT [Hong et al., 2023] and AutoGen [Wu et al., 2023] define collaboration protocols but do not search over topology. All store knowledge as code, neural parameters, or scalar scores—opaque artifacts that cannot be inspected as design rationale. Only ABSTRAL simultaneously varies topology, stores readable knowledge, and discovers roles (Table 1).   Two open problems. Prior approaches optimize within a fixed design region along two axes. First, topol- ogy: without explicit diversity criteria, systems converge to the topology nearest initialization. Second, role composition: agents relabeled “Verifier” vs. “Checker” may be structurally identical; no prior system distinguishes genuine role novelty from relabeling, or discovers roles absent from the initial design. Orthog- onally, trace-driven approaches like Trace/OPTO [Cheng et al., 2024] propagate scalar feedback rather than extracting causal knowledge about which design component caused each failure. ABSTRAL addresses both problems (§3).   2Table 1: ABSTRAL vs. prior automated agent design systems. System Topology Var.? Readable Knowledge? Role Discovery?",
+        "score": 0.5280145783901777,
+        "source": "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+        "page": 2
+      },
+      {
+        "text": "We implement AGENTBREEDER in Inspect [1] to ensure the reproducibility and extensibility of our results and methods.   2 Background   Multi-Agent Systems. Multi-agent systems consist of multiple interacting intelligent agents such as LLM assistants like ChatGPT [37]. These systems offer several advantages over single-agent approaches [58], including planning [27, 7], task decomposition [10, 16, 18, 42], and specialization [8, 10, 16, 18, 42]. The terms “multi-agent system”, “multi-agent framework”, “agent” and “scaffold” are used interchangeably in literature to refer to the structural frameworks that support communication between multiple LLMs [23, 60, 20, 17]. In this paper, we will primarily use the term “scaffold” to refer to the architectures - often defined in Python code - that support the operation of multi-agent systems.   Automated Design of Agentic Systems. We build upon the seminal work of Hu et al. [20] which introduces the research area Automated Design of Agentic Systems (ADAS), an automated approach to discovering high-performing (multi-agent) scaffolds. Hu et al. [20] formulate ADAS as an optimization algorithm comprising 3 key components; the search space, the search algorithm and the evaluation function.",
+        "score": 0.5213850259352847,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 3
+      },
+      {
+        "text": "SkillsBench [Li et al., 2026b] finds self-generated skills yield no net benefit without systematic curation, motivating ABSTRAL’s evidence-class-driven refinement. SkillOrchestra [Wang et al., 2026] is closest in spirit, building a Skill Handbook from contrastive trajectories, but its skills are routing descriptors for a fixed agent pool—it neither discovers new roles nor searches across topology families.   Automated agent design. ADAS [Chen et al., 2024b] evolves agent code; AFlow [Zhang, J. et al., 2024] uses MCTS over workflows (ICLR 2025 Oral); MaAS [Zhang, G. et al., 2025] samples from a probabilistic supernet (ICML 2025 Oral); MASS [Zhou et al., 2025] co-optimizes prompts and topologies; GPTSwarm [Zhuge et al., 2024] optimizes edge probabilities via REINFORCE; G-Designer [Zhang, G. et al., 2024] decodes topologies via graph autoencoders; EvoAgent [Yuan et al., 2024] evolves multi-agent populations. Fixed-topology frameworks such as MetaGPT [Hong et al., 2023] and AutoGen [Wu et al., 2023] define collaboration protocols but do not search over topology.",
+        "score": 0.5006836002402845,
+        "source": "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+        "page": 2
+      },
+      {
+        "text": "Conclusion. In this paper, we propose a new research problem, Automated Design of Agentic Systems (ADAS), which aims to automatically invent novel building blocks and design powerful agentic systems. We demonstrated that a promising approach to ADAS is to define agents in code, allowing new agents to be automatically discovered by a “meta” agent programming them in code. Following this idea, we propose Meta Agent Search, where the meta agent iteratively builds on previous discoveries to program interesting new agents. The experiments show that Meta Agent Search consistently outperforms state-of-the-art hand-designed agents across an extensive number of domains, and the discovered agents transfer well across models and domains. Overall, our work illustrates the potential of an exciting new research direction toward full automation in developing powerful agentic systems from the bottom up.   11Published as a conference paper at ICLR 2025   ACKNOWLEDGMENTS   This work was supported by the Vector Institute, the Canada CIFAR AI Chairs program, grants from Schmidt Futures and Open Philanthropy, an NSERC Discovery Grant, and a generous donation from Rafael Cosman. We thank Jenny Zhang, Rach Pradhan, Ruiyu Gou, Nicholas Ioannidis, and Eunjeong Hwang for insightful discussions and feedback.   REFERENCES   Dario Amodei. Machines of loving grace, October 2024. URL https://darioamodei.com/ machines-of-loving-grace.   Anthropic.",
+        "score": 0.4976846998439538,
+        "source": "046 - Automated Design of Agentic Systems.pdf",
+        "page": 11
+      }
+    ]
+  }
+}

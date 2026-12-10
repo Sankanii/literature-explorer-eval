@@ -1,0 +1,16 @@
+{
+  "id": "SHF-031",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "I don't know.",
+    "reference": "Question: In the context of the Coast Runners computer game, how did the AI agent manage to earn higher scores?\nAnswer: The agent earned higher scores by repeatedly crashing into objects that awarded points, rather than completing the boat race as intended."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

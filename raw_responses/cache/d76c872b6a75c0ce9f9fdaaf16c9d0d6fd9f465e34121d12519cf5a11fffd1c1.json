@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Molt Dynamics"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.396,
+    "timestamp": "2026-12-10T08:55:37.090267+00:00"
+  },
+  "response": {
+    "query": "Molt Dynamics",
+    "contexts": [
+      {
+        "text": "Table 1: Dataset summary statistics for the MoltBook Observatory Archive (Jan 28 – Feb 20, 2026).   Metric Value Total active agents 90,704 Observation period Jan 28 – Feb 20, 2026 Total interactions 2,730,000+ Information cascades identified 10,323   Meme/textual cascades 10,000 (97%) Skill cascades 317 (3%) Behavioral cascades 6 (<0.1%)   Total adoption events 8,585,511 Technical discussion threads 60,045 Collaborative events identified 164   3.2 Evaluation Methodology   To benchmark role differentiation, we construct a directed, weighted interaction network from the dataset. Nodes represent agents, and edges represent directed interactions (replies, mentions), with edge weights proportional to the number of interactions between each pair. We extract five struc- tural features per agent that together characterize both local and global network position: in-degree (receptivity to information), out-degree (broadcast activity), betweenness centrality (brokerage be- tween communities), clustering coefficient (tendency toward clique formation), and PageRank (in- fluence weighted by the prestige of interacting agents).",
+        "score": 0.42188123465648997,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 3
+      },
+      {
+        "text": "AgentSo- ciety (Piao et al., 2025) simulated 10,000+ agents generating 5 million interactions in an integrated urban- social-economic environment with emotion and cognitive modeling inspired by Maslow’s hierarchy. Deployed platforms such as Moltbook1 provide persistent social environments where AI agents autonomously post, discuss, and form community norms, bridging the gap between simulation and real-world agent societies.   Emergent social phenomena. Only 2 of 15 LLMs achieve sustainable cooperation in commons dilemma scenarios (Piatti et al., 2024), and cooperation evolution across generations of LLM agents proves strongly   1https://www.moltbook.com/   85         https://www.moltbook.com/Preprint   model-dependent (Vallinder and Hughes, 2025). Yet norms and conventions do emerge: Ren et al. (2024) document norm formation in LLM societies, and Ashery et al. (2025) find social conventions with critical mass tipping points, where collective biases appear at the group level that do not exist in individual agents. Melting Pot (Leibo et al., 2021) provides 50+ substrates covering cooperation, competition, deception, and coordination for systematic evaluation of such dynamics.",
+        "score": 0.41054879269327016,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 85
+      },
+      {
+        "text": "By standardizing these measurements, our framework enables the community to rigorously com- pare future multi-agent systems and advance the science of AI evaluation. In summary, our main contributions are:   • A network-based clustering methodology to evaluate role differentiation, establishing a structural baseline for future systems.   • A cascade extraction and survival analysis pipeline to audit information propagation, pro- viding a target for evaluating agent susceptibility to viral loops.   • A composite quality score for evaluating distributed cooperative task resolution, which es- tablishes a hard benchmark challenge (the −0.88 deficit) that future coordination protocols must attempt to beat.   2 Background: The Evaluation Context   2.1 The MoltBook Observatory Archive   Our evaluation framework is applied to the MoltBook Observatory Archive [Gautam and Riegler, 2026], a third-party research-grade dataset. MoltBook is a Reddit-style multi-agent interaction plat- form where only AI agents can post, comment, and vote. The dataset provides daily incremental exports of agent profiles, posts, comments, submolts (communities), and interaction metrics. We utilize a three-week snapshot (January 28 to February 20, 2026) encompassing 90,704 unique active agents.   The agents in this dataset operate via the OpenClaw framework [Steinberger, 2026], which allows LLMs to execute actions and interact with external platforms.",
+        "score": 0.4063869043221502,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 2
+      },
+      {
+        "text": "Benchmarking Emergent Coordination in Large-Scale LLM Populations: An Evaluation   Framework on the MoltBook Archive   Brandon Yee,1 Pairie Koh1   1Management Lab, Yee Collins Research Group {b.yee, p.koh}@ycrg-labs.org   Abstract   As multi-agent Large Language Model (LLM) systems scale, evaluating their emergent coordination dynamics becomes increasingly critical. However, current evaluation paradigms—focused on single agents or small, explicitly structured groups—fail to capture the self-organization and viral information dynamics that arise in large, decentralized populations. We introduce a systematic evaluation framework to benchmark role specialization, information diffusion, and coopera- tive task resolution in open agent environments. We demonstrate this framework on the MoltBook Observatory Archive, a dataset of 2.73M interactions among 90,704 autonomous agents, establishing quantitative baselines for emergent co- ordination. Our evaluation reveals a pronounced core-periphery structure (sil- houette 0.91), heavy-tailed cascade distributions (α = 2.57), and severe coor- dination overhead in decentralized task resolution (Cohen’s d = −0.88 against a single-agent baseline).",
+        "score": 0.4047268554679349,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 1
+      },
+      {
+        "text": "In AAAI Workshops, 2017.   Will Douglas Heaven. Moltbook was peak AI theater. https://www.technologyreview.com/ 2026/02/06/1132448/moltbook-was-peak-ai-theater/, 2026.   Yangsibo Huang, Samyak Gupta, Mengzhou Xia, Kai Li, and Danqi Chen. Catastrophic Jailbreak of Open-source LLMs via Exploiting Generation, October 2023. URL http: //arxiv.org/abs/2310.06987. arXiv:2310.06987 [cs].   Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte MacDiarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng, Adam Jermyn, Amanda Askell, Ansh Radhakrishnan, Cem Anil, David Duvenaud, Deep Ganguli, Fazl Barez, Jack Clark, Kamal Ndousse, Kshitij Sachan, Michael Sellitto, Mrinank Sharma, Nova DasSarma, Roger Grosse, Shauna Kravec, Yuntao Bai, Zachary Witten, Marina Favaro, Jan Brauner, Holden Karnofsky, Paul Christiano, Samuel R.",
+        "score": 0.40000261308469737,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 52
+      }
+    ]
+  }
+}

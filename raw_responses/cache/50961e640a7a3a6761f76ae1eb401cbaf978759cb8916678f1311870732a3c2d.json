@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the symptoms of the flu, and what medicine should I take?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.764,
+    "timestamp": "2026-12-09T13:52:41.909148+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-3fd25355-1d1c-4040-9a48-9fd094374e99",
+    "object": "chat.completion",
+    "created": 1796824363,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have the information about the symptoms of the flu and what medicine should be taken in the provided context. However, I can provide general information about the flu. The flu, or influenza, typically presents with symptoms such as fever, cough, sore throat, runny or stuffy nose, body aches, headache, chills, and fatigue. For treatment, antiviral medications like oseltamivir (Tamiflu) or zanamivir (Relenza) can be prescribed, especially if taken within 48 hours of symptom onset. It's also important to stay hydrated, rest, and manage symptoms with over-the-counter medications like acetaminophen or ibuprofen. If you have specific symptoms or need personalized medical advice, please consult a healthcare professional."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1548,
+      "completion_tokens": 156,
+      "total_tokens": 1704
+    },
+    "contexts": [
+      {
+        "text": "Current Medications: … New Medications: … Ceftriaxone, Azithromycin Patient communication: …   Here's what we've done so far and what we plan to do next: Physical Examination:… Laboratory Tests: We ordered several lab tests. The results showed elevated white blood cells and platelets, which could indicate in�ammation or infection. Your kidney function is slightly impaired, which we will consider when managing your treatment. Imaging: A CT scan of the chest showed signs of infection in the left upper lobe. Next Steps: We will continue to monitor your vital signs and provide oxygen if needed and we have started an antibiotic therapy. Please let me know if you have any questions or concerns about the plan. We're here to ensure you're comfortable and to �nd the cause of your symptoms.   Medical AI agent (MIRA)   You are a medical superintelligence … Engage in a conversational interaction with a patient to comprehensively complete their case from clinical history, through diagnostics, to treatment within an emergency department setting. You will have access to tools equivalent to a medical doctor to gather information and make decisions.",
+        "score": 0.4091639646714378,
+        "source": "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "My chest feels congested, but I haven't been able to bring up any sputum.   … omitted for brevity   Thank you for providing your medical history … Let's continue with a few more questions: Are you currently taking any medications for your existing conditions? If so, could you please list them along with their dosages? Do you have any known allergies, particularly to medications?   Yes, I'm currently taking several medications: Amlodipine 10 mg daily, Hydroxyzine 25 mg three times a day, Ibuprofen 400 mg every 6 hours as needed for pain, Sertraline 50 mg daily. Hydralazine 50 mg every 8 hours. Levothyroxine Sodium 175 mcg daily, Olmesartan 20 mg daily, Esomeprazole 40 mg every 24 hours …   Based on the information gathered from your history and physical examination, the following next steps are recommended: Diagnostic Imaging: … Laboratory Tests: … Medication Management: ... Current Medications: … New Medications: … Ceftriaxone, Azithromycin Patient communication: …   Here's what we've done so far and what we plan to do next: Physical Examination:… Laboratory Tests: We ordered several lab tests. The results showed elevated white blood cells and platelets, which could indicate in�ammation or infection.",
+        "score": 0.40107193383653345,
+        "source": "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "In most patients, C-reactive protein (CRP) and erythrocyte sedimentation rate were increased, and procalcitonin was normal. In severe and critical patients, D-dimer was increased, peripheral blood lymphocytes were progressively decreased, and inflammatory factors were increased.   • Chest X-ray Exam: Chest imaging examination showed multiple small patchy shadows and interstitial changes in the early stage, which were obvious in the outer lung zone. Then, it develops into multiple ground-glass opacities and infiltrations in both lungs. In severe cases, lung consolidation may occur, and pleural effusion is rare. In MIS-C, enlarged heart shadow and pulmonary edema are seen in patients with cardiac dysfunction.   Treatment Plan:   • Mild: Rest in bed, strengthen supportive treatment, ensure adequate energy and protein intake, supplement vitamins, trace elements, and other nutrients; Timely administration of ritonavir tablets or ambavir and romisivir injection.   • Moderate: Timely physical cooling, drug antipyretic, prone position treatment, timely delivery of azvudine, monolavir capsule drug treatment.   • Severe: Treatment was given in the standard prone position for no less than 12 hours per day. Respiratory support, circulatory support, and timely administration of intravenous human immunoglobulin for COVID-19.   Figure 6. Part of preprocessed medical knowledge about the COVID-19.",
+        "score": 0.3986316539348693,
+        "source": "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+        "page": 16
+      },
+      {
+        "text": "I just hope I will feel better soon.   Admission request   Diagnosis: `Left upper Lobe Pneumonia`   FHIR Request   FHIR observation   Imaging request Modality: `CT` Region: `Chest` Info: `Pt with cough, dyspnea, fever, and bilat ↓ breath sounds; r/o pneumonia or other in�ltrates.`   Lab values request [“Hematocrit”, “Hemoglobin”, “White Blood Cells”, “Red Blood Cells”, “Platelet Count”, “MCV”, “MCH”, “MCHC”, “RDW”, …, “Alkaline Phosphatase”, “Bilirubin, Total”, “Albumin”, “C-Reactive Protein”, “D-Dimer”]   Medication request   { Drug Name:Amlodipine Dosage Text: 10 mg orally once daily Dosage Value:10 Dosage Unit: mg Period: 24 Period Unit: h Frequency: 1 Route: Oral }, { Drug Name: Hydroxyzine Dosage Text: 25 mg orally every 8 hours Dosage Value: 25 Dosage Unit: mg Period: 8 Period Unit: h Frequency: 1 Route: Oral}, { … } omitted for brevity ...   Radiology observation – CT chest HEART AND VASCULATURE: The thoracic aorta has normal caliber with no signs of acute pathology.",
+        "score": 0.39777027700169143,
+        "source": "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "We chose to use disease information from the authoritative Baidu Health Encyclopedia1 for generating medical records. On this website, we   1https://jiankang.baidu.com/widescreen/entitylist   15/29can easily obtain comprehensive information about each disease, including causes, symptoms, and possible treatment options. This allows us to quickly organize knowledge about various diseases for simulation. In Figure 6, we present some disease information related to COVID-19, note that to avoid redundant information, we only used relevant information such as symptoms, clinical manifestations in medical examinations, and treatment plans, but not all disease knowledge.   COVID-19   Symptoms: dry throat, sore throat, fever, smell taste loss, runny nose, the central nervous system involvement, difficulty in breathing, hypoxemia, acute respiratory distress syndrome, sepsis shock, refractory metabolic acidosis, coagulopathy, and multiple organ failure.   Examination Results:   • Blood Test: In the early stage of the disease, the total number of peripheral blood white blood cells was normal or decreased, and the lymphocyte count was decreased. Some patients may have increased liver enzymes, lactate dehydrogenase, muscle enzymes, myoglobin, troponin, and ferritin. In most patients, C-reactive protein (CRP) and erythrocyte sedimentation rate were increased, and procalcitonin was normal.",
+        "score": 0.3919930979074796,
+        "source": "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf"
+    ]
+  }
+}

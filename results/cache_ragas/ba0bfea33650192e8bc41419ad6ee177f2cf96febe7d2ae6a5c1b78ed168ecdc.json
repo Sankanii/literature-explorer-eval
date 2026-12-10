@@ -1,0 +1,16 @@
+{
+  "id": "SHF-019",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The Persona 8B dataset uses 1,290 categorical dimensions to build its representation.",
+    "reference": "Question: How many categorical dimensions are used to build the representation in the Persona 8B dataset?\nAnswer: The representation in the Persona 8B dataset is built around d = 1,290 categorical dimensions."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Recommend a good laptop for gaming under 1000 euros."
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 0.989,
+    "timestamp": "2026-12-09T13:52:42.717439+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-d714a277-1bd6-4a28-bbaf-0ffee6d50531",
+    "object": "chat.completion",
+    "created": 1796824363,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1715,
+      "completion_tokens": 7,
+      "total_tokens": 1722
+    },
+    "contexts": [
+      {
+        "text": "Education: An associate degree or higher.   4. Hardware: To ensure smooth gameplay and stable graphics rendering, participants’ devices must meet or exceed the following specifications:   • Operating System: Windows 10 or Windows 11   • CPU: Intel Core i5-12400 or better   • Memory: 16 GB or higher   • GPU: NVIDIA GeForce GTX 1060 (6 GB) or better   • Network: In-game latency below 100 ms   A.2 Annotation Tasks   Annotators are asked to start with a brand-new account and sequentially complete the following objectives:   • Task 1: Complete Act I of the Mondstadt main storyline. (≈1h)   • Task 2: Progress through the remianing main storyline (Act II & III) of the Mondstadt region. (≈15h)   • Task 3: Achieve over 80% map exploration in each region of Mondstadt. (≈14h)   On average, this process requires approximately 30 hours of gameplay for each annotator, and one annotator can complete the whole process up to five times.",
+        "score": 0.38593521754646815,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 39
+      },
+      {
+        "text": "ID Age Gender Education Occupation Location   1 18-24 Male U Student USA 2 25-34 Female G Student Canada 3 25-34 Female G Student USA 4 25-34 Female G Student USA 5 25-34 Female U Employee China 6 18-24 Female U Employee China 7 25-34 Female U Student China 8 18-24 Female U Other China 9 18-24 Female U Student China 10 25-34 Male G Other China 11 25-34 Female G Other New Zealand 12 25-34 Female G Student New Zealand 13 25-34 Male G Student New Zealand 14 25-34 Male G Student New Zealand 15 25-34 Female G Student China 16 25-34 Female G Student New Zealand 17 18-24 Male U Student New Zealand 18 25-34 Female G Student New Zealand 19 18-24 Female G Student China 20 18-24 Male U Student China 21 18-24 Female U Student USA 22 18-24 Female G Student USA 23 18-24 Male U Student China   surveys and qualitative interviews to assess the impact of gameplay (see Figure 8).   A pre-survey was conducted two weeks before the gaming ses- sion to explore participants’ backgrounds and their awareness of en- vironmental sustainability.",
+        "score": 0.3813063952102515,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 10
+      },
+      {
+        "text": "Playing With Unicorns: AI Dungeon and Citizen NLP. DHQ: Digital Humanities Quarterly 14, 4 (2020).   [36] Stefan E Huber, Kristian Kiili, Steve Nebel, Richard M Ryan, Michael Sailer, and Manuel Ninaus. 2024. Leveraging the potential of large language models in education through playful and game-based learning. Educational Psychology Review 36, 1 (2024), 25.   [37] Andrés Isaza-Giraldo, Paulo Bala, Pedro F Campos, and Lucas Pereira. 2024. Prompt-Gaming: A Pilot Study on LLM-Evaluating Agent in a Meaningful Energy Game. In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems. 1–12.   [38] Kristine Jørgensen. 2016. The positive discomfort of spec ops: The line. Game studies 16, 2 (2016), 12.   [39] Yi-Kai Juan and Tseng-Wei Chao. 2015. Game-based learning for green building education. Sustainability 7, 5 (2015), 5592–5608.   [40] Jesper Juul. 2013. The art of failure: An essay on the pain of playing video games. MIT press.",
+        "score": 0.38118780927231666,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 21
+      },
+      {
+        "text": "Examples of specification gaming in LLMs are discussed in Kenton et al. (2021, Section 4.1). In particular, when the training data distribution contains many biases and factual inaccuracies, and the LLM – which serves as the basis for a conversational agent – is rewarded for reproducing this distribution (both in pre-training and via RLHF fine-tuning), it may output biased or confabulated output as a way of attaining reward.   Mitigations to specification gaming in LLMs usually involve fixing the training data so that this outcome is avoided. Designers can aim for higher-quality pre-training data for LLMs that are base models for assistant systems (Longpre et al., 2023; see Chapter 3). They can also aim to fix issues by fine-tuning data, such as by improving the quality of human feedback when used in RL, by giving better instructions to their raters and by giving them access to tools which can help them to give better ratings (see e.g. Saunders et al., 2022). We discuss this further in Mitigations, Section 7.5. It should be noted that specification gaming is considered an unsolved problem, especially in the context of powerful AI systems (see Pan et al. (2022), Skalse et al. (2022) and Gao et al. (2022) for recent work studying specification gaming).",
+        "score": 0.38053181045754275,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 67
+      },
+      {
+        "text": "To facilitate further scaling and enable autonomous annotation, we then develop a specialized video classifier. The primary function of this classifier is to automatically categorize gameplay content by analyzing sequences of video frames. The model processes a fixed-length input of five consecutive frames and outputs a single category label describing the in-game activity.   The training dataset is constructed from 165 hours of 720p gameplay footage, sampled at 5 fps, with human annotators assigning a class to every frame. We first merge consecutive frames sharing the same label into variable-length video clips. From each segment, we uniformly sample five frames to form one training instance (segments with fewer than five frames are padded by repeating the final frame). To mitigate class imbalance, we employ a random down-sampling strategy, capping the number of data points for any single category at 1,000, and then split the balanced set 90%/10% into train/test. Each training sample is formatted as a multi-image prompt with five image slots and an associated ground-truth label.   We fine-tune the Qwen2-VL Base model, specifically experimenting with the 2B and 7B parameter variants. The training is conducted as a full supervised fine-tuning of the language model components, while keeping ViT and projector layers frozen to maintain visual feature extraction capabilities and improve efficiency. We   42Figure 23 Distribution of gameplay categories in the Instruction Following dataset.",
+        "score": 0.3779963320611203,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 42
+      }
+    ],
+    "sources": [
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf"
+    ]
+  }
+}

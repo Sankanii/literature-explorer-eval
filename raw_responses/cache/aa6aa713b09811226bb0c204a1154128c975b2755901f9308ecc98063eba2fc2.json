@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Answering Developer Questions with Annotated Agent-Discovered Program Traces"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.922,
+    "timestamp": "2026-12-09T15:56:40.804041+00:00"
+  },
+  "response": {
+    "query": "Answering Developer Questions with Annotated Agent-Discovered Program Traces",
+    "contexts": [
+      {
+        "text": "UIST ’25, Busan, Republic of Korea © 2025 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2037-6/25/09 https://doi.org/10.1145/3746059.3747652   CCS Concepts • Human-centered computing → Interactive systems and tools.   Keywords programming assistants, reachability questions, information forag- ing, program traces   ACM Reference Format: Litao Yan, Jeffrey Tao, Lydia B Chilton, and Andrew Head. 2025. Answering Developer Questions with Annotated Agent-Discovered Program Traces. In The 38th Annual ACM Symposium on User Interface Software and Technology (UIST ’25), September 28–October 01, 2025, Busan, Republic of Korea. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3746059.3747652   1 Introduction A central challenge in understanding modern code bases is an- swering reachability questions [26, 27], which ask how control or data flows across a program. For example, a developer might ask of a UI components library, “How does this code disable scrolling of the window when a modal dialog is showing?” Answering these questions requires developers to explore code paths from where a behavior begins to its outcomes and effects.",
+        "score": 0.706418493820802,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 1
+      },
+      {
+        "text": "Answering Developer Questions with Annotated Agent-Discovered Program Traces   Litao Yan University of Pennsylvania   Philadelphia, PA, USA ltyan@seas.upenn.edu   Jeffrey Tao University of Pennsylvania   Philadelphia, PA, USA jefftao@seas.upenn.edu   Lydia B Chilton Columbia University New York, NY, USA   chilton@cs.columbia.edu   Andrew Head University of Pennsylvania   Philadelphia, PA, USA head@seas.upenn.edu   Figure 1: Overview of Trailblazer. Trailblazer helps developers answer questions that cut across a code base (➊). It explores the code with an agent that performs incremental static analysis over the source code (➋). The tool presents answers as a combination of a concise natural language summary, a descriptive tour of key discovered snippets, and replayable annotated walkthroughs (➌). By combining flow analysis and AI, Trailblazer accumulates answers as annotated, replayable program traces that help developers understand not just what the answer is, but how it can be reached.   Abstract Developers often find themselves asking questions that cut across a code base. Answering these questions requires gathering relevant facts and tracing flow through the program. Yet today’s tools offer limited support for answering these questions. Developers can ei- ther use imprecise AI tools that ignore flow or flow-tracing tools that impose a great number of choices.",
+        "score": 0.6915461233932899,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 1
+      },
+      {
+        "text": "Their experience may differ from that of professional developers. For in- stance, they may have less exposure to large-scale code bases, more varied tool usage habits, and respond differently to time pressure in lab studies. That said, most participants reported regular use of modern IDEs and AI coding tools. While we believe that our study captures meaningful behaviors, future evaluation with industry developers is needed to understand how well these patterns hold in professional settings.Answering Developer Questions with Annotated Agent-Discovered Program Traces UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea   7.3 Future Work Generalizing Trailblazers for other domains. While Trailblazer   was designed for code base question answering, we envision that the underlying interaction pattern could extend to other domains. The core of our design pattern is to present agent-driven search as a trace that users can inspect and replay. This pattern is well-suited to settings where the problem space can be represented as a graph, the agent can access domain-specific search tools, the search process involves many decisions, and users need to understand what the agent did and how its choices led to an answer. This pattern could support exploration in any domain where people seek to recover and make sense of paths through graph-structured information.",
+        "score": 0.6774021499701084,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 10
+      },
+      {
+        "text": "Participants were also asked to rate each tools’ usefulness. They rated Trailblazer as significantly higher (𝜇 = 6.6, 𝜎 = 0.6) than the baseline (𝜇 = 5.0, 𝜎 = 1.5; 𝑊 = 3.5, 𝑝 = 0.001), and also reported itAnswering Developer Questions with Annotated Agent-Discovered Program Traces UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea   0 2 4 6 8 10 12 14   Baseline   Trailblazer   Question Answering Task Completion Time   Time (minutes)   7.3   4.8   0 2 4 6 8 10 12 14   Baseline   Trailblazer   Code Ordering Task Completion Time   Time (minutes)   4.6   1.9   0 5 10 15 20 25 30 35 40   Baseline   Trailblazer   Code Ordering Task # of Attempts   # of Attempts   10.8   2.8   Figure 5: Task performance by tool.",
+        "score": 0.5675531436971797,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 8
+      },
+      {
+        "text": "Yet more ad- vanced affordances have been developed in research tools [3, 28, 44]. While these tools accelerate tracing code flow, they require a great deal of judgment from the user for search to progress.   More recently, AI-based tools (e.g., [10, 17]) have been integrated into IDEs to provide question answering support. These tools reduce constant judgment calls to wording a question and reviewing an answer. They supply answers in the form of readable text with snippets from the code. However, the current implementations of these tools may not guarantee that the answers actually reflect the code, nor do they help paint an adequate picture of the flow of the program as it pertains to the user’s question.   Taken together, these shortcomings suggest the need for a new kind of tool that blends the precision of flow analysis with AI’s ability to decide and distill (Figure 1). In this paper, we develop Trail- blazer, an intelligent interface for the IDE that answers developer questions with annotated, replayable, agent-discovered program traces. Trailblazer works by simulating the behavior of an informa- tion forager, using tools the developer has in the IDE to trace flow (e.g., “go to definition” and others). In doing so, it discovers program traces that answer questions. The innovation of Trailblazer is in its presentation of results.",
+        "score": 0.5508874091849483,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SHC-020",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "In the Planning-Driven Model (PDM) of Vibe Coding, the three-document system comprising technical specification documents, coding rule files, and implementation plans serves as the \"blueprint\" for AI coding. This system is created by developers to organize module decomposition, data structures, and feature lists, aligning with the \"architecture-first\" philosophy of traditional software engineering. The purpose of this system is to guide the AI in implementing the code progressively according to the established development plan, ensuring that the AI follows the project's specifications and standards.",
+    "reference": "Question: In the Planning-Driven Model (PDM) of Vibe Coding, what is the purpose of the three-document system comprising technical specification documents, coding rule files, and implementation plans?\nAnswer: The three-document system serves as a \"blueprint\" for AI coding, allowing humans to establish clear development plans and design specifications before coding commences. This helps ensure directional correctness and avoids directional drift and repetitive trial-and-error during development."
+  },
+  "score": 0.67,
+  "tries": [
+    0.67,
+    0.67,
+    0.67
+  ]
+}

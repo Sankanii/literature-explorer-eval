@@ -1,0 +1,16 @@
+{
+  "id": "SHC-009",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "I don't know.",
+    "reference": "Question: In the EduAgentQG framework, how does the Educator agent contribute to the question generation process?\nAnswer: The Educator evaluates whether candidate questions match the target difficulty and competency requirements. Their feedback is used to revise or rank candidates to prevent pedagogically mismatched questions from being selected."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

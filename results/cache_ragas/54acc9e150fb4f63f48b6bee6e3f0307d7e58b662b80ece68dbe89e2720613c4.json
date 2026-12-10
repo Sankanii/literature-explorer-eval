@@ -1,0 +1,14 @@
+{
+  "id": "SHC-001",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "Why are current HCI design methods, such as sketching and prototyping, considered ill-fitted for AI?",
+    "response": "Current HCI design methods, such as sketching and prototyping, are considered ill-fitted for AI because they cannot easily account for the numerous ways an AI system might adapt to different users in different contexts, nor can they easily prototype the types of inference errors a not-yet developed AI system might make. This is due to AI's technical complexity, demand for data, and unpredictable interactions, which make it difficult to sketch and prototype AI interactions."
+  },
+  "score": 0.9977448360937683,
+  "tries": [
+    0.9977448360937683
+  ]
+}

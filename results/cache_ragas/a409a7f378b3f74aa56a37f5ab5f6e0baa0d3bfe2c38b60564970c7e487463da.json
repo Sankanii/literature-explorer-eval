@@ -1,0 +1,14 @@
+{
+  "id": "SHC-035",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "In the study of firm AI adoption, how did the researchers ensure there were no systematic differences between the CATI subsample and the full BIBB Training Panel?",
+    "response": "The researchers performed selectivity analyses by regressing an indicator for subsample inclusion on observable characteristics such as industry, firm size, and the decision-maker's background. They found no significant differences between the CATI subsample and the full sample, except for decision-making authority, region, and single industries."
+  },
+  "score": 0.9095756862990321,
+  "tries": [
+    0.9095756862990321
+  ]
+}

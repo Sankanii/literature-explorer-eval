@@ -1,0 +1,16 @@
+{
+  "id": "SHC-039",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "In the R-WoM framework, retrieval-augmentation is used to improve the world model's performance by grounding LLM-based world models with external tutorials. This is achieved through the following steps:\n\n1. **Query Rewriting**: The framework employs a reasoning-based RAG pipeline that combines query rewriting with LLM-based reranking to improve the relevance of retrieved tutorials. This helps in mitigating the issue of noisy or tangential information that standard retrieval pipelines might surface.\n\n2. **Retrieval of Tutorials**: The rewritten queries are used to retrieve environment-specific tutorials that contain up-to-date procedural knowledge. These tutorials serve as high-level abstractions of environment dynamics, which are crucial for accurate simulation in dynamic digital environments.\n\n3. **Grounding LLM Simulations**: The retrieved tutorials are then used to ground the LLM simulations. This means that the LLM's internal world knowledge is augmented with the specific, up-to-date procedural knowledge from the tutorials, enabling more accurate and environment-specific adaptation.\n\n4. **Listwise Reward Estimation**: To address the limitation of absolute reward estimation, R-WoM employs a listwise reward estimation strategy that ranks simulation rollouts relative to each other rather than assigning absolute scores. This leads to more robust and consistent action selection.\n\nBy incorporating these steps, R-WoM enhances the LLM-based world models, leading to improved performance, especially in longer-horizon simulations.",
+    "reference": "Question: In the R-WoM framework, how is retrieval-augmentation used to improve the world model's performance?\nAnswer: The R-WoM framework uses retrieval-augmented grounding by retrieving and reranking relevant documentation and tutorials based on the task objective and current observation. This evidence is then used to condition the world model during both the state transition prediction and reward estimation processes."
+  },
+  "score": 0.4,
+  "tries": [
+    0.43,
+    0.4,
+    0.29
+  ]
+}

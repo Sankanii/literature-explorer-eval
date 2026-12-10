@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Emergent Abilities of Large Language Models"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.293,
+    "timestamp": "2026-12-10T08:55:36.501859+00:00"
+  },
+  "response": {
+    "query": "Emergent Abilities of Large Language Models",
+    "contexts": [
+      {
+        "text": "This paper instead discusses an unpredictable phenomenon that we refer to as emergent abilities of large language models. We consider an ability to be emergent if it is not present in smaller models but is present in larger models. Thus, emergent abilities cannot be predicted simply by extrapolating the performance of smaller models. The existence of such emergence raises the question of whether additional scaling could potentially further expand the range of capabilities of language models.   1 Introduction   Language models have revolutionized natural language processing (NLP) in recent years. It is now well-known that increasing the scale of language models (e.g., training compute, model parameters, etc.) can lead to better performance and sample efficiency on a range of downstream NLP tasks (Devlin et al., 2019; Brown et al., 2020, inter alia). In many cases, the effect of scale on performance can often be methodologically predicted via scaling laws—for example, scaling curves for cross-entropy loss have been shown to empirically span more than seven orders of magnitude (Kaplan et al., 2020; Hoffmann et al., 2022). On the other hand, performance for certain downstream tasks counterintuitively does not appear to continuously improve as a function of scale, and such tasks cannot be predicted ahead of time (Ganguli et al., 2022).   In this paper, we will discuss the unpredictable phenomena of emergent abilities of large language models.",
+        "score": 0.8192494829887919,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "In this paper, we will discuss the unpredictable phenomena of emergent abilities of large language models. Emergence as an idea has been long discussed in domains such as physics, biology, and computer science (Anderson, 1972; Hwang et al., 2012; Forrest, 1990; Corradini & O’Connor, 2010; Harper & Lewis, 2012, inter   1   ar X   iv :2   20 6.   07 68   2v 2   [ cs   .C L   ] 2   6 O   ct 2   02 2         https://openreview.net/forum?id=yzkSU5zdwDPublished in Transactions on Machine Learning Research (08/2022)   alia). We will consider the following general definition of emergence, adapted from Steinhardt (2022) and rooted in a 1972 essay called “More Is Different” by Nobel prize-winning physicist Philip Anderson (Anderson, 1972):   Emergence is when quantitative changes in a system result in qualitative changes in behavior.   Here we will explore emergence with respect to model scale, as measured by training compute and number of model parameters.",
+        "score": 0.7737005340641636,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Published in Transactions on Machine Learning Research (08/2022)   Emergent Abilities of Large Language Models   Jason Wei 1 jasonwei@google.com Yi Tay 1 yitay@google.com Rishi Bommasani 2 nlprishi@stanford.edu Colin Raffel 3 craffel@gmail.com Barret Zoph 1 barretzoph@google.com Sebastian Borgeaud 4 sborgeaud@deepmind.com Dani Yogatama 4 dyogatama@deepmind.com Maarten Bosma 1 bosma@google.com Denny Zhou 1 dennyzhou@google.com Donald Metzler 1 metzler@google.com Ed H. Chi 1 edchi@google.com Tatsunori Hashimoto 2 thashim@stanford.edu Oriol Vinyals 4 vinyals@deepmind.com Percy Liang 2 pliang@stanford.edu Jeff Dean 1 jeff@google.com William Fedus 1 liamfedus@google.com   1Google Research 2Stanford University 3UNC Chapel Hill 4DeepMind   Reviewed on OpenReview: https://openreview.net/forum?id=yzkSU5zdwD   Abstract   Scaling up language models has been shown to predictably improve performance and sample efficiency on a wide range of downstream tasks.",
+        "score": 0.7679443106790694,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Here we will explore emergence with respect to model scale, as measured by training compute and number of model parameters. Specifically, we define emergent abilities of large language models as abilities that are not present in smaller-scale models but are present in large-scale models; thus they cannot be predicted by simply extrapolating the performance improvements on smaller-scale models (§2).1 We survey emergent abilities as observed in a range of prior work, categorizing them in settings such as few-shot prompting (§3) and augmented prompting strategies (§4). Emergence motivates future research on why such abilities are acquired and whether more scaling will lead to further emergent abilities, which we highlight as important questions for the field (§5).   2 Emergent Abilities Definition   As a broad concept, emergence is often used informally and can be reasonably interpreted in many different ways. In this paper, we will consider a focused definition of emergent abilities of large language models:   An ability is emergent if it is not present in smaller models but is present in larger models.   Emergent abilities would not have been directly predicted by extrapolating a scaling law (i.e. consistent performance improvements) from small-scale models. When visualized via a scaling curve (x-axis: model scale, y-axis: performance), emergent abilities show a clear pattern—performance is near-random until a certain critical threshold of scale is reached, after which performance increases to substantially above random.",
+        "score": 0.7506914341983937,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "These analyses did not provide complete answers to why emergence occurs or how to predict it. Future research could potentially analyze emergence in new ways (e.g., analyze the relationship between emergent tasks and similar data in training; create a synthetic task that requires multiple compositional sub-tasks and evaluate how each of those sub-tasks improve with scale and unlock emergence when combined). Overall, understanding emergence is an important direction because it could potentially allow us predict what abilities future models may have, as well as provide new insights into how to train more-capable language models.   6 Conclusions   We have discussed emergent abilities of language models, for which meaningful performance has only been thus far observed at a certain computational scale. Emergent abilities can span a variety of language models, task types, and experimental scenarios. Such abilities are a recently discovered outcome of scaling up language models, and the questions of how they emerge and whether more scaling will enable further emergent abilities seem to be important future research directions for the field of NLP.   Broader Impact Statement   In this paper, we surveyed results in the existing literature, without proposing new methods or models. As discussed in (§5), emergent abilities are unpredictable in several ways, and include emergent risks (§5.4). We believe these phenomena warrant careful study and raise important questions for the field.",
+        "score": 0.6839239920215466,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 11
+      }
+    ]
+  }
+}

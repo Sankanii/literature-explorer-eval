@@ -1,0 +1,16 @@
+{
+  "id": "SHF-023",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The four specific tool options available to the language model in the AutoGPT+P method are: Plan Tool, Partial Plan Tool, Suggest Alternative Tool, and Explore Tool.",
+    "reference": "Question: What are the four specific tool options available to the language model in the AutoGPT+P method?\nAnswer: The four tool options are the Plan Tool, Partial Plan Tool, Suggest Alternative Tool, and Explore Tool."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

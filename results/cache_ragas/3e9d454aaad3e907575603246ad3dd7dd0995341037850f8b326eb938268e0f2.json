@@ -1,0 +1,16 @@
+{
+  "id": "MH-007",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context provided does not contain specific information about how Arbor manages the persistence of scientific hypotheses or research states. However, it does mention ScienceFlow, which organizes long-horizon research work into research segments grounded in executable workspaces. It represents research progress as recoverable executable states, enabling efficient exploration, revision, and execution. Transitions between research segments are governed by Executable-State Transition through Re-Anchoring (ESTRA), which selects either the live state or an archived state as the next anchor and determines whether to continue or redirect the research trajectory. This approach allows ScienceFlow to preserve state across iterations and sustain productive, stable, and goal-aligned progress over time.",
+    "reference": "Question: While some research focuses on using continuous values like 'algorithmic confidence' to quantify the trustworthiness of LLM agents, how do specific systems like Arbor and ScienceFlow manage the persistence of scientific hypotheses or research states?\nAnswer: Arbor maintains a persistent hypothesis tree regulated by a held-out merge gate, whereas ScienceFlow focuses on making a recoverable executable research state the common object of its system."
+  },
+  "score": 0.0,
+  "tries": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

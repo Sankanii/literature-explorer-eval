@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "WebArena A Realistic Web Environment for Building Autonomous Agents"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.477,
+    "timestamp": "2026-12-10T08:55:21.442230+00:00"
+  },
+  "response": {
+    "query": "WebArena A Realistic Web Environment for Building Autonomous Agents",
+    "contexts": [
+      {
+        "text": "For evaluation, many environments focus on comparing the textual surface form of the predicted   ∗Lead contributors. †Equal contribution.   1   ar X   iv :2   30 7.   13 85   4v 4   [ cs   .A I]   1 6   A pr   2 02   4         https://webarena.dev/Published as a conference paper at ICLR 2024   Tell me how much I spent on food purchase in March 2023   15   WebArena Environment   ”   ”   “   “ Create a ‘NolanFans' repo, listing Nolan's Oscar-winning films in a README file   Action   Feedback   AI Agent   Tool Sites Knowledge resources   Web applications from popular domains   check_repo check_readme check_answer   Functional Success   Functional Failure   Figure 1: WebArena is a standalone, self-hostable web environment for building autonomous agents. WebArena creates websites from four popular categories with functionality and data mimicking their real-world equivalents. To emulate human problem-solving, WebArena also embeds tools and knowledge resources as independent websites. WebArena introduces a benchmark on interpreting high-level realistic natural language command to concrete web-based interactions. We provide validators to programmatically validate the functional correctness of each task.",
+        "score": 0.7681866312796514,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Published as a conference paper at ICLR 2024   WEBARENA: A REALISTIC WEB ENVIRONMENT FOR BUILDING AUTONOMOUS AGENTS   Shuyan Zhou∗ Frank F. Xu∗   Hao Zhu † Xuhui Zhou† Robert Lo† Abishek Sridhar† Xianyi Cheng Tianyue Ou Yonatan Bisk Daniel Fried Uri Alon Graham Neubig   Carnegie Mellon University {shuyanzh, fangzhex, gneubig}@cs.cmu.edu   ABSTRACT   With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external knowledge bases (e.g., user manuals) to encourage human-like task-solving. Building upon our environment, we release a set of benchmark tasks focusing on evaluating the functional correctness of task completions.",
+        "score": 0.7308632083854463,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "We provide validators to programmatically validate the functional correctness of each task.   action sequences with reference action sequences, disregarding the functional correctness of the executions and possible alternative solutions (Puig et al., 2018; Jernite et al., 2019; Xu et al., 2021; Li et al., 2020; Deng et al., 2023). These limitations often result in a discrepancy between simulated environments and the real world, and can potentially impact the generalizability of AI agents to successfully understand, adapt, and operate within complex real-world situations.   We introduce WebArena, a realistic and reproducible web environment designed to facilitate the development of autonomous agents capable of executing tasks (§2). An overview of WebArena is in Figure 1. Our environment comprises four fully operational, self-hosted web applications, each representing a distinct domain prevalent on the internet: online shopping, discussion forums, collaborative development, and business content management. Furthermore, WebArena incorporates several utility tools, such as map, calculator, and scratchpad, to best support possible human-like task executions. Lastly, WebArena is complemented by an extensive collection of documentation and knowledge bases that vary from general resources like English Wikipedia to more domain-specific references, such as manuals for using the integrated development tool (Fan et al., 2022). The content populating these websites is extracted from their real-world counterparts, preserving the authenticity of the content served on each platform.",
+        "score": 0.7046767174945535,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "[66] Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, and Graham Neubig. WebArena: A Realistic Web Environment for Building Autonomous Agents, April 2024.",
+        "score": 0.6602785854107979,
+        "source": "005 - AI Agents That Matter.pdf",
+        "page": 17
+      },
+      {
+        "text": "challenges such as bots being subject to CAPTCHAs, unpredictable content modifications, and configuration changes, which obstruct a fair comparison across different systems over time. We achieve realism by using open-source libraries that underlie many in-use sites from several popular categories and importing data to our environment from their real-world counterparts.   2.1 CONTROLLING AGENTS THROUGH HIGH-LEVEL NATURAL LANGUAGE   The WebArena environment is denoted as E= ⟨S,A,O, T ⟩ with state space S , action space A (§2.4) and observation space O (§2.3). The transition function T : S × A−→ S is deterministic, and it is defined by the underlying implementation of each website in the environment. Given a task described as a natural language intent i, an agent issues an action at∈ A based on intent i, the current observation ot∈ O, the action history at−1   1 and the observation history ot−1 1 . Consequently,   the action results in a new state st+1∈ S and its corresponding observation ot+1∈ O. We propose a reward function r(aT1 , s   T 1 ) to measure the success of a task execution, where aT1 represents the   sequence of actions from start to the end time step T , and sT1 denotes all intermediate states.",
+        "score": 0.6443309667075245,
+        "source": "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

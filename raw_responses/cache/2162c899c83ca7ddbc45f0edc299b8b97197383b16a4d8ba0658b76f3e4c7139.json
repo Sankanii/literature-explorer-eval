@@ -1,0 +1,76 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why was the ACI-Benchmark (ACI-bench) dataset used as a baseline for generating synthetic Arabic medical dialogues?"
+      }
+    ]
+  },
+  "meta": {
+    "status": 200,
+    "latency_s": 1.42,
+    "timestamp": "2026-12-09T13:52:02.846556+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-10784325-33f8-4fea-8db8-bb61ce61a1b9",
+    "object": "chat.completion",
+    "created": 1796824324,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ACI-Benchmark (ACI-bench) dataset was used as a baseline for generating synthetic Arabic medical dialogues because it is the largest publicly available dataset for model-assisted clinical note generation, with 207 dialogue-note pairs. It was created and validated by domain experts, ensuring high-quality and accurate clinical notes. Using this dataset as a baseline allowed the researchers to compare their models' outputs against a well-established dataset, ensuring high-quality Arabic dialogues evaluated for medical accuracy, communication effectiveness, and adherence to clinical documentation standards."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1543,
+      "completion_tokens": 110,
+      "total_tokens": 1653
+    },
+    "contexts": [
+      {
+        "text": "This dataset bench- marks automatic visit note generation from doctor- patient conversations and includes three compo- nents: Virtual Assistant (VirtAssist), Virtual Scribe (VirtScribe), and Ambient Clinical Intelligence (ACI).The ACI-bench dataset was created and val- idated by domain experts, including medical doc- tors, physician assistants, medical scribes, and clin- ical informaticians. Clinical notes were generated automatically and then checked and rewritten by experts to ensure accuracy. Data cleaning involved removing unsupported sentences and correcting transcription errors. The ACI-bench dataset in- cludes conversation transcripts and corresponding clinical notes, partitioned into four sections: sub- jective, objective_exam, objective_results, and as- sessment_and_plan. This structure mirrors typi- cal clinical documentation, making it relevant for practical applications. The dataset is the largest publicly available for model-assisted clinical note generation, with 207 dialogue-note pairs.   We used the ACI-Benchmark as an English base- line to generate synthetic Arabic medical dialogues   based on the clinical notes. This allowed us to com- pare our models’ outputs against a well-established dataset, ensuring high-quality Arabic dialogues evaluated for medical accuracy, communication effectiveness, and adherence to clinical documenta- tion standards.   Despite its strengths, the ACI-bench dataset has limitations.",
+        "score": 0.6980772270600825,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 3
+      },
+      {
+        "text": "Despite its strengths, the ACI-bench dataset has limitations. It was produced synthetically by a limited number of content creators, which may not fully capture the diversity of health topics, speech variations, and note formats in real-world settings. This highlights the need for more representative samples to improve AI-assisted note-generation systems.   In conclusion, the ACI-bench dataset is a signifi- cant contribution to AI-assisted clinical note gener- ation, providing a robust benchmark for evaluating generative models in healthcare. Future research can build on this dataset to enhance the accuracy and efficiency of automatic clinical note-generation systems.   3.2 Dialogue Generation To generate synthetic Arabic medical dialogues in the Saudi Najdi dialect, we implemented a Multi- Agent system using Claude-3-Opus-20240229 (An- thropic, 2024) and GPT-4 (OpenAI et al., 2024). This sophisticated approach aims to produce high- quality, culturally relevant medical conversations that can serve as valuable tools for training and ed- ucational purposes within the medical field. Each agent in the system plays a crucial role in ensur- ing the final dialogues are comprehensive, accurate, and engaging, adhering to both medical standards and cultural nuances. Sample data from the gener- ated dataset demonstrate the effectiveness of our approach and are presented in Figure 2 in the ap- pendix.",
+        "score": 0.6972621891514931,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 3
+      },
+      {
+        "text": "The AGS dataset by Atef et al. (2023) for abstractive text summarization, with 142,000 article-summary pairs, supports high-quality text summarization technologies.   In medical Arabic NLP, Hammoud et al. (2021) developed a dataset for Arabic medical text clas- sification with 2,000 documents across 10 disease categories, supporting machine learning models for Arabic medical data (Mounsef et al., 2022). De- spite advancements, challenges persist in dataset availability and accessibility, highlighting the need for collaborative efforts to develop and share domain-specific datasets publicly. This is cru- cial for applications like generating datasets from clinical notes to test Arabic text summarization (Chouikhi and Alsuhaibani, 2022).   3 Experiment   3.1 Data Source   For our Arabic medical dialogue generation, we used the ACI-Benchmark (ACI-bench) dataset Yim et al. (2023), known as the Ambient Clinical In- telligence Benchmark corpus.",
+        "score": 0.6074337609922842,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 3
+      },
+      {
+        "text": "In the Arab world, AI can bridge gaps in healthcare delivery by automating medical dialogue generation from clinical notes, reducing the documentation burden on healthcare providers. This automation ensures comprehensive and real-time medical records, en- hancing patient care quality.   However, developing AI technologies for Arabic medical dialogue generation faces challenges. Ara- bic’s morphological richness and dialect diversity complicate NLP tool development. The lack of publicly available medical datasets in Arabic and privacy concerns further impede progress, requir- ing robust data handling protocols.   Many medical dialogue datasets available in English and translating them is not sufficient to capture the nuanced context-specific expressions and cultural subtleties of regional Arabic dialects. Google Translate and similar automated systems primarily focus on Modern Standard Arabic (MSA) rather than regional dialects, which can result in the loss of these important linguistic features. These di- alects encapsulate unique social contexts that auto- mated systems often overlook, thereby diminishing the authenticity and effectiveness of the commu- nication. Moreover, translating dialects through such systems can strip away vital cultural aspects that are intrinsic to understanding and using the language properly.   In contrast, advanced language models can adeptly adapt to various dialects, including the Na- jdi dialect, to generate dialogues that are both ac- curate and contextually appropriate.",
+        "score": 0.5598739747483636,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 1
+      },
+      {
+        "text": "This approach ensures AI systems remain adaptable and continue evolving with medical ad- vancements and changing healthcare practices.   Our work contributes significantly to the field of Arabic Natural Language Processing (NLP) and AI-driven healthcare solutions through several in- novative approaches:   • Development of a Multi-Agent LLM Sys- tem: We introduce a novel multi-agent large language model system that is specifically de- signed to generate synthetic Arabic medical dialogues. This system uses state-of-the-art techniques to ensure that the generated dia- logues are linguistically and medically accu- rate, making it highly suitable for real-world healthcare applications.   • Creation of Synthetic Medical Dialogue Datasets: Addressing the acute shortage of publicly available medical datasets in Arabic, this work utilizes advanced AI to generate synthetic datasets from clinical notes. These datasets are crucial for training and improving AI models tailored to the Arabic language and healthcare needs.   • Rigorous Evaluation of Generation Tasks: This study establishes a comprehensive evalu- ation framework for the Generation tasks, us- ing both quantitative metrics such as ROUGE and BERTScore and qualitative assessments by domain experts. This dual approach en- sures that the generated conversations adhere to technical accuracy and maintain practical usability and relevance in clinical settings.",
+        "score": 0.5530902435701985,
+        "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf"
+    ]
+  }
+}

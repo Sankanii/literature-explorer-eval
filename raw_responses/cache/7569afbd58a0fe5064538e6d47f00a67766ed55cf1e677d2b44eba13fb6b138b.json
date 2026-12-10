@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 0.978,
+    "timestamp": "2026-12-09T15:55:50.761514+00:00"
+  },
+  "response": {
+    "query": "Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks",
+    "contexts": [
+      {
+        "text": "PLAN-AND-ACT System Diagram. Given the initial user query, the PLANNER (Section 3.1) breaks it down into a high-level plan, which is given to the EXECUTOR (Section 3.2) which uses the plan to guide its actions. Once the action has been taken and the HTML changes, the PLANNER dynamically generates a new plan that incorporates the changes in the environment (Section 3.3).   Previous approaches to improve agent performance for long- range tasks such as web navigation [35, 54, 13, 60] and device control [5, 33] have shown promise. However, most rely on a single model to directly translate user requests into actions. This creates a difficult balancing act - the model must simultaneously reason about the high-level strategy while managing the low-level execution details [54]. Under this load, models often lose sight of their ultimate objec- tives and struggle to maintain consistent behavior [42]. Re- cent work has explored the use of Reinforcement Learning (RL) [44] to improve performance [2, 35], but these meth- ods can be unstable and highly sensitive to hyperparameters and reward design [36, 8].   To equip LLMs to effectively plan for long-horizon tasks more reliably, we introduce PLAN-AND-ACT, a framework that incorporates explicit planning into LLM-based agents.",
+        "score": 0.7097872787255436,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 2
+      },
+      {
+        "text": "Second, as tasks grow longer and more complex, maintaining a coherent strategy becomes increasingly difficult - agents lose track of what they’ve accomplished and what remains to be done. Third, real-world environments are dynamic and unpredictable, requiring agents to constantly revise their plans. These chal- lenges are further amplified by the scarcity of high-quality training data that demonstrate effective planning strategies.   1   ar X   iv :2   50 3.   09 57   2v 3   [ cs   .C L   ] 2   2 A   pr 2   02 5PLAN-AND-ACT: Improving Planning of Agents for Long-Horizon Tasks   User Query “Follow the top   contributor of this GitHub project”   ...   Plan 1   ## Step 1 Navigate to the “Contributors” section   ## Step 2 Identify the top contributor and follow them   Replan   Plan 2   ## Step 1 Follow “John Doe”   Executor   Action 1   # Click on ’Contributors’ link do(action=”Click\", element=\"13\")   Observation 1   HTML with the top contributor ”John Doe\"   Executor   Action 2   # Click on ‘John Doe’ do(action=”Click\", element=”2\")   Planner   Planner   Figure 2. PLAN-AND-ACT System Diagram.",
+        "score": 0.6786140490634027,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 1
+      },
+      {
+        "text": "To equip LLMs to effectively plan for long-horizon tasks more reliably, we introduce PLAN-AND-ACT, a framework that incorporates explicit planning into LLM-based agents. Unlike traditional approaches like ReAct based methods [35, 13, 55] that rely on a single model to directly map user queries to a sequence of actions, PLAN-AND-ACT adopts a framework similar to LLMCompiler [19] which consists of two modules: a PLANNER and an EXECUTOR (Figure 1). The PLANNER model generates a sequence of plans that outline the high-level steps required to achieve the goal, while the Executor translates these steps into environment- specific actions. Furthermore, our framework provides an effective and scalable solution for generating training data to train the PLANNER without requiring manual annotation or a sandbox environment. The difference with LLMCompiler is that we introduce a scalable method that allows finetuning the PLANNER and EXECUTOR components. In particular, our contributions are as follows:   • We propose PLAN-AND-ACT, a framework that improves   planning for long-horizon tasks through explicit separa- tion of planning and execution. As shown in Figure 2, our architecture consists of a PLANNER that breaks down user requests into structured plans, and an EXECUTOR that implements these plans through environment-specific actions (Section 3).",
+        "score": 0.6785452964002963,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 2
+      },
+      {
+        "text": "PLAN-AND-ACT: Improving Planning of Agents for Long-Horizon Tasks   Lutfi Eren Erdogan * 1 Nicholas Lee * 1 Sehoon Kim 1 Suhong Moon 1 Hiroki Furuta 2   Gopala Anumanchipalli 1 Kurt Keutzer 1 Amir Gholami 1 3   Abstract   Large language models (LLMs) have shown re- markable advancements in enabling language agents to tackle simple tasks. However, applying them for complex, multi-step, long-horizon tasks remains a challenge. Recent work have found success by separating high-level planning from low-level execution, which enables the model to effectively balance high-level planning objectives and low-level execution details. However, gener- ating accurate plans remains difficult since LLMs are not inherently trained for this task.   To address this, we propose PLAN-AND-ACT, a novel framework that incorporates explicit plan- ning into LLM-based agents and introduces a scal- able method to enhance plan generation through a novel synthetic data generation method. PLAN- AND-ACT consists of a PLANNER model which generates structured, high-level plans to achieve user goals, and an EXECUTOR model that trans- lates these plans into environment-specific actions. To train the PLANNER effectively, we introduce a synthetic data generation method that annotates ground-truth trajectories with feasible plans, aug- mented with diverse and extensive examples to enhance generalization.",
+        "score": 0.6641335150463474,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 1
+      },
+      {
+        "text": "While our framework is adaptable to various structured decision-making environments, we focus on web agents due to the web’s dynamic and complex nature, which in- volves diverse actions and long-horizon tasks. For web tasks, the PLANNER takes a user query (like ”Follow the top contributor of this GitHub project”) and breaks it down into clear, manageable steps (such as ”Navigate to the Con- tributors section” followed by ”Identify and follow the top contributor”). The EXECUTOR then takes these steps and translates them into precise actions in the web environment,   3PLAN-AND-ACT: Improving Planning of Agents for Long-Horizon Tasks   like clicking specific links or typing in search boxes. The observation space that we will use for this task is HTML as the text-representation of the environment.   3.1. PLANNER   The PLANNER takes the user query and breaks it down into a structured plan that dictates the essential high level steps required to accomplish the task. This plan is used to as a guide for the EXECUTOR at runtime, providing a clear road- map while allowing some flexibility for the EXECUTOR. By handling most of the reasoning and task decomposition, the PLANNER streamlines decision making and task execution.   Consider the example in Figure 2, which shows an example of this module in action, in the context of a web task.",
+        "score": 0.6383940788598506,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 3
+      }
+    ]
+  }
+}

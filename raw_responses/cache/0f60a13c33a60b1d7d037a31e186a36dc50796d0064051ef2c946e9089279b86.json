@@ -1,0 +1,77 @@
+{
+  "route": "/v1/chat/completions",
+  "request": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are its limitations?"
+      }
+    ]
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.528,
+    "timestamp": "2026-12-09T15:51:27.741883+00:00"
+  },
+  "response": {
+    "id": "chatcmpl-26edcf16-1a6c-4b52-a538-e9f835b0b620",
+    "object": "chat.completion",
+    "created": 1796831489,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context provided does not contain specific information about the limitations of Bluetooth headphones from Sony or their price range. Therefore, I don't know the answer based on the given context."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1617,
+      "completion_tokens": 37,
+      "total_tokens": 1654
+    },
+    "contexts": [
+      {
+        "text": "Limitations   While ReasoningBank demonstrates strong empirical performance and introduces a practical paradigm for memory as a scaling dimension, it also comes with several limitations that suggest directions for future research.   29ReasoningBank: Scaling Agent Self-Evolving with Reasoning MemoryLearning from Failures User Query: Provide me with the complete names of Bluetooth headphones from Sony, and also share the price range for the available models.   Irrelevant objects   Too many items to browse   Diagnose the trajectory: “The agent spent endless steps on ‘page next’, which exhausts the interaction limits without providing the requested information from user. …”   Distilled strategies to ReasoningBank: “Search query optimization” to avoid irrelevance and ensure preciseness “Adjust number of items displayed per page” to accelerate “Use filters available”   Figure 17 | Memory items induced by ReasoningBank unlocks emergent improvement of Rea- soningBank, which help avoid similar errors from happening again.   Focus on memory content. Our study emphasizes how to curate and utilize memory content (e.g., integrating failure trajectories, constructing distilled reasoning cues). For this reason, we did not extensively compare with other memory architectures such as episodic or hierarchical memory. These designs address orthogonal concerns (memory form/structure), while our contribution targets what should be stored and reused. Exploring their combination would be an interesting future direction.   Simplicity in memory retrieval and consolidation.",
+        "score": 0.4449559664493146,
+        "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+        "page": 29
+      },
+      {
+        "text": "Notable works include efforts to represent a wide group of domains (Thakur et al., 2021; Lee et al., 2024), a diverse set of instructions (Weller et al., 2024a; Zhou et al., 2024; Oh et al., 2024; Weller et al., 2025b), and to handle reasoning over the queries (Xiao et al., 2024; Su et al., 2024). This has pushed the focus of embedding models from basic keyword matching to embeddings that can represent the full semantic meaning of language. As such, it is more common than ever to connect what were previously unrelated documents into the top-k relevant set,2 increasing the number of combinations that models must be able to represent. This has motivated our interest in understanding the limits of what embeddings can represent, as current work expects it to handle every task.   Previous work has explored empirically the limits of models: Reimers & Gurevych (2020) showed that smaller dimension embedding models have more false positives, especially with larger-scale corpora. Ormazabal et al. (2019) showed the empirical limitations of models in the cross-lingual setting and Yin & Shen (2018) showed how embedding dimensions relate to the bias-variance tradeoff.",
+        "score": 0.4415108893915381,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 3
+      },
+      {
+        "text": "However, academic benchmarks test only a small amount of the queries that could be issued (and these queries are often overfitted to), hiding these limitations. Our work shows that as the tasks given to embedding models require returning ever-increasing combinations of top-k relevant documents (e.g., through instructions connecting previously unrelated documents with logical operators), we will reach a limit of combinations they can represent.   Thus, the community should be aware of these limitations, both when creating evals and also by using alternate architectures—such as cross-encoders / multi-vector / more expressive similarity functions —when trying to handle the full range of instruction queries, i.e. any query and relevance definition.   1Data and code are available at https://github.com/google-deepmind/limit   2         https://github.com/google-deepmind/limitPublished as a conference paper at ICLR 2026   2 RELATED WORK   2.1 NEURAL EMBEDDING MODELS   There has been immense progress on embedding models in recent years (Lee et al., 2019; Craswell et al., 2020; BehnamGhader et al., 2024), moving from simple web search (text-only) to advanced instruction-following and multi-modal representations.",
+        "score": 0.43896716022647136,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 2
+      },
+      {
+        "text": "Although models cannot solve these benchmarks yet, the community has proposed these problems in order to push the boundaries of what dense retrievers are capable of—which is now implicitly every task that could be defined.   Rather than proposing empirical benchmarks to gauge what embedding models can achieve, we seek to understand at a more fundamental level what the limitations are. Since embedding models use   1   ar X   iv :2   50 8.   21 03   8v 2   [ cs   .I R   ] 1   2 M   ar 2   02 6         https://arxiv.org/abs/2508.21038v2Published as a conference paper at ICLR 2026   d1 d2 d3 d4 d5 d6 d7 d8 d9   …   …   …   q1 q2 q3   Jo n   Query-Document Relevance LIMIT: A real-world instantiation   Quokkas   Random Attributes   Apples   Can embeddings represent all combinations of relevance?   Who likes Quokkas?   O vi d   Jon Durben likes Quokkas and Apples.   Ovid Rahm likes Quokkas and Rabbits.   Leslie Laham likes Apples and Candy.   … Le sl ie   Figure 1: A depiction of the LIMIT dataset creation process, based on theoretical limitations.",
+        "score": 0.4363539062651988,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 1
+      },
+      {
+        "text": "We find that there exists a crucial point for each embedding dimension (d) where the number of documents is too large for the embedding dimension to encode all combinations. We then gather these crucial points for a variety of d and show that this relationship can be modeled empirically with a polynomial function.   We also go one step further and construct a realistic but simple dataset based on these theoretical limitations (called LIMIT).1 Despite the simplicity of the task (e.g., who likes Apples? and Jon likes Apples, ...), we find it is very difficult for even state-of-the-art embedding models (Lee et al., 2025; Zhang et al., 2025) on MTEB (Enevoldsen et al., 2025), and practically impossible for models with small embedding dimensions using standard optimization techniques.   Overall, our work contributes: (1) a theoretical basis for the fundamental limitations of embedding models, (2) a best-case empirical analysis showing that this proof holds for any dataset instantiation (by free embedding optimization), and (3) a simple real-world natural language instantiation called LIMIT that even state-of-the-art embedding models cannot solve.   These results imply interesting findings for the community: on one hand we see neural embedding models becoming immensely successful. However, academic benchmarks test only a small amount of the queries that could be issued (and these queries are often overfitted to), hiding these limitations.",
+        "score": 0.43547000123498814,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf"
+    ]
+  }
+}

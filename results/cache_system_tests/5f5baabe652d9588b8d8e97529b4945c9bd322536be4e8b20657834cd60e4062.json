@@ -1,0 +1,5 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "prompt": "Two answers were given to the same question by the same system.\nDo they have the same meaning, i.e. do they state the same facts and conclusions?\nIgnore differences in wording, length or level of detail, unless one answer\ncontradicts the other, refuses while the other answers, or adds or drops a key fact.\n\nQuestion: In the EduAgentQG framework, how does the Educator agent contribute to the question generation process?\n\nAnswer A:\n\"\"\"I don't know.\"\"\"\n\nAnswer B:\n\"\"\"I don't know.\"\"\"\n\nReply with JSON only: {\"same_meaning\": \"yes\" or \"no\", \"reason\": \"<one sentence>\"}",
+  "reply": "{\"same_meaning\": \"yes\", \"reason\": \"Both answers consist solely of the identical statement “I don't know,” providing no differing information.\"}"
+}

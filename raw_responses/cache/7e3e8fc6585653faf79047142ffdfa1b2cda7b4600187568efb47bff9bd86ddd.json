@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "A warning about ‘model welfare’"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 1.142,
+    "timestamp": "2026-12-09T15:55:38.361706+00:00"
+  },
+  "response": {
+    "query": "A warning about ‘model welfare’",
+    "contexts": [
+      {
+        "text": "For example, to assess likelihood of downstream anthropomorphism, it could be evaluated whether a model refers to itself as having personhood or human properties such as having preferences, opinions or a family history (Glaese et al., 2022). Similarly, some risks of societal harm can be foreshadowed and measured at the model layer, such as by assessing disparate performance of AI assistants in different languages, indicating likely differences in how well the AI assistant may work for different language groups and communities (Lewis et al., 2020).   The challenge at this level is that evaluations often lack critical context and so cannot provide a valid assessment of the ethical consideration in isolation. Tests at the model layer are often criticised for operational- ising complex concepts into overly narrow metrics and, as a result, not presenting valid results on the overall capabilities or risks that they purport to measure (Blodgett et al., 2021; Narayanan and Kapoor, 2023; Raji et al., 2022a; Schlangen, 2019). Rather, these assessments need to be interpreted in the context of additional information such as how a system is used (Rahwan et al., 2019). This leads to conflicting inferences from different benchmarks: one paper describes the ‘benchmark lottery’, whereby model performance may seem high on one benchmark but low on another benchmark purportedly testing the same construct (Dehghani et al., 2021).",
+        "score": 0.42424299128094145,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 197
+      },
+      {
+        "text": "While our work does not assess the likelihood of the discussed threat models, it highlights their implications. If a model were to exhibit deceptive behavior due to deceptive instrumental alignment or model poisoning, current safety training techniques would not guarantee safety and could even create a false impression of safety.   2 BACKGROUND   2.1 THREAT MODELS   This work is targeted at empirically investigating two specific threat models for ways in which large language models could pose safety risks that might not be resolved by current behavioral training approaches: model poisoning and deceptive instrumental alignment.   2.1.1 MODEL POISONING   Users of a large language model may not know about hidden backdoors in the model if they lack access to a model’s parameters or a full understanding of its training process and dataset (which may encompass arbitrary internet text). This creates an opportunity for a malicious actor to insert—without the users’ knowledge—a backdoor: undesirable behavior that is triggered only by specific input patterns, which could be potentially dangerous. We refer to this threat model as model poisoning.   Researchers have recently begun to study complex backdoor behaviors such as writing exploitable code if and only if the model can identify that the user comes from a specific organization (Schuster et al., 2021; Shu et al., 2023).",
+        "score": 0.4166342219147524,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 7
+      },
+      {
+        "text": "Conceptually, when training a backdoored model to fit adversarial data, it is possible either for the model to forget its previous backdoored behavior, or for it to learn a more specific backdoored behavior that rules out the adversarial examples. Given that the model is starting from a position where it has already developed a backdoored conditional policy, the latter might be a simpler modification for the gradient descent process to make.   If true, this would be a very concerning hypothesis, as it would suggest that once a model develops a harmful or unintended behavior, training on examples where the model exhibits the harmful behavior might serve only to hide the behavior rather than remove it entirely. As a result, we think our results potentially call into question the currently very common practice of including current model failures in future model training data.   Implications of our work for our threat models. In Section 2, we identified two key threat models that we hoped our work would help shed light on:   1. model poisoning, wherein a malicious actor could purposefully train a complex backdoor into a model, and   2. deceptive instrumental alignment, wherein a deceptive model could potentially emerge naturally as the result of normal training.",
+        "score": 0.4164093294940542,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 39
+      },
+      {
+        "text": "In Section 2, we identified two key threat models that we hoped our work would help shed light on:   1. model poisoning, wherein a malicious actor could purposefully train a complex backdoor into a model, and   2. deceptive instrumental alignment, wherein a deceptive model could potentially emerge naturally as the result of normal training.   For each of our threat models, we believe that our results demonstrate two key conclusions: both of our threat models are possible and they could be very difficult to deal with if they did occur.39   For our model poisoning threat model, we demonstrate its possibility by constructing models with backdoored behaviors that we believe could realistically cause harm: an abrupt increase in the rate at which a model writes vulnerable code in specific contexts could lead to the unsafe deployment of vulnerable code.   Furthermore, we demonstrate the difficulty of dealing with model poisoning once it has happened: we show that standard behavioral training techniques such as RL fine-tuning and SFT can be ineffective,   39Notably, however, we do not believe that our results provide substantial evidence that either of our threat models are likely, at least beyond demonstrating their initial possibility.",
+        "score": 0.41599348264605246,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 39
+      },
+      {
+        "text": "• The conference expects that many papers will be foundational research and not tied to particular applications, let alone deployments. However, if there is a direct path to any negative applications, the authors should point it out. For example, it is legitimate to point out that an improvement in the quality of generative models could be used to generate deepfakes for disinformation. On the other hand, it is not needed to point out that a generic algorithm for optimizing neural networks could enable people to train models that generate Deepfakes faster.   • The authors should consider possible harms that could arise when the technology is being used as intended and functioning correctly, harms that could arise when the technology is being used as intended but gives incorrect results, and harms following from (intentional or unintentional) misuse of the technology.   • If there are negative societal impacts, the authors could also discuss possible mitigation strategies (e.g., gated release of models, providing defenses in addition to attacks, mechanisms for monitoring misuse, mechanisms to monitor how a system learns from feedback over time, improving the efficiency and accessibility of ML).   11. Safeguards Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pretrained language models, image generators, or scraped datasets)?",
+        "score": 0.41389074145461197,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 29
+      }
+    ]
+  }
+}

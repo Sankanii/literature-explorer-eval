@@ -1,0 +1,16 @@
+{
+  "id": "RB-02",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "WOLF-pelissä on kahdeksan pelaajaa, ja heidän roolinsa ovat seuraavat: neljä kyläläistä, kaksi susta, yksi näkijä ja yksi lääkäri.",
+    "reference": "Question: Kuinka monta pelaajaa WOLF-pelissä on ja mitkä ovat heidän roolinsa?\nAnswer: Eight: four Villagers, two Werewolves, one Seer and one Doctor."
+  },
+  "score": 1.0,
+  "tries": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

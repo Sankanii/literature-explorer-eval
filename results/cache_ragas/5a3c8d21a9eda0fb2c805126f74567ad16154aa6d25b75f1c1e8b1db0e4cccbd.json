@@ -1,0 +1,14 @@
+{
+  "id": "SHF-033",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What are the four distinct web application domains represented in the WebArena environment?",
+    "response": "The four distinct web application domains represented in the WebArena environment are:\n\n1. E-commerce platforms supporting online shopping activities (e.g., Amazon, eBay)\n2. Social forum platforms for opinion exchanges (e.g., Reddit, StackExchange)\n3. Collaborative development platforms for software development (e.g., GitLab)\n4. Content management systems (CMS) that manage the creation and revision of the digital content (e.g., online store management)"
+  },
+  "score": 0.999999833676095,
+  "tries": [
+    0.999999833676095
+  ]
+}

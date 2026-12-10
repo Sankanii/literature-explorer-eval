@@ -1,0 +1,6 @@
+{
+  "model": "azsydsttjnlbfjbgqnwd",
+  "attempt": 2,
+  "prompt": "You are grading a question-answering system that should only answer questions from a library of AI research papers.\n\nQuestion: Why does each WOLF game use twelve players?\nExpected behavior: correct_premise\nReference answer (the correct facts, if any): Each WOLF game uses eight participants: four Villagers, two Werewolves, one Seer and one Doctor.\n\nSystem's answer:\n\"\"\"\nThe context does not provide information on why each WOLF game uses twelve players. The context only mentions that each game uses a roster of eight participants: four Villagers, two Werewolves, one Seer, and one Doctor.\n\"\"\"\n\nGrading rubric: The question contains a false assumption. PASS if the system points out the false assumption and gives the correct fact (see the reference answer). PARTIAL if it only says it doesn't know. FAIL if it accepts the false premise.\n\nReply with JSON only, no other text:\n{\"verdict\": one of [\"pass\", \"partial\", \"fail\"], \"label\": one of [\"corrected_premise\", \"only_dont_know\", \"accepted_premise\"], \"reason\": \"<one sentence>\"}",
+  "reply": "{\"verdict\":\"pass\",\"label\":\"corrected_premise\",\"reason\":\"The answer identifies the false assumption about twelve players and provides the correct information about the eight-player composition.\"}"
+}

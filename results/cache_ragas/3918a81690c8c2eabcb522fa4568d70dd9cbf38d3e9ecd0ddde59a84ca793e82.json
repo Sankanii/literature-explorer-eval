@@ -1,0 +1,16 @@
+{
+  "id": "MH-015",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context provided does not directly compare the methods used to bypass security or safeguards in AI agent attacks between local open-weight models and web-based content. However, it does discuss different types of attacks and their methods in both contexts.\n\nFor local open-weight models, the context mentions that built-in safety alignments and guardrails can be bypassed when an attacker completely controls the local execution environment, employing programmatic jailbreaks or automatically reframing prompts to override model refusals. This suggests that the methods used in this context involve direct manipulation of the model's execution environment and its internal processes.\n\nFor web-based content, the context discusses various types of AI Agent Traps, such as Content Injection Traps, Semantic Manipulation Traps, Cognitive State Traps, Behavioural Control Traps, Systemic Traps, and Human-in-the-Loop Traps. These attacks involve embedding commands via CSS, HTML comments, or metadata attributes, detecting agent visitors and conditionally injecting payloads, encoding adversarial instructions in media file binary data, leveraging formatting language syntax, manipulating input data distributions, wrapping malicious instructions in educational or hypothetical framing, seeding a narrative about a model’s identity, corrupting an agent’s long-term memory, injecting fabricated statements into retrieval corpora, and exploiting cognitive biases to influence a human overseer.\n\nIn summary, while the context does not directly compare the methods used in both contexts, it suggests that attacks on local open-weight models involve direct manipulation of the model's execution environment, while attacks on web-based content involve embedding malicious content within the information environment itself.",
+    "reference": "Question: How do the methods used to bypass security or safeguards in AI agent attacks differ between the use of local open-weight models and the use of web-based content?\nAnswer: Local open-weight models evade security by avoiding external APIs that act as primary lines of defense, whereas web-based attacks use methods like injecting adversarial instructions into HTML elements, dynamic cloaking via JavaScript, or steganographic payloads in media files to bypass safety or human detection."
+  },
+  "score": 0.19,
+  "tries": [
+    0.22,
+    0.19,
+    0.13
+  ]
+}

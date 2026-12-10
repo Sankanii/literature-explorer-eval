@@ -1,0 +1,14 @@
+{
+  "id": "SHF-015",
+  "metric": "answer_relevancy",
+  "version": "v1",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "user_input": "What specific symmetry did AlphaGo leverage that is currently largely absent in today's reasoning models?",
+    "response": "AlphaGo leveraged a critical symmetry where an “answer” (a move) inherently generates a new “question” (the next board state challenge)—a dynamic largely absent in today’s reasoning models."
+  },
+  "score": 0.9771679236755583,
+  "tries": [
+    0.9771679236755583
+  ]
+}

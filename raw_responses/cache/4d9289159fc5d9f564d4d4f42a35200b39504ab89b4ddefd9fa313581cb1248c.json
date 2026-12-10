@@ -1,0 +1,47 @@
+{
+  "route": "/v1/context",
+  "request": {
+    "query": "Intent-Driven Network Management with Multi-Agent LLMs"
+  },
+  "variant": null,
+  "meta": {
+    "status": 200,
+    "latency_s": 2.503,
+    "timestamp": "2026-12-09T15:56:12.606332+00:00"
+  },
+  "response": {
+    "query": "Intent-Driven Network Management with Multi-Agent LLMs",
+    "contexts": [
+      {
+        "text": "Intent-Driven Network Management with Multi-Agent LLMs: The Confucius Framework   Zhaodong Wang★ Samuel Lin★ Guanqing Yan★ Soudeh Ghorbani★† Minlan Yu‡ Jiawei Zhou§ Nathan Hu★ Lopa Baruah★ Sam Peters★ Srikanth Kamath★ Jerry Yang★ Ying Zhang★   ★Meta †Johns Hopkins University ‡Harvard University §Stony Brook University   Abstract Advancements in Large Language Models (LLMs) are significantly transforming network management practices. In this paper, we present our experience developing Confucius, a multi-agent frame- work for network management at Meta. We model network man- agement workflows as directed acyclic graphs (DAGs) to aid plan- ning. Our framework integrates LLMs with existing management tools to achieve seamless operational integration, employs retrieval- augmented generation (RAG) to improve long-termmemory, and es- tablishes a set of primitives to systematically support human/model interaction. To ensure the accuracy of critical network operations, Confucius closely integrates with existing network validation meth- ods and incorporates its own validation framework to prevent re- gressions. Remarkably, Confucius is a production-ready LLM devel- opment framework that has been operational for two years, with over 60 applications onboarded.",
+        "score": 0.6360903147899426,
+        "source": "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+        "page": 1
+      },
+      {
+        "text": ".   • Not Depend on Fine-tuning: We design our approach to work effectively with foundation models that do not require fine-tuning as a prerequisite. This allows us to leverage the latest advances in LLMs while minimizing the dependency on costly and time- consuming fine-tuning.   3.2 Key Design Ideas We align our design choices with the challenges outlined in §2.4. The functional block overview is shown in Figure 3.   AMulti-Agent Framework: In network management, complex tasks must be decomposed into multiple interconnected subtasks, each requiring different specialized tools and domain knowledge. A naive solution uses a single LLM to handle an entire task from start to finish, but this falls short with sufficiently complex tasks, leading to excessive prompts and unreliable performance. By adopting a multi-agent framework, Confucius decomposes complex workflows into distinct subtasks that can be tackled by multiple specialized agents. Figure 3 shows the LLM agent interacting with four parts: planning, memory, tools, and human. We build network-specific primitives to facilitate interaction among them.   Leverage Existing MOPs andWorkflows for Planning:MOPs and runbooks are predefined workflows for network tasks, available in structured format [51].",
+        "score": 0.5898475869912032,
+        "source": "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+        "page": 4
+      },
+      {
+        "text": "LLM agents exhibit advanced reasoning and planning capabilities, approaching human-like levels of decision-making and interaction. These agents are adept at perceiving their environments, making informed decisions, and executing actions based on complex contexts [106]. Inspired by the impressive abilities of a single LLM agent, LLM Multi-Agent systems have been proposed   (see Figure 19). Such systems work based on several agents having collective intelligence and specialized skills, in which case each one is specialized to outperform in a specific domain. This specialization allows for a distributed approach to problem-solving, where each agent contributes its unique expertise, enhancing the overall effectiveness and efficiency of the system. In this scenario, multiple autonomous agents work together in planning, discussion, and decision-making, closely resembling human group collaboration in solving tasks. This approach leverages the communication abilities of LLMs, using their text generation for interaction and response to text inputs [28].   Fig. 19. The Architecture of LLM-MA Systems   The application of LLM-MA systems spans across various fields, broadly categorized into two main types: problem solving and world simulation [28]. For problem-solving applications, such as multi-robot systems [58] and software development [20], these systems enable interactions among diverse agents. This collaborative   Proc. ACM Meas. Anal. Comput. Syst., Vol. 37, No. 4, Article 111.",
+        "score": 0.5541877450408482,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 28
+      },
+      {
+        "text": "Other applications besides data re- trieval and analysis are also explored, such as incident management and investigation [24, 54], machine-readable protocol grammar extraction engine ChatAFL [36], and LLM-based DDoS defense framework ShieldGPT [48], among others. Recent works have also developed agentic frameworks for complex system management, including LLo11yPop [22], an observability agentic framework for GPU fleet management, and AssetOpsBench [40], which orches- trates multi-agent workflows for industrial asset management.   10 Conclusion In this paper, we introduce Confucius, a multi-agent large lan- guage model (LLM) framework designed to address the complex challenges of network management at Meta. By decoupling reason- ing from domain-specific knowledge and tools, Confucius enables effective collaboration with existing foundation models without requiring fine-tuning. Our framework decomposes management tasks into smaller, structured subtasks, allowing for precise exe- cution with domain-specific tools and databases. We have demon- strated the effectiveness of Confucius through its deployment in production, serving thousands of users and over 60 management tasks. Confucius has the potential to enable and revolutionize true intent-based network management.   This work does not raise any ethical issues.   11 Acknowledgment This work is a close collaboration within Meta’s Network Infras- tructure team, especially our interns Rae Wong and Jenny Li.",
+        "score": 0.5420443918205821,
+        "source": "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+        "page": 13
+      },
+      {
+        "text": "Remarkably, Confucius is a production-ready LLM devel- opment framework that has been operational for two years, with over 60 applications onboarded. To our knowledge, this is the first report on employing multi-agent LLMs for hyper-scale networks.   CCS Concepts • Networks→ Data center networks; Network management; Network monitoring; • Computing methodologies → Multi- agent systems.   Keywords Large Language Models (LLMs), RAG, Network Planning ACM Reference Format: ZhaodongWang★ Samuel Lin★ Guanqing Yan★ Soudeh Ghorbani★† Min- lan Yu‡ Jiawei Zhou§ Nathan Hu★ Lopa Baruah★ Sam Peters★ Srikanth Kamath★ Jerry Yang★ Ying Zhang★. 2025. Intent-Driven Network Man- agement with Multi-Agent LLMs: The Confucius Framework. In ACM SIG- COMM 2025 Conference (SIGCOMM ’25), September 8–11, 2025, Coimbra, Por- tugal. ACM, New York, NY, USA, 16 pages. https://doi.org/10.1145/3718958. 3750537   1 Introduction Network management is a vital component of large-scale services’ networks, playing a pivotal role in ensuring reliability, performance, and scalability across vast numbers of interconnected servers.",
+        "score": 0.5322295636408234,
+        "source": "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+        "page": 1
+      }
+    ]
+  }
+}

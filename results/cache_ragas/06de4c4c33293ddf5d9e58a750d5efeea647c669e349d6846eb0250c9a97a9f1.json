@@ -1,0 +1,16 @@
+{
+  "id": "RB-06",
+  "metric": "factual_correctness",
+  "version": "v2-question-ref-median3",
+  "judge": "azsydsttjnlbfjbgqnwd",
+  "inputs": {
+    "response": "The context does not provide information about WOLF. However, the core module in DSPy for working with signatures is the Predict module.",
+    "reference": "Question: What is WOLF, and what is the core module in DSPy for working with signatures?\nAnswer: WOLF is a Werewolf-based multi-agent benchmark for the production and detection of deception in LLMs; the core DSPy module for signatures is Predict."
+  },
+  "score": 0.5,
+  "tries": [
+    0.5,
+    0.5,
+    0.5
+  ]
+}
